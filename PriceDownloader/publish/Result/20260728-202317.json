@@ -1,0 +1,8669 @@
+[
+  {
+    "Ticker": "AALI",
+    "Date": "2026-07-28",
+    "Open": 6500,
+    "High": 0,
+    "Low": 6475,
+    "Close": 6550,
+    "Volume": 466500
+  },
+  {
+    "Ticker": "ABBA",
+    "Date": "2026-07-28",
+    "Open": 30,
+    "High": 0,
+    "Low": 30,
+    "Close": 30,
+    "Volume": 153000
+  },
+  {
+    "Ticker": "ABDA",
+    "Date": "2026-07-28",
+    "Open": 3430,
+    "High": 0,
+    "Low": 3430,
+    "Close": 3430,
+    "Volume": 200
+  },
+  {
+    "Ticker": "ABMM",
+    "Date": "2026-07-28",
+    "Open": 2500,
+    "High": 0,
+    "Low": 2470,
+    "Close": 2500,
+    "Volume": 159900
+  },
+  {
+    "Ticker": "ACES",
+    "Date": "2026-07-28",
+    "Open": 350,
+    "High": 0,
+    "Low": 346,
+    "Close": 350,
+    "Volume": 6144500
+  },
+  {
+    "Ticker": "ACST",
+    "Date": "2026-07-28",
+    "Open": 86,
+    "High": 0,
+    "Low": 85,
+    "Close": 85,
+    "Volume": 159800
+  },
+  {
+    "Ticker": "ADES",
+    "Date": "2026-07-28",
+    "Open": 39150,
+    "High": 0,
+    "Low": 36600,
+    "Close": 38425,
+    "Volume": 106300
+  },
+  {
+    "Ticker": "ADHI",
+    "Date": "2026-07-28",
+    "Open": 161,
+    "High": 0,
+    "Low": 158,
+    "Close": 161,
+    "Volume": 3391900
+  },
+  {
+    "Ticker": "AISA",
+    "Date": "2026-07-28",
+    "Open": 105,
+    "High": 0,
+    "Low": 105,
+    "Close": 121,
+    "Volume": 340539600
+  },
+  {
+    "Ticker": "AKKU",
+    "Date": "2026-07-28",
+    "Open": 37,
+    "High": 0,
+    "Low": 37,
+    "Close": 38,
+    "Volume": 137500
+  },
+  {
+    "Ticker": "AKPI",
+    "Date": "2026-07-28",
+    "Open": 490,
+    "High": 0,
+    "Low": 490,
+    "Close": 492,
+    "Volume": 2400
+  },
+  {
+    "Ticker": "AKRA",
+    "Date": "2026-07-28",
+    "Open": 1455,
+    "High": 0,
+    "Low": 1415,
+    "Close": 1445,
+    "Volume": 18885100
+  },
+  {
+    "Ticker": "AKSI",
+    "Date": "2026-07-28",
+    "Open": 234,
+    "High": 0,
+    "Low": 234,
+    "Close": 234,
+    "Volume": 3691300
+  },
+  {
+    "Ticker": "ALDO",
+    "Date": "2026-07-28",
+    "Open": 765,
+    "High": 0,
+    "Low": 755,
+    "Close": 865,
+    "Volume": 527300
+  },
+  {
+    "Ticker": "ALKA",
+    "Date": "2026-07-28",
+    "Open": 1420,
+    "High": 0,
+    "Low": 1420,
+    "Close": 1715,
+    "Volume": 192700
+  },
+  {
+    "Ticker": "ALMI",
+    "Date": "2026-07-28",
+    "Open": 76,
+    "High": 0,
+    "Low": 74,
+    "Close": 74,
+    "Volume": 67100
+  },
+  {
+    "Ticker": "ALTO",
+    "Date": "2026-07-28",
+    "Open": 18,
+    "High": 0,
+    "Low": 18,
+    "Close": 18,
+    "Volume": 44800
+  },
+  {
+    "Ticker": "AMAG",
+    "Date": "2026-07-28",
+    "Open": 392,
+    "High": 0,
+    "Low": 382,
+    "Close": 384,
+    "Volume": 3200
+  },
+  {
+    "Ticker": "AMFG",
+    "Date": "2026-07-28",
+    "Open": 3260,
+    "High": 0,
+    "Low": 3100,
+    "Close": 3240,
+    "Volume": 13500
+  },
+  {
+    "Ticker": "AMIN",
+    "Date": "2026-07-28",
+    "Open": 244,
+    "High": 0,
+    "Low": 238,
+    "Close": 244,
+    "Volume": 8000
+  },
+  {
+    "Ticker": "AMRT",
+    "Date": "2026-07-28",
+    "Open": 1310,
+    "High": 0,
+    "Low": 1310,
+    "Close": 1340,
+    "Volume": 34426100
+  },
+  {
+    "Ticker": "ANJT",
+    "Date": "2026-07-28",
+    "Open": 1440,
+    "High": 0,
+    "Low": 1355,
+    "Close": 1400,
+    "Volume": 306500
+  },
+  {
+    "Ticker": "ANTM",
+    "Date": "2026-07-28",
+    "Open": 2950,
+    "High": 0,
+    "Low": 2870,
+    "Close": 2890,
+    "Volume": 87944700
+  },
+  {
+    "Ticker": "APEX",
+    "Date": "2026-07-28",
+    "Open": 146,
+    "High": 0,
+    "Low": 142,
+    "Close": 142,
+    "Volume": 4024600
+  },
+  {
+    "Ticker": "APIC",
+    "Date": "2026-07-28",
+    "Open": 645,
+    "High": 0,
+    "Low": 610,
+    "Close": 630,
+    "Volume": 821300
+  },
+  {
+    "Ticker": "APII",
+    "Date": "2026-07-28",
+    "Open": 177,
+    "High": 0,
+    "Low": 177,
+    "Close": 182,
+    "Volume": 34900
+  },
+  {
+    "Ticker": "APLI",
+    "Date": "2026-07-28",
+    "Open": 240,
+    "High": 0,
+    "Low": 240,
+    "Close": 246,
+    "Volume": 1406000
+  },
+  {
+    "Ticker": "APLN",
+    "Date": "2026-07-28",
+    "Open": 126,
+    "High": 0,
+    "Low": 124,
+    "Close": 125,
+    "Volume": 8455300
+  },
+  {
+    "Ticker": "ARGO",
+    "Date": "2026-07-28",
+    "Open": 1170,
+    "High": 0,
+    "Low": 1160,
+    "Close": 1165,
+    "Volume": 300600
+  },
+  {
+    "Ticker": "ARII",
+    "Date": "2026-07-28",
+    "Open": 270,
+    "High": 0,
+    "Low": 268,
+    "Close": 272,
+    "Volume": 44500
+  },
+  {
+    "Ticker": "ARNA",
+    "Date": "2026-07-28",
+    "Open": 486,
+    "High": 0,
+    "Low": 482,
+    "Close": 484,
+    "Volume": 5165600
+  },
+  {
+    "Ticker": "ARTA",
+    "Date": "2026-07-28",
+    "Open": 2520,
+    "High": 0,
+    "Low": 2490,
+    "Close": 2490,
+    "Volume": 2200
+  },
+  {
+    "Ticker": "ARTI",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 2,
+    "Close": 2,
+    "Volume": 0
+  },
+  {
+    "Ticker": "ARTO",
+    "Date": "2026-07-28",
+    "Open": 1200,
+    "High": 0,
+    "Low": 1180,
+    "Close": 1185,
+    "Volume": 4612200
+  },
+  {
+    "Ticker": "ASBI",
+    "Date": "2026-07-28",
+    "Open": 422,
+    "High": 0,
+    "Low": 420,
+    "Close": 420,
+    "Volume": 3600
+  },
+  {
+    "Ticker": "ASDM",
+    "Date": "2026-07-28",
+    "Open": 505,
+    "High": 0,
+    "Low": 500,
+    "Close": 505,
+    "Volume": 54200
+  },
+  {
+    "Ticker": "ASGR",
+    "Date": "2026-07-28",
+    "Open": 1930,
+    "High": 0,
+    "Low": 1900,
+    "Close": 1930,
+    "Volume": 867700
+  },
+  {
+    "Ticker": "ASII",
+    "Date": "2026-07-28",
+    "Open": 4920,
+    "High": 0,
+    "Low": 4920,
+    "Close": 4970,
+    "Volume": 34388400
+  },
+  {
+    "Ticker": "ASJT",
+    "Date": "2026-07-28",
+    "Open": 157,
+    "High": 0,
+    "Low": 155,
+    "Close": 158,
+    "Volume": 869500
+  },
+  {
+    "Ticker": "ASMI",
+    "Date": "2026-07-28",
+    "Open": 17,
+    "High": 0,
+    "Low": 17,
+    "Close": 17,
+    "Volume": 10959800
+  },
+  {
+    "Ticker": "ASRI",
+    "Date": "2026-07-28",
+    "Open": 119,
+    "High": 0,
+    "Low": 117,
+    "Close": 118,
+    "Volume": 4641500
+  },
+  {
+    "Ticker": "ASRM",
+    "Date": "2026-07-28",
+    "Open": 264,
+    "High": 0,
+    "Low": 262,
+    "Close": 262,
+    "Volume": 6300
+  },
+  {
+    "Ticker": "ASSA",
+    "Date": "2026-07-28",
+    "Open": 585,
+    "High": 0,
+    "Low": 585,
+    "Close": 590,
+    "Volume": 1534300
+  },
+  {
+    "Ticker": "ATIC",
+    "Date": "2026-07-28",
+    "Open": 476,
+    "High": 0,
+    "Low": 468,
+    "Close": 474,
+    "Volume": 87300
+  },
+  {
+    "Ticker": "AUTO",
+    "Date": "2026-07-28",
+    "Open": 2640,
+    "High": 0,
+    "Low": 2640,
+    "Close": 2700,
+    "Volume": 3281500
+  },
+  {
+    "Ticker": "BABP",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 65300
+  },
+  {
+    "Ticker": "BACA",
+    "Date": "2026-07-28",
+    "Open": 115,
+    "High": 0,
+    "Low": 112,
+    "Close": 114,
+    "Volume": 1673300
+  },
+  {
+    "Ticker": "BAJA",
+    "Date": "2026-07-28",
+    "Open": 240,
+    "High": 0,
+    "Low": 224,
+    "Close": 224,
+    "Volume": 106494700
+  },
+  {
+    "Ticker": "BALI",
+    "Date": "2026-07-28",
+    "Open": 1210,
+    "High": 0,
+    "Low": 1170,
+    "Close": 1225,
+    "Volume": 2200
+  },
+  {
+    "Ticker": "BAPA",
+    "Date": "2026-07-28",
+    "Open": 171,
+    "High": 0,
+    "Low": 168,
+    "Close": 173,
+    "Volume": 27219000
+  },
+  {
+    "Ticker": "BATA",
+    "Date": "2026-07-28",
+    "Open": 59,
+    "High": 0,
+    "Low": 59,
+    "Close": 59,
+    "Volume": 53500
+  },
+  {
+    "Ticker": "BAYU",
+    "Date": "2026-07-28",
+    "Open": 1155,
+    "High": 0,
+    "Low": 1140,
+    "Close": 1150,
+    "Volume": 27300
+  },
+  {
+    "Ticker": "BBCA",
+    "Date": "2026-07-28",
+    "Open": 6250,
+    "High": 0,
+    "Low": 6200,
+    "Close": 6225,
+    "Volume": 122920300
+  },
+  {
+    "Ticker": "BBHI",
+    "Date": "2026-07-28",
+    "Open": 910,
+    "High": 0,
+    "Low": 900,
+    "Close": 910,
+    "Volume": 40100
+  },
+  {
+    "Ticker": "BBKP",
+    "Date": "2026-07-28",
+    "Open": 53,
+    "High": 0,
+    "Low": 52,
+    "Close": 53,
+    "Volume": 33664800
+  },
+  {
+    "Ticker": "BBLD",
+    "Date": "2026-07-28",
+    "Open": 590,
+    "High": 0,
+    "Low": 565,
+    "Close": 590,
+    "Volume": 18400
+  },
+  {
+    "Ticker": "BBMD",
+    "Date": "2026-07-28",
+    "Open": 1995,
+    "High": 0,
+    "Low": 1995,
+    "Close": 2000,
+    "Volume": 129800
+  },
+  {
+    "Ticker": "BBNI",
+    "Date": "2026-07-28",
+    "Open": 3520,
+    "High": 0,
+    "Low": 3480,
+    "Close": 3480,
+    "Volume": 21024300
+  },
+  {
+    "Ticker": "BBRI",
+    "Date": "2026-07-28",
+    "Open": 2930,
+    "High": 0,
+    "Low": 2920,
+    "Close": 2930,
+    "Volume": 220772100
+  },
+  {
+    "Ticker": "BBRM",
+    "Date": "2026-07-28",
+    "Open": 111,
+    "High": 0,
+    "Low": 111,
+    "Close": 111,
+    "Volume": 1566500
+  },
+  {
+    "Ticker": "BBTN",
+    "Date": "2026-07-28",
+    "Open": 1220,
+    "High": 0,
+    "Low": 1205,
+    "Close": 1215,
+    "Volume": 6423300
+  },
+  {
+    "Ticker": "BBYB",
+    "Date": "2026-07-28",
+    "Open": 244,
+    "High": 0,
+    "Low": 238,
+    "Close": 238,
+    "Volume": 13871800
+  },
+  {
+    "Ticker": "BCAP",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 253100
+  },
+  {
+    "Ticker": "BCIC",
+    "Date": "2026-07-28",
+    "Open": 126,
+    "High": 0,
+    "Low": 122,
+    "Close": 128,
+    "Volume": 17134100
+  },
+  {
+    "Ticker": "BCIP",
+    "Date": "2026-07-28",
+    "Open": 61,
+    "High": 0,
+    "Low": 61,
+    "Close": 63,
+    "Volume": 7457800
+  },
+  {
+    "Ticker": "BDMN",
+    "Date": "2026-07-28",
+    "Open": 4070,
+    "High": 0,
+    "Low": 4050,
+    "Close": 4070,
+    "Volume": 499100
+  },
+  {
+    "Ticker": "BEKS",
+    "Date": "2026-07-28",
+    "Open": 21,
+    "High": 0,
+    "Low": 20,
+    "Close": 21,
+    "Volume": 3079300
+  },
+  {
+    "Ticker": "BEST",
+    "Date": "2026-07-28",
+    "Open": 100,
+    "High": 0,
+    "Low": 98,
+    "Close": 101,
+    "Volume": 483600
+  },
+  {
+    "Ticker": "BFIN",
+    "Date": "2026-07-28",
+    "Open": 775,
+    "High": 0,
+    "Low": 775,
+    "Close": 845,
+    "Volume": 53221800
+  },
+  {
+    "Ticker": "BGTG",
+    "Date": "2026-07-28",
+    "Open": 110,
+    "High": 0,
+    "Low": 108,
+    "Close": 108,
+    "Volume": 1566900
+  },
+  {
+    "Ticker": "BHIT",
+    "Date": "2026-07-28",
+    "Open": 25,
+    "High": 0,
+    "Low": 25,
+    "Close": 26,
+    "Volume": 32359800
+  },
+  {
+    "Ticker": "BIKA",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 55,
+    "Close": 55,
+    "Volume": 0
+  },
+  {
+    "Ticker": "BIMA",
+    "Date": "2026-07-28",
+    "Open": 81,
+    "High": 0,
+    "Low": 81,
+    "Close": 82,
+    "Volume": 50700
+  },
+  {
+    "Ticker": "BINA",
+    "Date": "2026-07-28",
+    "Open": 4130,
+    "High": 0,
+    "Low": 4050,
+    "Close": 4100,
+    "Volume": 278300
+  },
+  {
+    "Ticker": "BIPI",
+    "Date": "2026-07-28",
+    "Open": 146,
+    "High": 0,
+    "Low": 141,
+    "Close": 142,
+    "Volume": 437993000
+  },
+  {
+    "Ticker": "BIPP",
+    "Date": "2026-07-28",
+    "Open": 63,
+    "High": 0,
+    "Low": 62,
+    "Close": 62,
+    "Volume": 5140000
+  },
+  {
+    "Ticker": "BIRD",
+    "Date": "2026-07-28",
+    "Open": 1615,
+    "High": 0,
+    "Low": 1605,
+    "Close": 1605,
+    "Volume": 151700
+  },
+  {
+    "Ticker": "BISI",
+    "Date": "2026-07-28",
+    "Open": 650,
+    "High": 0,
+    "Low": 635,
+    "Close": 645,
+    "Volume": 250900
+  },
+  {
+    "Ticker": "BJBR",
+    "Date": "2026-07-28",
+    "Open": 775,
+    "High": 0,
+    "Low": 770,
+    "Close": 785,
+    "Volume": 2201500
+  },
+  {
+    "Ticker": "BJTM",
+    "Date": "2026-07-28",
+    "Open": 515,
+    "High": 0,
+    "Low": 510,
+    "Close": 515,
+    "Volume": 3851500
+  },
+  {
+    "Ticker": "BKDP",
+    "Date": "2026-07-28",
+    "Open": 146,
+    "High": 0,
+    "Low": 141,
+    "Close": 169,
+    "Volume": 72470300
+  },
+  {
+    "Ticker": "BKSL",
+    "Date": "2026-07-28",
+    "Open": 68,
+    "High": 0,
+    "Low": 66,
+    "Close": 66,
+    "Volume": 86850100
+  },
+  {
+    "Ticker": "BKSW",
+    "Date": "2026-07-28",
+    "Open": 53,
+    "High": 0,
+    "Low": 52,
+    "Close": 53,
+    "Volume": 460800
+  },
+  {
+    "Ticker": "BLTA",
+    "Date": "2026-07-28",
+    "Open": 34,
+    "High": 0,
+    "Low": 32,
+    "Close": 33,
+    "Volume": 2650100
+  },
+  {
+    "Ticker": "BLTZ",
+    "Date": "2026-07-28",
+    "Open": 2540,
+    "High": 0,
+    "Low": 2540,
+    "Close": 2540,
+    "Volume": 100
+  },
+  {
+    "Ticker": "BMAS",
+    "Date": "2026-07-28",
+    "Open": 500,
+    "High": 0,
+    "Low": 484,
+    "Close": 484,
+    "Volume": 500
+  },
+  {
+    "Ticker": "BMRI",
+    "Date": "2026-07-28",
+    "Open": 4150,
+    "High": 0,
+    "Low": 4100,
+    "Close": 4100,
+    "Volume": 162841200
+  },
+  {
+    "Ticker": "BMSR",
+    "Date": "2026-07-28",
+    "Open": 314,
+    "High": 0,
+    "Low": 310,
+    "Close": 312,
+    "Volume": 7000
+  },
+  {
+    "Ticker": "BMTR",
+    "Date": "2026-07-28",
+    "Open": 115,
+    "High": 0,
+    "Low": 113,
+    "Close": 113,
+    "Volume": 62164400
+  },
+  {
+    "Ticker": "BNBA",
+    "Date": "2026-07-28",
+    "Open": 730,
+    "High": 0,
+    "Low": 725,
+    "Close": 735,
+    "Volume": 653500
+  },
+  {
+    "Ticker": "BNBR",
+    "Date": "2026-07-28",
+    "Open": 106,
+    "High": 0,
+    "Low": 103,
+    "Close": 104,
+    "Volume": 880737600
+  },
+  {
+    "Ticker": "BNGA",
+    "Date": "2026-07-28",
+    "Open": 1655,
+    "High": 0,
+    "Low": 1640,
+    "Close": 1645,
+    "Volume": 692300
+  },
+  {
+    "Ticker": "BNII",
+    "Date": "2026-07-28",
+    "Open": 189,
+    "High": 0,
+    "Low": 187,
+    "Close": 189,
+    "Volume": 2069200
+  },
+  {
+    "Ticker": "BNLI",
+    "Date": "2026-07-28",
+    "Open": 2340,
+    "High": 0,
+    "Low": 2300,
+    "Close": 2340,
+    "Volume": 19100
+  },
+  {
+    "Ticker": "BOLT",
+    "Date": "2026-07-28",
+    "Open": 790,
+    "High": 0,
+    "Low": 780,
+    "Close": 780,
+    "Volume": 7100
+  },
+  {
+    "Ticker": "BPFI",
+    "Date": "2026-07-28",
+    "Open": 256,
+    "High": 0,
+    "Low": 256,
+    "Close": 262,
+    "Volume": 46700
+  },
+  {
+    "Ticker": "BPII",
+    "Date": "2026-07-28",
+    "Open": 434,
+    "High": 0,
+    "Low": 434,
+    "Close": 438,
+    "Volume": 2000
+  },
+  {
+    "Ticker": "BRAM",
+    "Date": "2026-07-28",
+    "Open": 4450,
+    "High": 0,
+    "Low": 4450,
+    "Close": 4450,
+    "Volume": 600
+  },
+  {
+    "Ticker": "BRMS",
+    "Date": "2026-07-28",
+    "Open": 575,
+    "High": 0,
+    "Low": 555,
+    "Close": 555,
+    "Volume": 188948400
+  },
+  {
+    "Ticker": "BRNA",
+    "Date": "2026-07-28",
+    "Open": 605,
+    "High": 0,
+    "Low": 590,
+    "Close": 595,
+    "Volume": 32900
+  },
+  {
+    "Ticker": "BRPT",
+    "Date": "2026-07-28",
+    "Open": 1715,
+    "High": 0,
+    "Low": 1715,
+    "Close": 1745,
+    "Volume": 113567800
+  },
+  {
+    "Ticker": "BSDE",
+    "Date": "2026-07-28",
+    "Open": 565,
+    "High": 0,
+    "Low": 555,
+    "Close": 560,
+    "Volume": 6271200
+  },
+  {
+    "Ticker": "BSIM",
+    "Date": "2026-07-28",
+    "Open": 710,
+    "High": 0,
+    "Low": 690,
+    "Close": 690,
+    "Volume": 20700
+  },
+  {
+    "Ticker": "BSSR",
+    "Date": "2026-07-28",
+    "Open": 4240,
+    "High": 0,
+    "Low": 4200,
+    "Close": 4240,
+    "Volume": 593800
+  },
+  {
+    "Ticker": "BSWD",
+    "Date": "2026-07-28",
+    "Open": 1125,
+    "High": 0,
+    "Low": 1125,
+    "Close": 1125,
+    "Volume": 100
+  },
+  {
+    "Ticker": "BTEK",
+    "Date": "2026-07-28",
+    "Open": 11,
+    "High": 0,
+    "Low": 11,
+    "Close": 11,
+    "Volume": 150349000
+  },
+  {
+    "Ticker": "BTEL",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "BTON",
+    "Date": "2026-07-28",
+    "Open": 360,
+    "High": 0,
+    "Low": 346,
+    "Close": 360,
+    "Volume": 5100
+  },
+  {
+    "Ticker": "BTPN",
+    "Date": "2026-07-28",
+    "Open": 2170,
+    "High": 0,
+    "Low": 2140,
+    "Close": 2220,
+    "Volume": 7300
+  },
+  {
+    "Ticker": "BUDI",
+    "Date": "2026-07-28",
+    "Open": 206,
+    "High": 0,
+    "Low": 206,
+    "Close": 206,
+    "Volume": 13700
+  },
+  {
+    "Ticker": "BUKK",
+    "Date": "2026-07-28",
+    "Open": 1055,
+    "High": 0,
+    "Low": 1050,
+    "Close": 1050,
+    "Volume": 12900
+  },
+  {
+    "Ticker": "BULL",
+    "Date": "2026-07-28",
+    "Open": 410,
+    "High": 0,
+    "Low": 410,
+    "Close": 410,
+    "Volume": 277351600
+  },
+  {
+    "Ticker": "BUMI",
+    "Date": "2026-07-28",
+    "Open": 171,
+    "High": 0,
+    "Low": 165,
+    "Close": 165,
+    "Volume": 2709827400
+  },
+  {
+    "Ticker": "BUVA",
+    "Date": "2026-07-28",
+    "Open": 845,
+    "High": 0,
+    "Low": 825,
+    "Close": 825,
+    "Volume": 133049200
+  },
+  {
+    "Ticker": "BVIC",
+    "Date": "2026-07-28",
+    "Open": 92,
+    "High": 0,
+    "Low": 90,
+    "Close": 93,
+    "Volume": 14059500
+  },
+  {
+    "Ticker": "BWPT",
+    "Date": "2026-07-28",
+    "Open": 78,
+    "High": 0,
+    "Low": 77,
+    "Close": 78,
+    "Volume": 35228200
+  },
+  {
+    "Ticker": "BYAN",
+    "Date": "2026-07-28",
+    "Open": 12075,
+    "High": 0,
+    "Low": 12075,
+    "Close": 12150,
+    "Volume": 10800
+  },
+  {
+    "Ticker": "CANI",
+    "Date": "2026-07-28",
+    "Open": 122,
+    "High": 0,
+    "Low": 122,
+    "Close": 135,
+    "Volume": 78500
+  },
+  {
+    "Ticker": "CASS",
+    "Date": "2026-07-28",
+    "Open": 1850,
+    "High": 0,
+    "Low": 1850,
+    "Close": 1865,
+    "Volume": 14200
+  },
+  {
+    "Ticker": "CEKA",
+    "Date": "2026-07-28",
+    "Open": 2180,
+    "High": 0,
+    "Low": 2180,
+    "Close": 2190,
+    "Volume": 30000
+  },
+  {
+    "Ticker": "CENT",
+    "Date": "2026-07-28",
+    "Open": 82,
+    "High": 0,
+    "Low": 81,
+    "Close": 81,
+    "Volume": 995800
+  },
+  {
+    "Ticker": "CFIN",
+    "Date": "2026-07-28",
+    "Open": 334,
+    "High": 0,
+    "Low": 330,
+    "Close": 332,
+    "Volume": 2319000
+  },
+  {
+    "Ticker": "CINT",
+    "Date": "2026-07-28",
+    "Open": 175,
+    "High": 0,
+    "Low": 171,
+    "Close": 176,
+    "Volume": 124300
+  },
+  {
+    "Ticker": "CITA",
+    "Date": "2026-07-28",
+    "Open": 3200,
+    "High": 0,
+    "Low": 3200,
+    "Close": 3220,
+    "Volume": 62400
+  },
+  {
+    "Ticker": "CLPI",
+    "Date": "2026-07-28",
+    "Open": 1550,
+    "High": 0,
+    "Low": 1510,
+    "Close": 1550,
+    "Volume": 22400
+  },
+  {
+    "Ticker": "CMNP",
+    "Date": "2026-07-28",
+    "Open": 1355,
+    "High": 0,
+    "Low": 1335,
+    "Close": 1350,
+    "Volume": 49000
+  },
+  {
+    "Ticker": "CMPP",
+    "Date": "2026-07-28",
+    "Open": 70,
+    "High": 0,
+    "Low": 69,
+    "Close": 69,
+    "Volume": 2500
+  },
+  {
+    "Ticker": "CNKO",
+    "Date": "2026-07-28",
+    "Open": 37,
+    "High": 0,
+    "Low": 37,
+    "Close": 37,
+    "Volume": 2295200
+  },
+  {
+    "Ticker": "CNTX",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 142,
+    "Close": 142,
+    "Volume": 0
+  },
+  {
+    "Ticker": "COWL",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 100
+  },
+  {
+    "Ticker": "CPIN",
+    "Date": "2026-07-28",
+    "Open": 3140,
+    "High": 0,
+    "Low": 3110,
+    "Close": 3130,
+    "Volume": 4537700
+  },
+  {
+    "Ticker": "CPRO",
+    "Date": "2026-07-28",
+    "Open": 51,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 33434400
+  },
+  {
+    "Ticker": "CSAP",
+    "Date": "2026-07-28",
+    "Open": 274,
+    "High": 0,
+    "Low": 274,
+    "Close": 284,
+    "Volume": 14600
+  },
+  {
+    "Ticker": "CTBN",
+    "Date": "2026-07-28",
+    "Open": 4510,
+    "High": 0,
+    "Low": 4490,
+    "Close": 4490,
+    "Volume": 24000
+  },
+  {
+    "Ticker": "CTRA",
+    "Date": "2026-07-28",
+    "Open": 570,
+    "High": 0,
+    "Low": 560,
+    "Close": 560,
+    "Volume": 6115300
+  },
+  {
+    "Ticker": "CTTH",
+    "Date": "2026-07-28",
+    "Open": 130,
+    "High": 0,
+    "Low": 122,
+    "Close": 122,
+    "Volume": 8514400
+  },
+  {
+    "Ticker": "DART",
+    "Date": "2026-07-28",
+    "Open": 123,
+    "High": 0,
+    "Low": 123,
+    "Close": 124,
+    "Volume": 67200
+  },
+  {
+    "Ticker": "DEFI",
+    "Date": "2026-07-28",
+    "Open": 105,
+    "High": 0,
+    "Low": 104,
+    "Close": 106,
+    "Volume": 6568700
+  },
+  {
+    "Ticker": "DEWA",
+    "Date": "2026-07-28",
+    "Open": 444,
+    "High": 0,
+    "Low": 442,
+    "Close": 444,
+    "Volume": 612874500
+  },
+  {
+    "Ticker": "DGIK",
+    "Date": "2026-07-28",
+    "Open": 129,
+    "High": 0,
+    "Low": 128,
+    "Close": 128,
+    "Volume": 1342100
+  },
+  {
+    "Ticker": "DILD",
+    "Date": "2026-07-28",
+    "Open": 115,
+    "High": 0,
+    "Low": 113,
+    "Close": 115,
+    "Volume": 3117100
+  },
+  {
+    "Ticker": "DKFT",
+    "Date": "2026-07-28",
+    "Open": 650,
+    "High": 0,
+    "Low": 635,
+    "Close": 655,
+    "Volume": 4828000
+  },
+  {
+    "Ticker": "DLTA",
+    "Date": "2026-07-28",
+    "Open": 1775,
+    "High": 0,
+    "Low": 1765,
+    "Close": 1775,
+    "Volume": 185700
+  },
+  {
+    "Ticker": "DMAS",
+    "Date": "2026-07-28",
+    "Open": 139,
+    "High": 0,
+    "Low": 138,
+    "Close": 139,
+    "Volume": 44237000
+  },
+  {
+    "Ticker": "DNAR",
+    "Date": "2026-07-28",
+    "Open": 121,
+    "High": 0,
+    "Low": 120,
+    "Close": 122,
+    "Volume": 8649600
+  },
+  {
+    "Ticker": "DNET",
+    "Date": "2026-07-28",
+    "Open": 9900,
+    "High": 0,
+    "Low": 9550,
+    "Close": 9675,
+    "Volume": 53400
+  },
+  {
+    "Ticker": "DOID",
+    "Date": "2026-07-28",
+    "Open": 220,
+    "High": 0,
+    "Low": 216,
+    "Close": 220,
+    "Volume": 936500
+  },
+  {
+    "Ticker": "DPNS",
+    "Date": "2026-07-28",
+    "Open": 306,
+    "High": 0,
+    "Low": 306,
+    "Close": 310,
+    "Volume": 272500
+  },
+  {
+    "Ticker": "DSFI",
+    "Date": "2026-07-28",
+    "Open": 80,
+    "High": 0,
+    "Low": 78,
+    "Close": 80,
+    "Volume": 6534400
+  },
+  {
+    "Ticker": "DSNG",
+    "Date": "2026-07-28",
+    "Open": 1260,
+    "High": 0,
+    "Low": 1260,
+    "Close": 1340,
+    "Volume": 7663100
+  },
+  {
+    "Ticker": "DSSA",
+    "Date": "2026-07-28",
+    "Open": 845,
+    "High": 0,
+    "Low": 825,
+    "Close": 830,
+    "Volume": 249927100
+  },
+  {
+    "Ticker": "DUTI",
+    "Date": "2026-07-28",
+    "Open": 4100,
+    "High": 0,
+    "Low": 4100,
+    "Close": 4290,
+    "Volume": 5400
+  },
+  {
+    "Ticker": "DVLA",
+    "Date": "2026-07-28",
+    "Open": 1585,
+    "High": 0,
+    "Low": 1570,
+    "Close": 1580,
+    "Volume": 12500
+  },
+  {
+    "Ticker": "DYAN",
+    "Date": "2026-07-28",
+    "Open": 79,
+    "High": 0,
+    "Low": 79,
+    "Close": 82,
+    "Volume": 2538900
+  },
+  {
+    "Ticker": "ECII",
+    "Date": "2026-07-28",
+    "Open": 159,
+    "High": 0,
+    "Low": 152,
+    "Close": 152,
+    "Volume": 3391000
+  },
+  {
+    "Ticker": "EKAD",
+    "Date": "2026-07-28",
+    "Open": 167,
+    "High": 0,
+    "Low": 166,
+    "Close": 167,
+    "Volume": 59900
+  },
+  {
+    "Ticker": "ELSA",
+    "Date": "2026-07-28",
+    "Open": 660,
+    "High": 0,
+    "Low": 655,
+    "Close": 685,
+    "Volume": 40390400
+  },
+  {
+    "Ticker": "ELTY",
+    "Date": "2026-07-28",
+    "Open": 36,
+    "High": 0,
+    "Low": 32,
+    "Close": 32,
+    "Volume": 104119500
+  },
+  {
+    "Ticker": "EMDE",
+    "Date": "2026-07-28",
+    "Open": 72,
+    "High": 0,
+    "Low": 69,
+    "Close": 69,
+    "Volume": 10212900
+  },
+  {
+    "Ticker": "EMTK",
+    "Date": "2026-07-28",
+    "Open": 520,
+    "High": 0,
+    "Low": 515,
+    "Close": 515,
+    "Volume": 17189300
+  },
+  {
+    "Ticker": "ENRG",
+    "Date": "2026-07-28",
+    "Open": 1410,
+    "High": 0,
+    "Low": 1290,
+    "Close": 1290,
+    "Volume": 111891300
+  },
+  {
+    "Ticker": "EPMT",
+    "Date": "2026-07-28",
+    "Open": 2270,
+    "High": 0,
+    "Low": 2270,
+    "Close": 2270,
+    "Volume": 9000
+  },
+  {
+    "Ticker": "ERAA",
+    "Date": "2026-07-28",
+    "Open": 392,
+    "High": 0,
+    "Low": 384,
+    "Close": 386,
+    "Volume": 57126300
+  },
+  {
+    "Ticker": "ERTX",
+    "Date": "2026-07-28",
+    "Open": 168,
+    "High": 0,
+    "Low": 166,
+    "Close": 168,
+    "Volume": 267700
+  },
+  {
+    "Ticker": "ESSA",
+    "Date": "2026-07-28",
+    "Open": 610,
+    "High": 0,
+    "Low": 600,
+    "Close": 605,
+    "Volume": 43753200
+  },
+  {
+    "Ticker": "ESTI",
+    "Date": "2026-07-28",
+    "Open": 135,
+    "High": 0,
+    "Low": 130,
+    "Close": 131,
+    "Volume": 4028100
+  },
+  {
+    "Ticker": "ETWA",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 70,
+    "Close": 70,
+    "Volume": 0
+  },
+  {
+    "Ticker": "EXCL",
+    "Date": "2026-07-28",
+    "Open": 2370,
+    "High": 0,
+    "Low": 2370,
+    "Close": 2440,
+    "Volume": 7592700
+  },
+  {
+    "Ticker": "FAST",
+    "Date": "2026-07-28",
+    "Open": 292,
+    "High": 0,
+    "Low": 280,
+    "Close": 282,
+    "Volume": 819100
+  },
+  {
+    "Ticker": "FASW",
+    "Date": "2026-07-28",
+    "Open": 5450,
+    "High": 0,
+    "Low": 5450,
+    "Close": 5450,
+    "Volume": 100
+  },
+  {
+    "Ticker": "FISH",
+    "Date": "2026-07-28",
+    "Open": 620,
+    "High": 0,
+    "Low": 605,
+    "Close": 610,
+    "Volume": 33600
+  },
+  {
+    "Ticker": "FMII",
+    "Date": "2026-07-28",
+    "Open": 242,
+    "High": 0,
+    "Low": 242,
+    "Close": 252,
+    "Volume": 21300
+  },
+  {
+    "Ticker": "FORU",
+    "Date": "2026-07-28",
+    "Open": 3020,
+    "High": 0,
+    "Low": 2790,
+    "Close": 3020,
+    "Volume": 709800
+  },
+  {
+    "Ticker": "FPNI",
+    "Date": "2026-07-28",
+    "Open": 314,
+    "High": 0,
+    "Low": 310,
+    "Close": 314,
+    "Volume": 724000
+  },
+  {
+    "Ticker": "GAMA",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 18,
+    "Close": 18,
+    "Volume": 0
+  },
+  {
+    "Ticker": "GDST",
+    "Date": "2026-07-28",
+    "Open": 103,
+    "High": 0,
+    "Low": 96,
+    "Close": 97,
+    "Volume": 93795000
+  },
+  {
+    "Ticker": "GDYR",
+    "Date": "2026-07-28",
+    "Open": 1090,
+    "High": 0,
+    "Low": 1080,
+    "Close": 1080,
+    "Volume": 32800
+  },
+  {
+    "Ticker": "GEMA",
+    "Date": "2026-07-28",
+    "Open": 81,
+    "High": 0,
+    "Low": 80,
+    "Close": 81,
+    "Volume": 202800
+  },
+  {
+    "Ticker": "GEMS",
+    "Date": "2026-07-28",
+    "Open": 6650,
+    "High": 0,
+    "Low": 6450,
+    "Close": 6450,
+    "Volume": 14200
+  },
+  {
+    "Ticker": "GGRM",
+    "Date": "2026-07-28",
+    "Open": 17550,
+    "High": 0,
+    "Low": 17550,
+    "Close": 18350,
+    "Volume": 2321200
+  },
+  {
+    "Ticker": "GIAA",
+    "Date": "2026-07-28",
+    "Open": 54,
+    "High": 0,
+    "Low": 53,
+    "Close": 53,
+    "Volume": 22347200
+  },
+  {
+    "Ticker": "GJTL",
+    "Date": "2026-07-28",
+    "Open": 1210,
+    "High": 0,
+    "Low": 1190,
+    "Close": 1200,
+    "Volume": 13794100
+  },
+  {
+    "Ticker": "GLOB",
+    "Date": "2026-07-28",
+    "Open": 155,
+    "High": 0,
+    "Low": 155,
+    "Close": 155,
+    "Volume": 124000
+  },
+  {
+    "Ticker": "GMTD",
+    "Date": "2026-07-28",
+    "Open": 1265,
+    "High": 0,
+    "Low": 1235,
+    "Close": 1400,
+    "Volume": 56500
+  },
+  {
+    "Ticker": "GOLD",
+    "Date": "2026-07-28",
+    "Open": 278,
+    "High": 0,
+    "Low": 262,
+    "Close": 266,
+    "Volume": 298700
+  },
+  {
+    "Ticker": "GOLL",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "GPRA",
+    "Date": "2026-07-28",
+    "Open": 100,
+    "High": 0,
+    "Low": 98,
+    "Close": 102,
+    "Volume": 129870200
+  },
+  {
+    "Ticker": "GSMF",
+    "Date": "2026-07-28",
+    "Open": 87,
+    "High": 0,
+    "Low": 86,
+    "Close": 87,
+    "Volume": 1518600
+  },
+  {
+    "Ticker": "GTBO",
+    "Date": "2026-07-28",
+    "Open": 160,
+    "High": 0,
+    "Low": 160,
+    "Close": 170,
+    "Volume": 1700
+  },
+  {
+    "Ticker": "GWSA",
+    "Date": "2026-07-28",
+    "Open": 125,
+    "High": 0,
+    "Low": 122,
+    "Close": 123,
+    "Volume": 183800
+  },
+  {
+    "Ticker": "GZCO",
+    "Date": "2026-07-28",
+    "Open": 151,
+    "High": 0,
+    "Low": 149,
+    "Close": 150,
+    "Volume": 2490300
+  },
+  {
+    "Ticker": "HADE",
+    "Date": "2026-07-28",
+    "Open": 18,
+    "High": 0,
+    "Low": 18,
+    "Close": 18,
+    "Volume": 972600
+  },
+  {
+    "Ticker": "HDFA",
+    "Date": "2026-07-28",
+    "Open": 87,
+    "High": 0,
+    "Low": 87,
+    "Close": 89,
+    "Volume": 631600
+  },
+  {
+    "Ticker": "HERO",
+    "Date": "2026-07-28",
+    "Open": 342,
+    "High": 0,
+    "Low": 330,
+    "Close": 338,
+    "Volume": 560900
+  },
+  {
+    "Ticker": "HEXA",
+    "Date": "2026-07-28",
+    "Open": 4480,
+    "High": 0,
+    "Low": 4450,
+    "Close": 4460,
+    "Volume": 141700
+  },
+  {
+    "Ticker": "HITS",
+    "Date": "2026-07-28",
+    "Open": 191,
+    "High": 0,
+    "Low": 116,
+    "Close": 116,
+    "Volume": 16009800
+  },
+  {
+    "Ticker": "HMSP",
+    "Date": "2026-07-28",
+    "Open": 715,
+    "High": 0,
+    "Low": 715,
+    "Close": 720,
+    "Volume": 9929000
+  },
+  {
+    "Ticker": "HOME",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 703700
+  },
+  {
+    "Ticker": "HOTL",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "HRUM",
+    "Date": "2026-07-28",
+    "Open": 800,
+    "High": 0,
+    "Low": 790,
+    "Close": 800,
+    "Volume": 4213200
+  },
+  {
+    "Ticker": "IATA",
+    "Date": "2026-07-28",
+    "Open": 59,
+    "High": 0,
+    "Low": 57,
+    "Close": 58,
+    "Volume": 105322300
+  },
+  {
+    "Ticker": "IBFN",
+    "Date": "2026-07-28",
+    "Open": 74,
+    "High": 0,
+    "Low": 62,
+    "Close": 63,
+    "Volume": 799400
+  },
+  {
+    "Ticker": "IBST",
+    "Date": "2026-07-28",
+    "Open": 8450,
+    "High": 0,
+    "Low": 8450,
+    "Close": 8475,
+    "Volume": 900
+  },
+  {
+    "Ticker": "ICBP",
+    "Date": "2026-07-28",
+    "Open": 6975,
+    "High": 0,
+    "Low": 6900,
+    "Close": 6950,
+    "Volume": 3002700
+  },
+  {
+    "Ticker": "ICON",
+    "Date": "2026-07-28",
+    "Open": 105,
+    "High": 0,
+    "Low": 103,
+    "Close": 104,
+    "Volume": 5819400
+  },
+  {
+    "Ticker": "IGAR",
+    "Date": "2026-07-28",
+    "Open": 418,
+    "High": 0,
+    "Low": 414,
+    "Close": 424,
+    "Volume": 12600
+  },
+  {
+    "Ticker": "IIKP",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 200
+  },
+  {
+    "Ticker": "IKAI",
+    "Date": "2026-07-28",
+    "Open": 20,
+    "High": 0,
+    "Low": 20,
+    "Close": 20,
+    "Volume": 18644100
+  },
+  {
+    "Ticker": "IKBI",
+    "Date": "2026-07-28",
+    "Open": 545,
+    "High": 0,
+    "Low": 535,
+    "Close": 545,
+    "Volume": 51200
+  },
+  {
+    "Ticker": "IMAS",
+    "Date": "2026-07-28",
+    "Open": 865,
+    "High": 0,
+    "Low": 820,
+    "Close": 855,
+    "Volume": 71900
+  },
+  {
+    "Ticker": "IMJS",
+    "Date": "2026-07-28",
+    "Open": 146,
+    "High": 0,
+    "Low": 145,
+    "Close": 148,
+    "Volume": 1226100
+  },
+  {
+    "Ticker": "IMPC",
+    "Date": "2026-07-28",
+    "Open": 1530,
+    "High": 0,
+    "Low": 1485,
+    "Close": 1490,
+    "Volume": 7872800
+  },
+  {
+    "Ticker": "INAF",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 126,
+    "Close": 126,
+    "Volume": 0
+  },
+  {
+    "Ticker": "INAI",
+    "Date": "2026-07-28",
+    "Open": 174,
+    "High": 0,
+    "Low": 157,
+    "Close": 178,
+    "Volume": 40926900
+  },
+  {
+    "Ticker": "INCI",
+    "Date": "2026-07-28",
+    "Open": 645,
+    "High": 0,
+    "Low": 645,
+    "Close": 660,
+    "Volume": 34700
+  },
+  {
+    "Ticker": "INCO",
+    "Date": "2026-07-28",
+    "Open": 4620,
+    "High": 0,
+    "Low": 4620,
+    "Close": 4750,
+    "Volume": 4743100
+  },
+  {
+    "Ticker": "INDF",
+    "Date": "2026-07-28",
+    "Open": 6900,
+    "High": 0,
+    "Low": 6800,
+    "Close": 6850,
+    "Volume": 5868800
+  },
+  {
+    "Ticker": "INDR",
+    "Date": "2026-07-28",
+    "Open": 1990,
+    "High": 0,
+    "Low": 1950,
+    "Close": 1985,
+    "Volume": 900
+  },
+  {
+    "Ticker": "INDS",
+    "Date": "2026-07-28",
+    "Open": 274,
+    "High": 0,
+    "Low": 268,
+    "Close": 272,
+    "Volume": 605500
+  },
+  {
+    "Ticker": "INDX",
+    "Date": "2026-07-28",
+    "Open": 60,
+    "High": 0,
+    "Low": 58,
+    "Close": 60,
+    "Volume": 1636400
+  },
+  {
+    "Ticker": "INDY",
+    "Date": "2026-07-28",
+    "Open": 2660,
+    "High": 0,
+    "Low": 2570,
+    "Close": 2610,
+    "Volume": 50728300
+  },
+  {
+    "Ticker": "INKP",
+    "Date": "2026-07-28",
+    "Open": 8150,
+    "High": 0,
+    "Low": 7975,
+    "Close": 8000,
+    "Volume": 5275400
+  },
+  {
+    "Ticker": "INPC",
+    "Date": "2026-07-28",
+    "Open": 137,
+    "High": 0,
+    "Low": 136,
+    "Close": 136,
+    "Volume": 3358000
+  },
+  {
+    "Ticker": "INPP",
+    "Date": "2026-07-28",
+    "Open": 680,
+    "High": 0,
+    "Low": 680,
+    "Close": 695,
+    "Volume": 305700
+  },
+  {
+    "Ticker": "INRU",
+    "Date": "2026-07-28",
+    "Open": 605,
+    "High": 0,
+    "Low": 590,
+    "Close": 590,
+    "Volume": 34500
+  },
+  {
+    "Ticker": "INTA",
+    "Date": "2026-07-28",
+    "Open": 65,
+    "High": 0,
+    "Low": 61,
+    "Close": 61,
+    "Volume": 124400
+  },
+  {
+    "Ticker": "INTD",
+    "Date": "2026-07-28",
+    "Open": 234,
+    "High": 0,
+    "Low": 234,
+    "Close": 250,
+    "Volume": 1040600
+  },
+  {
+    "Ticker": "INTP",
+    "Date": "2026-07-28",
+    "Open": 4560,
+    "High": 0,
+    "Low": 4550,
+    "Close": 4580,
+    "Volume": 228800
+  },
+  {
+    "Ticker": "IPOL",
+    "Date": "2026-07-28",
+    "Open": 107,
+    "High": 0,
+    "Low": 105,
+    "Close": 105,
+    "Volume": 377900
+  },
+  {
+    "Ticker": "ISAT",
+    "Date": "2026-07-28",
+    "Open": 1920,
+    "High": 0,
+    "Low": 1920,
+    "Close": 1950,
+    "Volume": 19838400
+  },
+  {
+    "Ticker": "ISSP",
+    "Date": "2026-07-28",
+    "Open": 412,
+    "High": 0,
+    "Low": 412,
+    "Close": 428,
+    "Volume": 2909800
+  },
+  {
+    "Ticker": "ITMA",
+    "Date": "2026-07-28",
+    "Open": 1395,
+    "High": 0,
+    "Low": 1385,
+    "Close": 1385,
+    "Volume": 9900
+  },
+  {
+    "Ticker": "ITMG",
+    "Date": "2026-07-28",
+    "Open": 24425,
+    "High": 0,
+    "Low": 24175,
+    "Close": 24225,
+    "Volume": 988600
+  },
+  {
+    "Ticker": "JAWA",
+    "Date": "2026-07-28",
+    "Open": 120,
+    "High": 0,
+    "Low": 118,
+    "Close": 121,
+    "Volume": 883100
+  },
+  {
+    "Ticker": "JECC",
+    "Date": "2026-07-28",
+    "Open": 615,
+    "High": 0,
+    "Low": 615,
+    "Close": 615,
+    "Volume": 38600
+  },
+  {
+    "Ticker": "JIHD",
+    "Date": "2026-07-28",
+    "Open": 436,
+    "High": 0,
+    "Low": 418,
+    "Close": 422,
+    "Volume": 210300
+  },
+  {
+    "Ticker": "JKON",
+    "Date": "2026-07-28",
+    "Open": 66,
+    "High": 0,
+    "Low": 66,
+    "Close": 66,
+    "Volume": 1287300
+  },
+  {
+    "Ticker": "JPFA",
+    "Date": "2026-07-28",
+    "Open": 2100,
+    "High": 0,
+    "Low": 2080,
+    "Close": 2100,
+    "Volume": 6026100
+  },
+  {
+    "Ticker": "JRPT",
+    "Date": "2026-07-28",
+    "Open": 1080,
+    "High": 0,
+    "Low": 1075,
+    "Close": 1080,
+    "Volume": 660200
+  },
+  {
+    "Ticker": "JSMR",
+    "Date": "2026-07-28",
+    "Open": 2690,
+    "High": 0,
+    "Low": 2680,
+    "Close": 2680,
+    "Volume": 1006700
+  },
+  {
+    "Ticker": "JSPT",
+    "Date": "2026-07-28",
+    "Open": 1400,
+    "High": 0,
+    "Low": 1350,
+    "Close": 1400,
+    "Volume": 8400
+  },
+  {
+    "Ticker": "JTPE",
+    "Date": "2026-07-28",
+    "Open": 610,
+    "High": 0,
+    "Low": 600,
+    "Close": 615,
+    "Volume": 879300
+  },
+  {
+    "Ticker": "KAEF",
+    "Date": "2026-07-28",
+    "Open": 446,
+    "High": 0,
+    "Low": 444,
+    "Close": 446,
+    "Volume": 237800
+  },
+  {
+    "Ticker": "KARW",
+    "Date": "2026-07-28",
+    "Open": 214,
+    "High": 0,
+    "Low": 212,
+    "Close": 212,
+    "Volume": 76100
+  },
+  {
+    "Ticker": "KBLI",
+    "Date": "2026-07-28",
+    "Open": 322,
+    "High": 0,
+    "Low": 318,
+    "Close": 322,
+    "Volume": 298600
+  },
+  {
+    "Ticker": "KBLM",
+    "Date": "2026-07-28",
+    "Open": 290,
+    "High": 0,
+    "Low": 286,
+    "Close": 296,
+    "Volume": 72200
+  },
+  {
+    "Ticker": "KBLV",
+    "Date": "2026-07-28",
+    "Open": 119,
+    "High": 0,
+    "Low": 118,
+    "Close": 124,
+    "Volume": 43455600
+  },
+  {
+    "Ticker": "KBRI",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "KDSI",
+    "Date": "2026-07-28",
+    "Open": 454,
+    "High": 0,
+    "Low": 440,
+    "Close": 450,
+    "Volume": 1700
+  },
+  {
+    "Ticker": "KIAS",
+    "Date": "2026-07-28",
+    "Open": 20,
+    "High": 0,
+    "Low": 20,
+    "Close": 21,
+    "Volume": 41100
+  },
+  {
+    "Ticker": "KICI",
+    "Date": "2026-07-28",
+    "Open": 200,
+    "High": 0,
+    "Low": 190,
+    "Close": 193,
+    "Volume": 388100
+  },
+  {
+    "Ticker": "KIJA",
+    "Date": "2026-07-28",
+    "Open": 129,
+    "High": 0,
+    "Low": 123,
+    "Close": 125,
+    "Volume": 36275300
+  },
+  {
+    "Ticker": "KKGI",
+    "Date": "2026-07-28",
+    "Open": 278,
+    "High": 0,
+    "Low": 266,
+    "Close": 272,
+    "Volume": 988300
+  },
+  {
+    "Ticker": "KLBF",
+    "Date": "2026-07-28",
+    "Open": 715,
+    "High": 0,
+    "Low": 695,
+    "Close": 700,
+    "Volume": 87568200
+  },
+  {
+    "Ticker": "KOBX",
+    "Date": "2026-07-28",
+    "Open": 147,
+    "High": 0,
+    "Low": 146,
+    "Close": 198,
+    "Volume": 129816400
+  },
+  {
+    "Ticker": "KOIN",
+    "Date": "2026-07-28",
+    "Open": 79,
+    "High": 0,
+    "Low": 78,
+    "Close": 78,
+    "Volume": 61500
+  },
+  {
+    "Ticker": "KONI",
+    "Date": "2026-07-28",
+    "Open": 2430,
+    "High": 0,
+    "Low": 2400,
+    "Close": 2420,
+    "Volume": 11000
+  },
+  {
+    "Ticker": "KOPI",
+    "Date": "2026-07-28",
+    "Open": 194,
+    "High": 0,
+    "Low": 194,
+    "Close": 208,
+    "Volume": 28884500
+  },
+  {
+    "Ticker": "KPIG",
+    "Date": "2026-07-28",
+    "Open": 82,
+    "High": 0,
+    "Low": 81,
+    "Close": 82,
+    "Volume": 92388300
+  },
+  {
+    "Ticker": "KRAS",
+    "Date": "2026-07-28",
+    "Open": 224,
+    "High": 0,
+    "Low": 220,
+    "Close": 224,
+    "Volume": 4312600
+  },
+  {
+    "Ticker": "KREN",
+    "Date": "2026-07-28",
+    "Open": 15,
+    "High": 0,
+    "Low": 13,
+    "Close": 13,
+    "Volume": 18517900
+  },
+  {
+    "Ticker": "LAPD",
+    "Date": "2026-07-28",
+    "Open": 64,
+    "High": 0,
+    "Low": 63,
+    "Close": 64,
+    "Volume": 8039700
+  },
+  {
+    "Ticker": "LCGP",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 114,
+    "Volume": 0
+  },
+  {
+    "Ticker": "LEAD",
+    "Date": "2026-07-28",
+    "Open": 102,
+    "High": 0,
+    "Low": 101,
+    "Close": 101,
+    "Volume": 9663800
+  },
+  {
+    "Ticker": "LINK",
+    "Date": "2026-07-28",
+    "Open": 1395,
+    "High": 0,
+    "Low": 1395,
+    "Close": 1400,
+    "Volume": 2700
+  },
+  {
+    "Ticker": "LION",
+    "Date": "2026-07-28",
+    "Open": 370,
+    "High": 0,
+    "Low": 338,
+    "Close": 344,
+    "Volume": 590500
+  },
+  {
+    "Ticker": "LMAS",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "LMPI",
+    "Date": "2026-07-28",
+    "Open": 142,
+    "High": 0,
+    "Low": 138,
+    "Close": 146,
+    "Volume": 13207500
+  },
+  {
+    "Ticker": "LMSH",
+    "Date": "2026-07-28",
+    "Open": 256,
+    "High": 0,
+    "Low": 256,
+    "Close": 256,
+    "Volume": 100
+  },
+  {
+    "Ticker": "LPCK",
+    "Date": "2026-07-28",
+    "Open": 510,
+    "High": 0,
+    "Low": 505,
+    "Close": 515,
+    "Volume": 366100
+  },
+  {
+    "Ticker": "LPGI",
+    "Date": "2026-07-28",
+    "Open": 640,
+    "High": 0,
+    "Low": 620,
+    "Close": 635,
+    "Volume": 4500
+  },
+  {
+    "Ticker": "LPIN",
+    "Date": "2026-07-28",
+    "Open": 416,
+    "High": 0,
+    "Low": 414,
+    "Close": 418,
+    "Volume": 37400
+  },
+  {
+    "Ticker": "LPKR",
+    "Date": "2026-07-28",
+    "Open": 63,
+    "High": 0,
+    "Low": 61,
+    "Close": 61,
+    "Volume": 46354200
+  },
+  {
+    "Ticker": "LPLI",
+    "Date": "2026-07-28",
+    "Open": 256,
+    "High": 0,
+    "Low": 242,
+    "Close": 252,
+    "Volume": 60000
+  },
+  {
+    "Ticker": "LPPF",
+    "Date": "2026-07-28",
+    "Open": 1570,
+    "High": 0,
+    "Low": 1525,
+    "Close": 1530,
+    "Volume": 2013100
+  },
+  {
+    "Ticker": "LPPS",
+    "Date": "2026-07-28",
+    "Open": 81,
+    "High": 0,
+    "Low": 78,
+    "Close": 80,
+    "Volume": 1257000
+  },
+  {
+    "Ticker": "LRNA",
+    "Date": "2026-07-28",
+    "Open": 184,
+    "High": 0,
+    "Low": 181,
+    "Close": 188,
+    "Volume": 11581500
+  },
+  {
+    "Ticker": "LSIP",
+    "Date": "2026-07-28",
+    "Open": 1365,
+    "High": 0,
+    "Low": 1365,
+    "Close": 1385,
+    "Volume": 5138000
+  },
+  {
+    "Ticker": "LTLS",
+    "Date": "2026-07-28",
+    "Open": 755,
+    "High": 0,
+    "Low": 750,
+    "Close": 765,
+    "Volume": 185800
+  },
+  {
+    "Ticker": "MAGP",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "MAIN",
+    "Date": "2026-07-28",
+    "Open": 695,
+    "High": 0,
+    "Low": 695,
+    "Close": 705,
+    "Volume": 329900
+  },
+  {
+    "Ticker": "MAPI",
+    "Date": "2026-07-28",
+    "Open": 1425,
+    "High": 0,
+    "Low": 1360,
+    "Close": 1430,
+    "Volume": 2508700
+  },
+  {
+    "Ticker": "MAYA",
+    "Date": "2026-07-28",
+    "Open": 200,
+    "High": 0,
+    "Low": 198,
+    "Close": 199,
+    "Volume": 67600
+  },
+  {
+    "Ticker": "MBAP",
+    "Date": "2026-07-28",
+    "Open": 1405,
+    "High": 0,
+    "Low": 1400,
+    "Close": 1430,
+    "Volume": 38300
+  },
+  {
+    "Ticker": "MBSS",
+    "Date": "2026-07-28",
+    "Open": 2700,
+    "High": 0,
+    "Low": 2650,
+    "Close": 2690,
+    "Volume": 612400
+  },
+  {
+    "Ticker": "MBTO",
+    "Date": "2026-07-28",
+    "Open": 120,
+    "High": 0,
+    "Low": 118,
+    "Close": 120,
+    "Volume": 704600
+  },
+  {
+    "Ticker": "MCOR",
+    "Date": "2026-07-28",
+    "Open": 69,
+    "High": 0,
+    "Low": 67,
+    "Close": 68,
+    "Volume": 534400
+  },
+  {
+    "Ticker": "MDIA",
+    "Date": "2026-07-28",
+    "Open": 127,
+    "High": 0,
+    "Low": 123,
+    "Close": 131,
+    "Volume": 513235600
+  },
+  {
+    "Ticker": "MDKA",
+    "Date": "2026-07-28",
+    "Open": 2620,
+    "High": 0,
+    "Low": 2600,
+    "Close": 2630,
+    "Volume": 15188100
+  },
+  {
+    "Ticker": "MDLN",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 14487600
+  },
+  {
+    "Ticker": "MDRN",
+    "Date": "2026-07-28",
+    "Open": 28,
+    "High": 0,
+    "Low": 26,
+    "Close": 26,
+    "Volume": 3269700
+  },
+  {
+    "Ticker": "MEDC",
+    "Date": "2026-07-28",
+    "Open": 1295,
+    "High": 0,
+    "Low": 1250,
+    "Close": 1265,
+    "Volume": 38097500
+  },
+  {
+    "Ticker": "MEGA",
+    "Date": "2026-07-28",
+    "Open": 1995,
+    "High": 0,
+    "Low": 1975,
+    "Close": 1985,
+    "Volume": 14000
+  },
+  {
+    "Ticker": "MERK",
+    "Date": "2026-07-28",
+    "Open": 4030,
+    "High": 0,
+    "Low": 3910,
+    "Close": 3920,
+    "Volume": 28700
+  },
+  {
+    "Ticker": "META",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 238,
+    "Close": 238,
+    "Volume": 0
+  },
+  {
+    "Ticker": "MFMI",
+    "Date": "2026-07-28",
+    "Open": 1300,
+    "High": 0,
+    "Low": 1300,
+    "Close": 1300,
+    "Volume": 3700
+  },
+  {
+    "Ticker": "MGNA",
+    "Date": "2026-07-28",
+    "Open": 90,
+    "High": 0,
+    "Low": 89,
+    "Close": 90,
+    "Volume": 417200
+  },
+  {
+    "Ticker": "MICE",
+    "Date": "2026-07-28",
+    "Open": 525,
+    "High": 0,
+    "Low": 515,
+    "Close": 515,
+    "Volume": 15700
+  },
+  {
+    "Ticker": "MIDI",
+    "Date": "2026-07-28",
+    "Open": 288,
+    "High": 0,
+    "Low": 280,
+    "Close": 288,
+    "Volume": 8932200
+  },
+  {
+    "Ticker": "MIKA",
+    "Date": "2026-07-28",
+    "Open": 1755,
+    "High": 0,
+    "Low": 1750,
+    "Close": 1770,
+    "Volume": 2647000
+  },
+  {
+    "Ticker": "MIRA",
+    "Date": "2026-07-28",
+    "Open": 21,
+    "High": 0,
+    "Low": 21,
+    "Close": 22,
+    "Volume": 2566900
+  },
+  {
+    "Ticker": "MITI",
+    "Date": "2026-07-28",
+    "Open": 165,
+    "High": 0,
+    "Low": 163,
+    "Close": 163,
+    "Volume": 1271700
+  },
+  {
+    "Ticker": "MKPI",
+    "Date": "2026-07-28",
+    "Open": 21700,
+    "High": 0,
+    "Low": 21550,
+    "Close": 21750,
+    "Volume": 42900
+  },
+  {
+    "Ticker": "MLBI",
+    "Date": "2026-07-28",
+    "Open": 6325,
+    "High": 0,
+    "Low": 6325,
+    "Close": 6425,
+    "Volume": 1297600
+  },
+  {
+    "Ticker": "MLIA",
+    "Date": "2026-07-28",
+    "Open": 232,
+    "High": 0,
+    "Low": 230,
+    "Close": 232,
+    "Volume": 27500
+  },
+  {
+    "Ticker": "MLPL",
+    "Date": "2026-07-28",
+    "Open": 95,
+    "High": 0,
+    "Low": 93,
+    "Close": 93,
+    "Volume": 16180600
+  },
+  {
+    "Ticker": "MLPT",
+    "Date": "2026-07-28",
+    "Open": 1615,
+    "High": 0,
+    "Low": 1470,
+    "Close": 1495,
+    "Volume": 7384900
+  },
+  {
+    "Ticker": "MMLP",
+    "Date": "2026-07-28",
+    "Open": 290,
+    "High": 0,
+    "Low": 280,
+    "Close": 288,
+    "Volume": 1214200
+  },
+  {
+    "Ticker": "MNCN",
+    "Date": "2026-07-28",
+    "Open": 206,
+    "High": 0,
+    "Low": 202,
+    "Close": 204,
+    "Volume": 33232800
+  },
+  {
+    "Ticker": "MPMX",
+    "Date": "2026-07-28",
+    "Open": 975,
+    "High": 0,
+    "Low": 975,
+    "Close": 985,
+    "Volume": 1359000
+  },
+  {
+    "Ticker": "MPPA",
+    "Date": "2026-07-28",
+    "Open": 52,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 38424900
+  },
+  {
+    "Ticker": "MRAT",
+    "Date": "2026-07-28",
+    "Open": 444,
+    "High": 0,
+    "Low": 440,
+    "Close": 442,
+    "Volume": 87200
+  },
+  {
+    "Ticker": "MREI",
+    "Date": "2026-07-28",
+    "Open": 965,
+    "High": 0,
+    "Low": 920,
+    "Close": 920,
+    "Volume": 700
+  },
+  {
+    "Ticker": "MSKY",
+    "Date": "2026-07-28",
+    "Open": 58,
+    "High": 0,
+    "Low": 57,
+    "Close": 58,
+    "Volume": 15471300
+  },
+  {
+    "Ticker": "MTDL",
+    "Date": "2026-07-28",
+    "Open": 510,
+    "High": 0,
+    "Low": 505,
+    "Close": 510,
+    "Volume": 3764900
+  },
+  {
+    "Ticker": "MTFN",
+    "Date": "2026-07-28",
+    "Open": 12,
+    "High": 0,
+    "Low": 12,
+    "Close": 13,
+    "Volume": 21343300
+  },
+  {
+    "Ticker": "MTLA",
+    "Date": "2026-07-28",
+    "Open": 505,
+    "High": 0,
+    "Low": 505,
+    "Close": 505,
+    "Volume": 9400
+  },
+  {
+    "Ticker": "MTSM",
+    "Date": "2026-07-28",
+    "Open": 460,
+    "High": 0,
+    "Low": 460,
+    "Close": 500,
+    "Volume": 8700
+  },
+  {
+    "Ticker": "MYOH",
+    "Date": "2026-07-28",
+    "Open": 1050,
+    "High": 0,
+    "Low": 1025,
+    "Close": 1040,
+    "Volume": 26300
+  },
+  {
+    "Ticker": "MYOR",
+    "Date": "2026-07-28",
+    "Open": 1735,
+    "High": 0,
+    "Low": 1710,
+    "Close": 1710,
+    "Volume": 2411100
+  },
+  {
+    "Ticker": "MYTX",
+    "Date": "2026-07-28",
+    "Open": 41,
+    "High": 0,
+    "Low": 41,
+    "Close": 41,
+    "Volume": 48300
+  },
+  {
+    "Ticker": "NELY",
+    "Date": "2026-07-28",
+    "Open": 204,
+    "High": 0,
+    "Low": 199,
+    "Close": 200,
+    "Volume": 2061500
+  },
+  {
+    "Ticker": "NIKL",
+    "Date": "2026-07-28",
+    "Open": 182,
+    "High": 0,
+    "Low": 182,
+    "Close": 184,
+    "Volume": 1954300
+  },
+  {
+    "Ticker": "NIRO",
+    "Date": "2026-07-28",
+    "Open": 148,
+    "High": 0,
+    "Low": 130,
+    "Close": 139,
+    "Volume": 3793700
+  },
+  {
+    "Ticker": "NISP",
+    "Date": "2026-07-28",
+    "Open": 1255,
+    "High": 0,
+    "Low": 1245,
+    "Close": 1255,
+    "Volume": 2024000
+  },
+  {
+    "Ticker": "NOBU",
+    "Date": "2026-07-28",
+    "Open": 436,
+    "High": 0,
+    "Low": 434,
+    "Close": 440,
+    "Volume": 3955700
+  },
+  {
+    "Ticker": "NRCA",
+    "Date": "2026-07-28",
+    "Open": 494,
+    "High": 0,
+    "Low": 470,
+    "Close": 480,
+    "Volume": 2917400
+  },
+  {
+    "Ticker": "OCAP",
+    "Date": "2026-07-28",
+    "Open": 159,
+    "High": 0,
+    "Low": 159,
+    "Close": 159,
+    "Volume": 100
+  },
+  {
+    "Ticker": "OKAS",
+    "Date": "2026-07-28",
+    "Open": 101,
+    "High": 0,
+    "Low": 101,
+    "Close": 103,
+    "Volume": 2100600
+  },
+  {
+    "Ticker": "OMRE",
+    "Date": "2026-07-28",
+    "Open": 1050,
+    "High": 0,
+    "Low": 995,
+    "Close": 1000,
+    "Volume": 8500
+  },
+  {
+    "Ticker": "PADI",
+    "Date": "2026-07-28",
+    "Open": 80,
+    "High": 0,
+    "Low": 76,
+    "Close": 76,
+    "Volume": 490929800
+  },
+  {
+    "Ticker": "PALM",
+    "Date": "2026-07-28",
+    "Open": 306,
+    "High": 0,
+    "Low": 300,
+    "Close": 306,
+    "Volume": 127500
+  },
+  {
+    "Ticker": "PANR",
+    "Date": "2026-07-28",
+    "Open": 404,
+    "High": 0,
+    "Low": 404,
+    "Close": 410,
+    "Volume": 4100
+  },
+  {
+    "Ticker": "PANS",
+    "Date": "2026-07-28",
+    "Open": 1575,
+    "High": 0,
+    "Low": 1560,
+    "Close": 1570,
+    "Volume": 113500
+  },
+  {
+    "Ticker": "PBRX",
+    "Date": "2026-07-28",
+    "Open": 26,
+    "High": 0,
+    "Low": 26,
+    "Close": 27,
+    "Volume": 1228000
+  },
+  {
+    "Ticker": "PDES",
+    "Date": "2026-07-28",
+    "Open": 390,
+    "High": 0,
+    "Low": 388,
+    "Close": 400,
+    "Volume": 8400
+  },
+  {
+    "Ticker": "PEGE",
+    "Date": "2026-07-28",
+    "Open": 92,
+    "High": 0,
+    "Low": 90,
+    "Close": 91,
+    "Volume": 19020600
+  },
+  {
+    "Ticker": "PGAS",
+    "Date": "2026-07-28",
+    "Open": 1530,
+    "High": 0,
+    "Low": 1495,
+    "Close": 1495,
+    "Volume": 43077800
+  },
+  {
+    "Ticker": "PGLI",
+    "Date": "2026-07-28",
+    "Open": 192,
+    "High": 0,
+    "Low": 186,
+    "Close": 192,
+    "Volume": 4798200
+  },
+  {
+    "Ticker": "PICO",
+    "Date": "2026-07-28",
+    "Open": 130,
+    "High": 0,
+    "Low": 123,
+    "Close": 131,
+    "Volume": 601000
+  },
+  {
+    "Ticker": "PJAA",
+    "Date": "2026-07-28",
+    "Open": 454,
+    "High": 0,
+    "Low": 450,
+    "Close": 454,
+    "Volume": 40700
+  },
+  {
+    "Ticker": "PKPK",
+    "Date": "2026-07-28",
+    "Open": 3700,
+    "High": 0,
+    "Low": 3700,
+    "Close": 3800,
+    "Volume": 695500
+  },
+  {
+    "Ticker": "PLAS",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "PLIN",
+    "Date": "2026-07-28",
+    "Open": 2510,
+    "High": 0,
+    "Low": 2510,
+    "Close": 2510,
+    "Volume": 700
+  },
+  {
+    "Ticker": "PNBN",
+    "Date": "2026-07-28",
+    "Open": 875,
+    "High": 0,
+    "Low": 875,
+    "Close": 890,
+    "Volume": 799100
+  },
+  {
+    "Ticker": "PNBS",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 1365900
+  },
+  {
+    "Ticker": "PNIN",
+    "Date": "2026-07-28",
+    "Open": 720,
+    "High": 0,
+    "Low": 705,
+    "Close": 705,
+    "Volume": 544200
+  },
+  {
+    "Ticker": "PNLF",
+    "Date": "2026-07-28",
+    "Open": 226,
+    "High": 0,
+    "Low": 222,
+    "Close": 226,
+    "Volume": 15398300
+  },
+  {
+    "Ticker": "PSAB",
+    "Date": "2026-07-28",
+    "Open": 430,
+    "High": 0,
+    "Low": 422,
+    "Close": 424,
+    "Volume": 73957000
+  },
+  {
+    "Ticker": "PSDN",
+    "Date": "2026-07-28",
+    "Open": 126,
+    "High": 0,
+    "Low": 118,
+    "Close": 121,
+    "Volume": 9992200
+  },
+  {
+    "Ticker": "PSKT",
+    "Date": "2026-07-28",
+    "Open": 212,
+    "High": 0,
+    "Low": 206,
+    "Close": 218,
+    "Volume": 13113000
+  },
+  {
+    "Ticker": "PTBA",
+    "Date": "2026-07-28",
+    "Open": 2350,
+    "High": 0,
+    "Low": 2330,
+    "Close": 2330,
+    "Volume": 9691400
+  },
+  {
+    "Ticker": "PTIS",
+    "Date": "2026-07-28",
+    "Open": 270,
+    "High": 0,
+    "Low": 262,
+    "Close": 264,
+    "Volume": 12300
+  },
+  {
+    "Ticker": "PTPP",
+    "Date": "2026-07-28",
+    "Open": 202,
+    "High": 0,
+    "Low": 199,
+    "Close": 202,
+    "Volume": 3996300
+  },
+  {
+    "Ticker": "PTRO",
+    "Date": "2026-07-28",
+    "Open": 4710,
+    "High": 0,
+    "Low": 4680,
+    "Close": 4680,
+    "Volume": 33956900
+  },
+  {
+    "Ticker": "PTSN",
+    "Date": "2026-07-28",
+    "Open": 264,
+    "High": 0,
+    "Low": 260,
+    "Close": 262,
+    "Volume": 344100
+  },
+  {
+    "Ticker": "PTSP",
+    "Date": "2026-07-28",
+    "Open": 920,
+    "High": 0,
+    "Low": 870,
+    "Close": 895,
+    "Volume": 10300
+  },
+  {
+    "Ticker": "PUDP",
+    "Date": "2026-07-28",
+    "Open": 306,
+    "High": 0,
+    "Low": 300,
+    "Close": 306,
+    "Volume": 35700
+  },
+  {
+    "Ticker": "PWON",
+    "Date": "2026-07-28",
+    "Open": 262,
+    "High": 0,
+    "Low": 260,
+    "Close": 262,
+    "Volume": 27128000
+  },
+  {
+    "Ticker": "PYFA",
+    "Date": "2026-07-28",
+    "Open": 212,
+    "High": 0,
+    "Low": 208,
+    "Close": 212,
+    "Volume": 3476600
+  },
+  {
+    "Ticker": "RAJA",
+    "Date": "2026-07-28",
+    "Open": 885,
+    "High": 0,
+    "Low": 880,
+    "Close": 900,
+    "Volume": 145426200
+  },
+  {
+    "Ticker": "RALS",
+    "Date": "2026-07-28",
+    "Open": 382,
+    "High": 0,
+    "Low": 376,
+    "Close": 378,
+    "Volume": 1750500
+  },
+  {
+    "Ticker": "RANC",
+    "Date": "2026-07-28",
+    "Open": 515,
+    "High": 0,
+    "Low": 505,
+    "Close": 520,
+    "Volume": 20000
+  },
+  {
+    "Ticker": "RBMS",
+    "Date": "2026-07-28",
+    "Open": 66,
+    "High": 0,
+    "Low": 65,
+    "Close": 65,
+    "Volume": 11259500
+  },
+  {
+    "Ticker": "RDTX",
+    "Date": "2026-07-28",
+    "Open": 13600,
+    "High": 0,
+    "Low": 13600,
+    "Close": 13600,
+    "Volume": 2400
+  },
+  {
+    "Ticker": "RELI",
+    "Date": "2026-07-28",
+    "Open": 484,
+    "High": 0,
+    "Low": 460,
+    "Close": 486,
+    "Volume": 24400
+  },
+  {
+    "Ticker": "RICY",
+    "Date": "2026-07-28",
+    "Open": 78,
+    "High": 0,
+    "Low": 76,
+    "Close": 78,
+    "Volume": 62005400
+  },
+  {
+    "Ticker": "RIGS",
+    "Date": "2026-07-28",
+    "Open": 670,
+    "High": 0,
+    "Low": 670,
+    "Close": 675,
+    "Volume": 42600
+  },
+  {
+    "Ticker": "RIMO",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 500
+  },
+  {
+    "Ticker": "RODA",
+    "Date": "2026-07-28",
+    "Open": 61,
+    "High": 0,
+    "Low": 59,
+    "Close": 60,
+    "Volume": 3647500
+  },
+  {
+    "Ticker": "ROTI",
+    "Date": "2026-07-28",
+    "Open": 595,
+    "High": 0,
+    "Low": 595,
+    "Close": 600,
+    "Volume": 72700
+  },
+  {
+    "Ticker": "RUIS",
+    "Date": "2026-07-28",
+    "Open": 204,
+    "High": 0,
+    "Low": 200,
+    "Close": 200,
+    "Volume": 65400
+  },
+  {
+    "Ticker": "SAFE",
+    "Date": "2026-07-28",
+    "Open": 372,
+    "High": 0,
+    "Low": 368,
+    "Close": 376,
+    "Volume": 105600
+  },
+  {
+    "Ticker": "SAME",
+    "Date": "2026-07-28",
+    "Open": 302,
+    "High": 0,
+    "Low": 298,
+    "Close": 298,
+    "Volume": 322100
+  },
+  {
+    "Ticker": "SCCO",
+    "Date": "2026-07-28",
+    "Open": 2290,
+    "High": 0,
+    "Low": 2290,
+    "Close": 2290,
+    "Volume": 8800
+  },
+  {
+    "Ticker": "SCMA",
+    "Date": "2026-07-28",
+    "Open": 200,
+    "High": 0,
+    "Low": 197,
+    "Close": 199,
+    "Volume": 27261500
+  },
+  {
+    "Ticker": "SCPI",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 0,
+    "Volume": 0
+  },
+  {
+    "Ticker": "SDMU",
+    "Date": "2026-07-28",
+    "Open": 79,
+    "High": 0,
+    "Low": 78,
+    "Close": 79,
+    "Volume": 28306700
+  },
+  {
+    "Ticker": "SDPC",
+    "Date": "2026-07-28",
+    "Open": 181,
+    "High": 0,
+    "Low": 180,
+    "Close": 182,
+    "Volume": 24400
+  },
+  {
+    "Ticker": "SDRA",
+    "Date": "2026-07-28",
+    "Open": 208,
+    "High": 0,
+    "Low": 206,
+    "Close": 210,
+    "Volume": 182800
+  },
+  {
+    "Ticker": "SGRO",
+    "Date": "2026-07-28",
+    "Open": 3250,
+    "High": 0,
+    "Low": 3230,
+    "Close": 3250,
+    "Volume": 44000
+  },
+  {
+    "Ticker": "SHID",
+    "Date": "2026-07-28",
+    "Open": 635,
+    "High": 0,
+    "Low": 580,
+    "Close": 605,
+    "Volume": 6200
+  },
+  {
+    "Ticker": "SIDO",
+    "Date": "2026-07-28",
+    "Open": 370,
+    "High": 0,
+    "Low": 364,
+    "Close": 364,
+    "Volume": 27069800
+  },
+  {
+    "Ticker": "SILO",
+    "Date": "2026-07-28",
+    "Open": 2000,
+    "High": 0,
+    "Low": 2000,
+    "Close": 2010,
+    "Volume": 35300
+  },
+  {
+    "Ticker": "SIMA",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 1000
+  },
+  {
+    "Ticker": "SIMP",
+    "Date": "2026-07-28",
+    "Open": 575,
+    "High": 0,
+    "Low": 570,
+    "Close": 580,
+    "Volume": 6773500
+  },
+  {
+    "Ticker": "SIPD",
+    "Date": "2026-07-28",
+    "Open": 685,
+    "High": 0,
+    "Low": 685,
+    "Close": 685,
+    "Volume": 44700
+  },
+  {
+    "Ticker": "SKBM",
+    "Date": "2026-07-28",
+    "Open": 555,
+    "High": 0,
+    "Low": 535,
+    "Close": 535,
+    "Volume": 702700
+  },
+  {
+    "Ticker": "SKLT",
+    "Date": "2026-07-28",
+    "Open": 190,
+    "High": 0,
+    "Low": 190,
+    "Close": 193,
+    "Volume": 2654400
+  },
+  {
+    "Ticker": "SKYB",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 51,
+    "Volume": 1399000
+  },
+  {
+    "Ticker": "SMAR",
+    "Date": "2026-07-28",
+    "Open": 5475,
+    "High": 0,
+    "Low": 5450,
+    "Close": 5500,
+    "Volume": 115100
+  },
+  {
+    "Ticker": "SMBR",
+    "Date": "2026-07-28",
+    "Open": 161,
+    "High": 0,
+    "Low": 157,
+    "Close": 162,
+    "Volume": 3392400
+  },
+  {
+    "Ticker": "SMCB",
+    "Date": "2026-07-28",
+    "Open": 750,
+    "High": 0,
+    "Low": 750,
+    "Close": 775,
+    "Volume": 10800
+  },
+  {
+    "Ticker": "SMDM",
+    "Date": "2026-07-28",
+    "Open": 570,
+    "High": 0,
+    "Low": 555,
+    "Close": 580,
+    "Volume": 42900
+  },
+  {
+    "Ticker": "SMDR",
+    "Date": "2026-07-28",
+    "Open": 290,
+    "High": 0,
+    "Low": 288,
+    "Close": 292,
+    "Volume": 5616800
+  },
+  {
+    "Ticker": "SMGR",
+    "Date": "2026-07-28",
+    "Open": 1440,
+    "High": 0,
+    "Low": 1430,
+    "Close": 1480,
+    "Volume": 15004600
+  },
+  {
+    "Ticker": "SMMA",
+    "Date": "2026-07-28",
+    "Open": 20025,
+    "High": 0,
+    "Low": 20000,
+    "Close": 20000,
+    "Volume": 2400
+  },
+  {
+    "Ticker": "SMMT",
+    "Date": "2026-07-28",
+    "Open": 1830,
+    "High": 0,
+    "Low": 1715,
+    "Close": 1815,
+    "Volume": 64800
+  },
+  {
+    "Ticker": "SMRA",
+    "Date": "2026-07-28",
+    "Open": 318,
+    "High": 0,
+    "Low": 316,
+    "Close": 320,
+    "Volume": 12037900
+  },
+  {
+    "Ticker": "SMRU",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 115300
+  },
+  {
+    "Ticker": "SMSM",
+    "Date": "2026-07-28",
+    "Open": 1725,
+    "High": 0,
+    "Low": 1720,
+    "Close": 1735,
+    "Volume": 840200
+  },
+  {
+    "Ticker": "SOCI",
+    "Date": "2026-07-28",
+    "Open": 424,
+    "High": 0,
+    "Low": 416,
+    "Close": 424,
+    "Volume": 5633100
+  },
+  {
+    "Ticker": "SONA",
+    "Date": "2026-07-28",
+    "Open": 2450,
+    "High": 0,
+    "Low": 2280,
+    "Close": 2490,
+    "Volume": 7800
+  },
+  {
+    "Ticker": "SPMA",
+    "Date": "2026-07-28",
+    "Open": 170,
+    "High": 0,
+    "Low": 167,
+    "Close": 169,
+    "Volume": 259700
+  },
+  {
+    "Ticker": "SQMI",
+    "Date": "2026-07-28",
+    "Open": 69,
+    "High": 0,
+    "Low": 67,
+    "Close": 68,
+    "Volume": 7672100
+  },
+  {
+    "Ticker": "SRAJ",
+    "Date": "2026-07-28",
+    "Open": 10950,
+    "High": 0,
+    "Low": 10825,
+    "Close": 11000,
+    "Volume": 12800
+  },
+  {
+    "Ticker": "SRIL",
+    "Date": "2026-07-28",
+    "Open": 152,
+    "High": 0,
+    "Low": 145,
+    "Close": 146,
+    "Volume": 65711100
+  },
+  {
+    "Ticker": "SRSN",
+    "Date": "2026-07-28",
+    "Open": 65,
+    "High": 0,
+    "Low": 61,
+    "Close": 65,
+    "Volume": 52112600
+  },
+  {
+    "Ticker": "SRTG",
+    "Date": "2026-07-28",
+    "Open": 1770,
+    "High": 0,
+    "Low": 1730,
+    "Close": 1730,
+    "Volume": 3010400
+  },
+  {
+    "Ticker": "SSIA",
+    "Date": "2026-07-28",
+    "Open": 1615,
+    "High": 0,
+    "Low": 1600,
+    "Close": 1605,
+    "Volume": 7843400
+  },
+  {
+    "Ticker": "SSMS",
+    "Date": "2026-07-28",
+    "Open": 975,
+    "High": 0,
+    "Low": 920,
+    "Close": 940,
+    "Volume": 9698600
+  },
+  {
+    "Ticker": "SSTM",
+    "Date": "2026-07-28",
+    "Open": 396,
+    "High": 0,
+    "Low": 386,
+    "Close": 392,
+    "Volume": 563800
+  },
+  {
+    "Ticker": "STAR",
+    "Date": "2026-07-28",
+    "Open": 278,
+    "High": 0,
+    "Low": 262,
+    "Close": 276,
+    "Volume": 32500
+  },
+  {
+    "Ticker": "STTP",
+    "Date": "2026-07-28",
+    "Open": 9975,
+    "High": 0,
+    "Low": 9500,
+    "Close": 9500,
+    "Volume": 1400
+  },
+  {
+    "Ticker": "SUGI",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "SULI",
+    "Date": "2026-07-28",
+    "Open": 89,
+    "High": 0,
+    "Low": 87,
+    "Close": 89,
+    "Volume": 17176400
+  },
+  {
+    "Ticker": "SUPR",
+    "Date": "2026-07-28",
+    "Open": 43850,
+    "High": 0,
+    "Low": 43850,
+    "Close": 43850,
+    "Volume": 200
+  },
+  {
+    "Ticker": "TALF",
+    "Date": "2026-07-28",
+    "Open": 600,
+    "High": 0,
+    "Low": 575,
+    "Close": 605,
+    "Volume": 9700
+  },
+  {
+    "Ticker": "TARA",
+    "Date": "2026-07-28",
+    "Open": 31,
+    "High": 0,
+    "Low": 30,
+    "Close": 30,
+    "Volume": 355000
+  },
+  {
+    "Ticker": "TAXI",
+    "Date": "2026-07-28",
+    "Open": 12,
+    "High": 0,
+    "Low": 12,
+    "Close": 12,
+    "Volume": 25634800
+  },
+  {
+    "Ticker": "TBIG",
+    "Date": "2026-07-28",
+    "Open": 1380,
+    "High": 0,
+    "Low": 1360,
+    "Close": 1450,
+    "Volume": 2644800
+  },
+  {
+    "Ticker": "TBLA",
+    "Date": "2026-07-28",
+    "Open": 640,
+    "High": 0,
+    "Low": 635,
+    "Close": 640,
+    "Volume": 472500
+  },
+  {
+    "Ticker": "TBMS",
+    "Date": "2026-07-28",
+    "Open": 1195,
+    "High": 0,
+    "Low": 1195,
+    "Close": 1195,
+    "Volume": 3600
+  },
+  {
+    "Ticker": "TCID",
+    "Date": "2026-07-28",
+    "Open": 2790,
+    "High": 0,
+    "Low": 2720,
+    "Close": 2720,
+    "Volume": 7100
+  },
+  {
+    "Ticker": "TELE",
+    "Date": "2026-07-28",
+    "Open": 10,
+    "High": 0,
+    "Low": 9,
+    "Close": 9,
+    "Volume": 779300
+  },
+  {
+    "Ticker": "TFCO",
+    "Date": "2026-07-28",
+    "Open": 720,
+    "High": 0,
+    "Low": 720,
+    "Close": 720,
+    "Volume": 1000
+  },
+  {
+    "Ticker": "TGKA",
+    "Date": "2026-07-28",
+    "Open": 4850,
+    "High": 0,
+    "Low": 4800,
+    "Close": 4800,
+    "Volume": 33100
+  },
+  {
+    "Ticker": "TIFA",
+    "Date": "2026-07-28",
+    "Open": 266,
+    "High": 0,
+    "Low": 264,
+    "Close": 264,
+    "Volume": 50500
+  },
+  {
+    "Ticker": "TINS",
+    "Date": "2026-07-28",
+    "Open": 3440,
+    "High": 0,
+    "Low": 3400,
+    "Close": 3460,
+    "Volume": 28571900
+  },
+  {
+    "Ticker": "TIRA",
+    "Date": "2026-07-28",
+    "Open": 488,
+    "High": 0,
+    "Low": 488,
+    "Close": 498,
+    "Volume": 52300
+  },
+  {
+    "Ticker": "TIRT",
+    "Date": "2026-07-28",
+    "Open": 650,
+    "High": 0,
+    "Low": 590,
+    "Close": 590,
+    "Volume": 520000
+  },
+  {
+    "Ticker": "TKIM",
+    "Date": "2026-07-28",
+    "Open": 6400,
+    "High": 0,
+    "Low": 6075,
+    "Close": 6100,
+    "Volume": 3592400
+  },
+  {
+    "Ticker": "TLKM",
+    "Date": "2026-07-28",
+    "Open": 2580,
+    "High": 0,
+    "Low": 2560,
+    "Close": 2560,
+    "Volume": 69694800
+  },
+  {
+    "Ticker": "TMAS",
+    "Date": "2026-07-28",
+    "Open": 124,
+    "High": 0,
+    "Low": 120,
+    "Close": 122,
+    "Volume": 10723600
+  },
+  {
+    "Ticker": "TMPO",
+    "Date": "2026-07-28",
+    "Open": 115,
+    "High": 0,
+    "Low": 106,
+    "Close": 107,
+    "Volume": 9654400
+  },
+  {
+    "Ticker": "TOBA",
+    "Date": "2026-07-28",
+    "Open": 462,
+    "High": 0,
+    "Low": 446,
+    "Close": 460,
+    "Volume": 3818100
+  },
+  {
+    "Ticker": "TOTL",
+    "Date": "2026-07-28",
+    "Open": 1050,
+    "High": 0,
+    "Low": 1050,
+    "Close": 1070,
+    "Volume": 1899700
+  },
+  {
+    "Ticker": "TOTO",
+    "Date": "2026-07-28",
+    "Open": 242,
+    "High": 0,
+    "Low": 242,
+    "Close": 244,
+    "Volume": 230700
+  },
+  {
+    "Ticker": "TOWR",
+    "Date": "2026-07-28",
+    "Open": 406,
+    "High": 0,
+    "Low": 398,
+    "Close": 402,
+    "Volume": 23416400
+  },
+  {
+    "Ticker": "TPIA",
+    "Date": "2026-07-28",
+    "Open": 2070,
+    "High": 0,
+    "Low": 2050,
+    "Close": 2090,
+    "Volume": 257098900
+  },
+  {
+    "Ticker": "TPMA",
+    "Date": "2026-07-28",
+    "Open": 446,
+    "High": 0,
+    "Low": 438,
+    "Close": 442,
+    "Volume": 731000
+  },
+  {
+    "Ticker": "TRAM",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 100800
+  },
+  {
+    "Ticker": "TRIL",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "TRIM",
+    "Date": "2026-07-28",
+    "Open": 585,
+    "High": 0,
+    "Low": 550,
+    "Close": 560,
+    "Volume": 93000
+  },
+  {
+    "Ticker": "TRIO",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 426,
+    "Volume": 0
+  },
+  {
+    "Ticker": "TRIS",
+    "Date": "2026-07-28",
+    "Open": 170,
+    "High": 0,
+    "Low": 167,
+    "Close": 168,
+    "Volume": 184900
+  },
+  {
+    "Ticker": "TRST",
+    "Date": "2026-07-28",
+    "Open": 460,
+    "High": 0,
+    "Low": 460,
+    "Close": 468,
+    "Volume": 48000
+  },
+  {
+    "Ticker": "TRUS",
+    "Date": "2026-07-28",
+    "Open": 404,
+    "High": 0,
+    "Low": 404,
+    "Close": 424,
+    "Volume": 156900
+  },
+  {
+    "Ticker": "TSPC",
+    "Date": "2026-07-28",
+    "Open": 2700,
+    "High": 0,
+    "Low": 2680,
+    "Close": 2720,
+    "Volume": 361900
+  },
+  {
+    "Ticker": "ULTJ",
+    "Date": "2026-07-28",
+    "Open": 1355,
+    "High": 0,
+    "Low": 1340,
+    "Close": 1350,
+    "Volume": 1836200
+  },
+  {
+    "Ticker": "UNIC",
+    "Date": "2026-07-28",
+    "Open": 12700,
+    "High": 0,
+    "Low": 12700,
+    "Close": 12750,
+    "Volume": 5800
+  },
+  {
+    "Ticker": "UNIT",
+    "Date": "2026-07-28",
+    "Open": 318,
+    "High": 0,
+    "Low": 300,
+    "Close": 316,
+    "Volume": 10100
+  },
+  {
+    "Ticker": "UNSP",
+    "Date": "2026-07-28",
+    "Open": 187,
+    "High": 0,
+    "Low": 187,
+    "Close": 206,
+    "Volume": 8122200
+  },
+  {
+    "Ticker": "UNTR",
+    "Date": "2026-07-28",
+    "Open": 25400,
+    "High": 0,
+    "Low": 25000,
+    "Close": 25000,
+    "Volume": 3292200
+  },
+  {
+    "Ticker": "UNVR",
+    "Date": "2026-07-28",
+    "Open": 1685,
+    "High": 0,
+    "Low": 1680,
+    "Close": 1705,
+    "Volume": 10422500
+  },
+  {
+    "Ticker": "VICO",
+    "Date": "2026-07-28",
+    "Open": 141,
+    "High": 0,
+    "Low": 138,
+    "Close": 142,
+    "Volume": 48600
+  },
+  {
+    "Ticker": "VINS",
+    "Date": "2026-07-28",
+    "Open": 138,
+    "High": 0,
+    "Low": 135,
+    "Close": 139,
+    "Volume": 52400
+  },
+  {
+    "Ticker": "VIVA",
+    "Date": "2026-07-28",
+    "Open": 38,
+    "High": 0,
+    "Low": 38,
+    "Close": 38,
+    "Volume": 6713500
+  },
+  {
+    "Ticker": "VOKS",
+    "Date": "2026-07-28",
+    "Open": 200,
+    "High": 0,
+    "Low": 197,
+    "Close": 202,
+    "Volume": 333100
+  },
+  {
+    "Ticker": "VRNA",
+    "Date": "2026-07-28",
+    "Open": 76,
+    "High": 0,
+    "Low": 75,
+    "Close": 76,
+    "Volume": 208800
+  },
+  {
+    "Ticker": "WAPO",
+    "Date": "2026-07-28",
+    "Open": 122,
+    "High": 0,
+    "Low": 117,
+    "Close": 121,
+    "Volume": 232000
+  },
+  {
+    "Ticker": "WEHA",
+    "Date": "2026-07-28",
+    "Open": 104,
+    "High": 0,
+    "Low": 102,
+    "Close": 103,
+    "Volume": 2455900
+  },
+  {
+    "Ticker": "WICO",
+    "Date": "2026-07-28",
+    "Open": 123,
+    "High": 0,
+    "Low": 123,
+    "Close": 123,
+    "Volume": 200
+  },
+  {
+    "Ticker": "WIIM",
+    "Date": "2026-07-28",
+    "Open": 1620,
+    "High": 0,
+    "Low": 1580,
+    "Close": 1655,
+    "Volume": 1941400
+  },
+  {
+    "Ticker": "WIKA",
+    "Date": "2026-07-28",
+    "Open": 199,
+    "High": 0,
+    "Low": 199,
+    "Close": 204,
+    "Volume": 19976800
+  },
+  {
+    "Ticker": "WINS",
+    "Date": "2026-07-28",
+    "Open": 525,
+    "High": 0,
+    "Low": 515,
+    "Close": 520,
+    "Volume": 604800
+  },
+  {
+    "Ticker": "WOMF",
+    "Date": "2026-07-28",
+    "Open": 252,
+    "High": 0,
+    "Low": 250,
+    "Close": 254,
+    "Volume": 37600
+  },
+  {
+    "Ticker": "WSKT",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 202,
+    "Close": 202,
+    "Volume": 0
+  },
+  {
+    "Ticker": "WTON",
+    "Date": "2026-07-28",
+    "Open": 75,
+    "High": 0,
+    "Low": 75,
+    "Close": 77,
+    "Volume": 3694900
+  },
+  {
+    "Ticker": "YPAS",
+    "Date": "2026-07-28",
+    "Open": 580,
+    "High": 0,
+    "Low": 550,
+    "Close": 575,
+    "Volume": 199800
+  },
+  {
+    "Ticker": "YULE",
+    "Date": "2026-07-28",
+    "Open": 3520,
+    "High": 0,
+    "Low": 3520,
+    "Close": 3520,
+    "Volume": 300
+  },
+  {
+    "Ticker": "ZBRA",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 3100
+  },
+  {
+    "Ticker": "SHIP",
+    "Date": "2026-07-28",
+    "Open": 1835,
+    "High": 0,
+    "Low": 1805,
+    "Close": 1845,
+    "Volume": 11800
+  },
+  {
+    "Ticker": "CASA",
+    "Date": "2026-07-28",
+    "Open": 1805,
+    "High": 0,
+    "Low": 1800,
+    "Close": 1850,
+    "Volume": 8100
+  },
+  {
+    "Ticker": "DAYA",
+    "Date": "2026-07-28",
+    "Open": 975,
+    "High": 0,
+    "Low": 975,
+    "Close": 975,
+    "Volume": 200
+  },
+  {
+    "Ticker": "DPUM",
+    "Date": "2026-07-28",
+    "Open": 97,
+    "High": 0,
+    "Low": 92,
+    "Close": 96,
+    "Volume": 9868800
+  },
+  {
+    "Ticker": "IDPR",
+    "Date": "2026-07-28",
+    "Open": 294,
+    "High": 0,
+    "Low": 272,
+    "Close": 292,
+    "Volume": 52500
+  },
+  {
+    "Ticker": "JGLE",
+    "Date": "2026-07-28",
+    "Open": 65,
+    "High": 0,
+    "Low": 62,
+    "Close": 63,
+    "Volume": 259707100
+  },
+  {
+    "Ticker": "KINO",
+    "Date": "2026-07-28",
+    "Open": 1165,
+    "High": 0,
+    "Low": 1145,
+    "Close": 1180,
+    "Volume": 1800
+  },
+  {
+    "Ticker": "MARI",
+    "Date": "2026-07-28",
+    "Open": 23,
+    "High": 0,
+    "Low": 23,
+    "Close": 23,
+    "Volume": 565900
+  },
+  {
+    "Ticker": "MKNT",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 1,
+    "Close": 1,
+    "Volume": 0
+  },
+  {
+    "Ticker": "MTRA",
+    "Date": "2026-07-28",
+    "Open": 244,
+    "High": 0,
+    "Low": 244,
+    "Close": 244,
+    "Volume": 21000
+  },
+  {
+    "Ticker": "OASA",
+    "Date": "2026-07-28",
+    "Open": 326,
+    "High": 0,
+    "Low": 324,
+    "Close": 330,
+    "Volume": 14478100
+  },
+  {
+    "Ticker": "POWR",
+    "Date": "2026-07-28",
+    "Open": 730,
+    "High": 0,
+    "Low": 720,
+    "Close": 725,
+    "Volume": 1800700
+  },
+  {
+    "Ticker": "INCF",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 66300
+  },
+  {
+    "Ticker": "WSBP",
+    "Date": "2026-07-28",
+    "Open": 13,
+    "High": 0,
+    "Low": 13,
+    "Close": 14,
+    "Volume": 20352300
+  },
+  {
+    "Ticker": "PBSA",
+    "Date": "2026-07-28",
+    "Open": 805,
+    "High": 0,
+    "Low": 750,
+    "Close": 755,
+    "Volume": 625500
+  },
+  {
+    "Ticker": "PRDA",
+    "Date": "2026-07-28",
+    "Open": 2360,
+    "High": 0,
+    "Low": 2350,
+    "Close": 2350,
+    "Volume": 200300
+  },
+  {
+    "Ticker": "BOGA",
+    "Date": "2026-07-28",
+    "Open": 1500,
+    "High": 0,
+    "Low": 1500,
+    "Close": 1510,
+    "Volume": 2700
+  },
+  {
+    "Ticker": "BRIS",
+    "Date": "2026-07-28",
+    "Open": 1840,
+    "High": 0,
+    "Low": 1785,
+    "Close": 1790,
+    "Volume": 14267600
+  },
+  {
+    "Ticker": "PORT",
+    "Date": "2026-07-28",
+    "Open": 870,
+    "High": 0,
+    "Low": 870,
+    "Close": 880,
+    "Volume": 3000
+  },
+  {
+    "Ticker": "CARS",
+    "Date": "2026-07-28",
+    "Open": 90,
+    "High": 0,
+    "Low": 88,
+    "Close": 88,
+    "Volume": 984100
+  },
+  {
+    "Ticker": "MINA",
+    "Date": "2026-07-28",
+    "Open": 274,
+    "High": 0,
+    "Low": 272,
+    "Close": 272,
+    "Volume": 27739200
+  },
+  {
+    "Ticker": "CLEO",
+    "Date": "2026-07-28",
+    "Open": 374,
+    "High": 0,
+    "Low": 374,
+    "Close": 374,
+    "Volume": 2516800
+  },
+  {
+    "Ticker": "TAMU",
+    "Date": "2026-07-28",
+    "Open": 21,
+    "High": 0,
+    "Low": 21,
+    "Close": 22,
+    "Volume": 3573200
+  },
+  {
+    "Ticker": "CSIS",
+    "Date": "2026-07-28",
+    "Open": 179,
+    "High": 0,
+    "Low": 174,
+    "Close": 174,
+    "Volume": 1415300
+  },
+  {
+    "Ticker": "TGRA",
+    "Date": "2026-07-28",
+    "Open": 31,
+    "High": 0,
+    "Low": 27,
+    "Close": 27,
+    "Volume": 84600
+  },
+  {
+    "Ticker": "FIRE",
+    "Date": "2026-07-28",
+    "Open": 107,
+    "High": 0,
+    "Low": 104,
+    "Close": 106,
+    "Volume": 3037400
+  },
+  {
+    "Ticker": "TOPS",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 1,
+    "Close": 1,
+    "Volume": 0
+  },
+  {
+    "Ticker": "KMTR",
+    "Date": "2026-07-28",
+    "Open": 250,
+    "High": 0,
+    "Low": 230,
+    "Close": 248,
+    "Volume": 382700
+  },
+  {
+    "Ticker": "ARMY",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 38700
+  },
+  {
+    "Ticker": "MAPB",
+    "Date": "2026-07-28",
+    "Open": 1125,
+    "High": 0,
+    "Low": 1125,
+    "Close": 1195,
+    "Volume": 2500
+  },
+  {
+    "Ticker": "WOOD",
+    "Date": "2026-07-28",
+    "Open": 248,
+    "High": 0,
+    "Low": 232,
+    "Close": 232,
+    "Volume": 8796700
+  },
+  {
+    "Ticker": "HRTA",
+    "Date": "2026-07-28",
+    "Open": 1930,
+    "High": 0,
+    "Low": 1890,
+    "Close": 1895,
+    "Volume": 4962800
+  },
+  {
+    "Ticker": "MABA",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 100
+  },
+  {
+    "Ticker": "HOKI",
+    "Date": "2026-07-28",
+    "Open": 54,
+    "High": 0,
+    "Low": 53,
+    "Close": 57,
+    "Volume": 174810400
+  },
+  {
+    "Ticker": "MPOW",
+    "Date": "2026-07-28",
+    "Open": 101,
+    "High": 0,
+    "Low": 100,
+    "Close": 104,
+    "Volume": 14260700
+  },
+  {
+    "Ticker": "MARK",
+    "Date": "2026-07-28",
+    "Open": 990,
+    "High": 0,
+    "Low": 960,
+    "Close": 960,
+    "Volume": 16288200
+  },
+  {
+    "Ticker": "NASA",
+    "Date": "2026-07-28",
+    "Open": 30,
+    "High": 0,
+    "Low": 30,
+    "Close": 30,
+    "Volume": 119800
+  },
+  {
+    "Ticker": "MDKI",
+    "Date": "2026-07-28",
+    "Open": 181,
+    "High": 0,
+    "Low": 179,
+    "Close": 179,
+    "Volume": 4505400
+  },
+  {
+    "Ticker": "BELL",
+    "Date": "2026-07-28",
+    "Open": 115,
+    "High": 0,
+    "Low": 113,
+    "Close": 113,
+    "Volume": 8294300
+  },
+  {
+    "Ticker": "KIOS",
+    "Date": "2026-07-28",
+    "Open": 93,
+    "High": 0,
+    "Low": 92,
+    "Close": 95,
+    "Volume": 17541500
+  },
+  {
+    "Ticker": "GMFI",
+    "Date": "2026-07-28",
+    "Open": 54,
+    "High": 0,
+    "Low": 54,
+    "Close": 55,
+    "Volume": 82248200
+  },
+  {
+    "Ticker": "MTWI",
+    "Date": "2026-07-28",
+    "Open": 260,
+    "High": 0,
+    "Low": 238,
+    "Close": 242,
+    "Volume": 63500
+  },
+  {
+    "Ticker": "ZINC",
+    "Date": "2026-07-28",
+    "Open": 28,
+    "High": 0,
+    "Low": 28,
+    "Close": 30,
+    "Volume": 5269100
+  },
+  {
+    "Ticker": "MCAS",
+    "Date": "2026-07-28",
+    "Open": 280,
+    "High": 0,
+    "Low": 280,
+    "Close": 324,
+    "Volume": 93448600
+  },
+  {
+    "Ticker": "PPRE",
+    "Date": "2026-07-28",
+    "Open": 105,
+    "High": 0,
+    "Low": 103,
+    "Close": 105,
+    "Volume": 15309600
+  },
+  {
+    "Ticker": "WEGE",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 61400
+  },
+  {
+    "Ticker": "PSSI",
+    "Date": "2026-07-28",
+    "Open": 318,
+    "High": 0,
+    "Low": 312,
+    "Close": 312,
+    "Volume": 587300
+  },
+  {
+    "Ticker": "MORA",
+    "Date": "2026-07-28",
+    "Open": 6575,
+    "High": 0,
+    "Low": 6400,
+    "Close": 6400,
+    "Volume": 153600
+  },
+  {
+    "Ticker": "DWGL",
+    "Date": "2026-07-28",
+    "Open": 228,
+    "High": 0,
+    "Low": 224,
+    "Close": 286,
+    "Volume": 12532300
+  },
+  {
+    "Ticker": "PBID",
+    "Date": "2026-07-28",
+    "Open": 515,
+    "High": 0,
+    "Low": 505,
+    "Close": 530,
+    "Volume": 22404600
+  },
+  {
+    "Ticker": "JMAS",
+    "Date": "2026-07-28",
+    "Open": 228,
+    "High": 0,
+    "Low": 228,
+    "Close": 228,
+    "Volume": 164700
+  },
+  {
+    "Ticker": "CAMP",
+    "Date": "2026-07-28",
+    "Open": 170,
+    "High": 0,
+    "Low": 168,
+    "Close": 169,
+    "Volume": 93500
+  },
+  {
+    "Ticker": "IPCM",
+    "Date": "2026-07-28",
+    "Open": 320,
+    "High": 0,
+    "Low": 316,
+    "Close": 318,
+    "Volume": 177400
+  },
+  {
+    "Ticker": "PCAR",
+    "Date": "2026-07-28",
+    "Open": 38,
+    "High": 0,
+    "Low": 38,
+    "Close": 38,
+    "Volume": 3849100
+  },
+  {
+    "Ticker": "LCKM",
+    "Date": "2026-07-28",
+    "Open": 115,
+    "High": 0,
+    "Low": 108,
+    "Close": 110,
+    "Volume": 8042700
+  },
+  {
+    "Ticker": "BOSS",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "HELI",
+    "Date": "2026-07-28",
+    "Open": 200,
+    "High": 0,
+    "Low": 189,
+    "Close": 192,
+    "Volume": 1764900
+  },
+  {
+    "Ticker": "JSKY",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 52,
+    "Close": 52,
+    "Volume": 0
+  },
+  {
+    "Ticker": "INPS",
+    "Date": "2026-07-28",
+    "Open": 620,
+    "High": 0,
+    "Low": 620,
+    "Close": 660,
+    "Volume": 29000
+  },
+  {
+    "Ticker": "GHON",
+    "Date": "2026-07-28",
+    "Open": 1650,
+    "High": 0,
+    "Low": 1600,
+    "Close": 1650,
+    "Volume": 15000
+  },
+  {
+    "Ticker": "TDPM",
+    "Date": "2026-07-28",
+    "Open": 121,
+    "High": 0,
+    "Low": 118,
+    "Close": 119,
+    "Volume": 2543500
+  },
+  {
+    "Ticker": "DFAM",
+    "Date": "2026-07-28",
+    "Open": 84,
+    "High": 0,
+    "Low": 83,
+    "Close": 84,
+    "Volume": 13104100
+  },
+  {
+    "Ticker": "NICK",
+    "Date": "2026-07-28",
+    "Open": 1190,
+    "High": 0,
+    "Low": 1070,
+    "Close": 1095,
+    "Volume": 30500
+  },
+  {
+    "Ticker": "BTPS",
+    "Date": "2026-07-28",
+    "Open": 970,
+    "High": 0,
+    "Low": 965,
+    "Close": 970,
+    "Volume": 3484400
+  },
+  {
+    "Ticker": "SPTO",
+    "Date": "2026-07-28",
+    "Open": 595,
+    "High": 0,
+    "Low": 585,
+    "Close": 595,
+    "Volume": 712000
+  },
+  {
+    "Ticker": "PRIM",
+    "Date": "2026-07-28",
+    "Open": 103,
+    "High": 0,
+    "Low": 101,
+    "Close": 102,
+    "Volume": 15431400
+  },
+  {
+    "Ticker": "HEAL",
+    "Date": "2026-07-28",
+    "Open": 780,
+    "High": 0,
+    "Low": 760,
+    "Close": 765,
+    "Volume": 17994500
+  },
+  {
+    "Ticker": "TRUK",
+    "Date": "2026-07-28",
+    "Open": 414,
+    "High": 0,
+    "Low": 410,
+    "Close": 418,
+    "Volume": 151100
+  },
+  {
+    "Ticker": "PZZA",
+    "Date": "2026-07-28",
+    "Open": 185,
+    "High": 0,
+    "Low": 184,
+    "Close": 185,
+    "Volume": 17500
+  },
+  {
+    "Ticker": "TUGU",
+    "Date": "2026-07-28",
+    "Open": 1205,
+    "High": 0,
+    "Low": 1195,
+    "Close": 1195,
+    "Volume": 910600
+  },
+  {
+    "Ticker": "MSIN",
+    "Date": "2026-07-28",
+    "Open": 384,
+    "High": 0,
+    "Low": 376,
+    "Close": 400,
+    "Volume": 83371100
+  },
+  {
+    "Ticker": "SWAT",
+    "Date": "2026-07-28",
+    "Open": 16,
+    "High": 0,
+    "Low": 16,
+    "Close": 16,
+    "Volume": 204000
+  },
+  {
+    "Ticker": "TNCA",
+    "Date": "2026-07-28",
+    "Open": 164,
+    "High": 0,
+    "Low": 150,
+    "Close": 160,
+    "Volume": 18444500
+  },
+  {
+    "Ticker": "MAPA",
+    "Date": "2026-07-28",
+    "Open": 585,
+    "High": 0,
+    "Low": 580,
+    "Close": 595,
+    "Volume": 11917500
+  },
+  {
+    "Ticker": "TCPI",
+    "Date": "2026-07-28",
+    "Open": 5375,
+    "High": 0,
+    "Low": 5200,
+    "Close": 5300,
+    "Volume": 4041300
+  },
+  {
+    "Ticker": "IPCC",
+    "Date": "2026-07-28",
+    "Open": 1135,
+    "High": 0,
+    "Low": 1130,
+    "Close": 1145,
+    "Volume": 950400
+  },
+  {
+    "Ticker": "RISE",
+    "Date": "2026-07-28",
+    "Open": 1030,
+    "High": 0,
+    "Low": 975,
+    "Close": 995,
+    "Volume": 1940600
+  },
+  {
+    "Ticker": "BPTR",
+    "Date": "2026-07-28",
+    "Open": 73,
+    "High": 0,
+    "Low": 72,
+    "Close": 74,
+    "Volume": 2271400
+  },
+  {
+    "Ticker": "POLL",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 112,
+    "Close": 112,
+    "Volume": 0
+  },
+  {
+    "Ticker": "NFCX",
+    "Date": "2026-07-28",
+    "Open": 1610,
+    "High": 0,
+    "Low": 1475,
+    "Close": 1575,
+    "Volume": 194700
+  },
+  {
+    "Ticker": "MGRO",
+    "Date": "2026-07-28",
+    "Open": 685,
+    "High": 0,
+    "Low": 680,
+    "Close": 680,
+    "Volume": 3799700
+  },
+  {
+    "Ticker": "NUSA",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 4800
+  },
+  {
+    "Ticker": "FILM",
+    "Date": "2026-07-28",
+    "Open": 1040,
+    "High": 0,
+    "Low": 1005,
+    "Close": 1005,
+    "Volume": 9204600
+  },
+  {
+    "Ticker": "ANDI",
+    "Date": "2026-07-28",
+    "Open": 17,
+    "High": 0,
+    "Low": 17,
+    "Close": 17,
+    "Volume": 6523000
+  },
+  {
+    "Ticker": "LAND",
+    "Date": "2026-07-28",
+    "Open": 75,
+    "High": 0,
+    "Low": 73,
+    "Close": 73,
+    "Volume": 17317800
+  },
+  {
+    "Ticker": "MOLI",
+    "Date": "2026-07-28",
+    "Open": 250,
+    "High": 0,
+    "Low": 242,
+    "Close": 248,
+    "Volume": 1065000
+  },
+  {
+    "Ticker": "PANI",
+    "Date": "2026-07-28",
+    "Open": 6050,
+    "High": 0,
+    "Low": 5975,
+    "Close": 5975,
+    "Volume": 1877200
+  },
+  {
+    "Ticker": "DIGI",
+    "Date": "2026-07-28",
+    "Open": 29,
+    "High": 0,
+    "Low": 29,
+    "Close": 29,
+    "Volume": 67900
+  },
+  {
+    "Ticker": "CITY",
+    "Date": "2026-07-28",
+    "Open": 183,
+    "High": 0,
+    "Low": 168,
+    "Close": 168,
+    "Volume": 9716900
+  },
+  {
+    "Ticker": "SAPX",
+    "Date": "2026-07-28",
+    "Open": 226,
+    "High": 0,
+    "Low": 206,
+    "Close": 210,
+    "Volume": 1521200
+  },
+  {
+    "Ticker": "SURE",
+    "Date": "2026-07-28",
+    "Open": 2680,
+    "High": 0,
+    "Low": 2680,
+    "Close": 2710,
+    "Volume": 400
+  },
+  {
+    "Ticker": "HKMU",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "MPRO",
+    "Date": "2026-07-28",
+    "Open": 17250,
+    "High": 0,
+    "Low": 12275,
+    "Close": 12275,
+    "Volume": 44300
+  },
+  {
+    "Ticker": "DUCK",
+    "Date": "2026-07-28",
+    "Open": 182,
+    "High": 0,
+    "Low": 173,
+    "Close": 176,
+    "Volume": 31739700
+  },
+  {
+    "Ticker": "GOOD",
+    "Date": "2026-07-28",
+    "Open": 294,
+    "High": 0,
+    "Low": 290,
+    "Close": 292,
+    "Volume": 362900
+  },
+  {
+    "Ticker": "SKRN",
+    "Date": "2026-07-28",
+    "Open": 416,
+    "High": 0,
+    "Low": 396,
+    "Close": 404,
+    "Volume": 95600
+  },
+  {
+    "Ticker": "YELO",
+    "Date": "2026-07-28",
+    "Open": 77,
+    "High": 0,
+    "Low": 76,
+    "Close": 76,
+    "Volume": 11027800
+  },
+  {
+    "Ticker": "CAKK",
+    "Date": "2026-07-28",
+    "Open": 132,
+    "High": 0,
+    "Low": 130,
+    "Close": 134,
+    "Volume": 488500
+  },
+  {
+    "Ticker": "SATU",
+    "Date": "2026-07-28",
+    "Open": 268,
+    "High": 0,
+    "Low": 262,
+    "Close": 264,
+    "Volume": 295400
+  },
+  {
+    "Ticker": "SOSS",
+    "Date": "2026-07-28",
+    "Open": 970,
+    "High": 0,
+    "Low": 880,
+    "Close": 880,
+    "Volume": 4000
+  },
+  {
+    "Ticker": "DEAL",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 6,
+    "Close": 6,
+    "Volume": 0
+  },
+  {
+    "Ticker": "POLA",
+    "Date": "2026-07-28",
+    "Open": 55,
+    "High": 0,
+    "Low": 55,
+    "Close": 56,
+    "Volume": 3954900
+  },
+  {
+    "Ticker": "DIVA",
+    "Date": "2026-07-28",
+    "Open": 133,
+    "High": 0,
+    "Low": 123,
+    "Close": 125,
+    "Volume": 60475700
+  },
+  {
+    "Ticker": "LUCK",
+    "Date": "2026-07-28",
+    "Open": 114,
+    "High": 0,
+    "Low": 112,
+    "Close": 113,
+    "Volume": 5937200
+  },
+  {
+    "Ticker": "URBN",
+    "Date": "2026-07-28",
+    "Open": 222,
+    "High": 0,
+    "Low": 214,
+    "Close": 214,
+    "Volume": 109700
+  },
+  {
+    "Ticker": "SOTS",
+    "Date": "2026-07-28",
+    "Open": 595,
+    "High": 0,
+    "Low": 590,
+    "Close": 595,
+    "Volume": 70400
+  },
+  {
+    "Ticker": "ZONE",
+    "Date": "2026-07-28",
+    "Open": 690,
+    "High": 0,
+    "Low": 690,
+    "Close": 765,
+    "Volume": 3716700
+  },
+  {
+    "Ticker": "PEHA",
+    "Date": "2026-07-28",
+    "Open": 258,
+    "High": 0,
+    "Low": 254,
+    "Close": 268,
+    "Volume": 95600
+  },
+  {
+    "Ticker": "FOOD",
+    "Date": "2026-07-28",
+    "Open": 180,
+    "High": 0,
+    "Low": 175,
+    "Close": 176,
+    "Volume": 2900
+  },
+  {
+    "Ticker": "BEEF",
+    "Date": "2026-07-28",
+    "Open": 344,
+    "High": 0,
+    "Low": 338,
+    "Close": 374,
+    "Volume": 33855900
+  },
+  {
+    "Ticker": "POLI",
+    "Date": "2026-07-28",
+    "Open": 680,
+    "High": 0,
+    "Low": 675,
+    "Close": 705,
+    "Volume": 15200
+  },
+  {
+    "Ticker": "CLAY",
+    "Date": "2026-07-28",
+    "Open": 2300,
+    "High": 0,
+    "Low": 2280,
+    "Close": 2300,
+    "Volume": 12800
+  },
+  {
+    "Ticker": "NATO",
+    "Date": "2026-07-28",
+    "Open": 655,
+    "High": 0,
+    "Low": 620,
+    "Close": 660,
+    "Volume": 96100
+  },
+  {
+    "Ticker": "JAYA",
+    "Date": "2026-07-28",
+    "Open": 128,
+    "High": 0,
+    "Low": 127,
+    "Close": 128,
+    "Volume": 791300
+  },
+  {
+    "Ticker": "COCO",
+    "Date": "2026-07-28",
+    "Open": 111,
+    "High": 0,
+    "Low": 110,
+    "Close": 112,
+    "Volume": 826403300
+  },
+  {
+    "Ticker": "MTPS",
+    "Date": "2026-07-28",
+    "Open": 89,
+    "High": 0,
+    "Low": 81,
+    "Close": 81,
+    "Volume": 1710800
+  },
+  {
+    "Ticker": "CPRI",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "HRME",
+    "Date": "2026-07-28",
+    "Open": 45,
+    "High": 0,
+    "Low": 44,
+    "Close": 44,
+    "Volume": 731900
+  },
+  {
+    "Ticker": "POSA",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 105700
+  },
+  {
+    "Ticker": "JAST",
+    "Date": "2026-07-28",
+    "Open": 83,
+    "High": 0,
+    "Low": 82,
+    "Close": 83,
+    "Volume": 2034800
+  },
+  {
+    "Ticker": "FITT",
+    "Date": "2026-07-28",
+    "Open": 348,
+    "High": 0,
+    "Low": 346,
+    "Close": 358,
+    "Volume": 278100
+  },
+  {
+    "Ticker": "BOLA",
+    "Date": "2026-07-28",
+    "Open": 162,
+    "High": 0,
+    "Low": 161,
+    "Close": 164,
+    "Volume": 120400
+  },
+  {
+    "Ticker": "CCSI",
+    "Date": "2026-07-28",
+    "Open": 250,
+    "High": 0,
+    "Low": 246,
+    "Close": 246,
+    "Volume": 40600
+  },
+  {
+    "Ticker": "SFAN",
+    "Date": "2026-07-28",
+    "Open": 1955,
+    "High": 0,
+    "Low": 1950,
+    "Close": 1950,
+    "Volume": 46800
+  },
+  {
+    "Ticker": "POLU",
+    "Date": "2026-07-28",
+    "Open": 12400,
+    "High": 0,
+    "Low": 12400,
+    "Close": 12575,
+    "Volume": 1700
+  },
+  {
+    "Ticker": "KJEN",
+    "Date": "2026-07-28",
+    "Open": 128,
+    "High": 0,
+    "Low": 123,
+    "Close": 126,
+    "Volume": 6552400
+  },
+  {
+    "Ticker": "KAYU",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 18,
+    "Close": 18,
+    "Volume": 0
+  },
+  {
+    "Ticker": "ITIC",
+    "Date": "2026-07-28",
+    "Open": 210,
+    "High": 0,
+    "Low": 208,
+    "Close": 216,
+    "Volume": 9571000
+  },
+  {
+    "Ticker": "PAMG",
+    "Date": "2026-07-28",
+    "Open": 70,
+    "High": 0,
+    "Low": 59,
+    "Close": 59,
+    "Volume": 124016600
+  },
+  {
+    "Ticker": "IPTV",
+    "Date": "2026-07-28",
+    "Open": 32,
+    "High": 0,
+    "Low": 31,
+    "Close": 32,
+    "Volume": 2609600
+  },
+  {
+    "Ticker": "BLUE",
+    "Date": "2026-07-28",
+    "Open": 2870,
+    "High": 0,
+    "Low": 2860,
+    "Close": 2870,
+    "Volume": 439200
+  },
+  {
+    "Ticker": "ENVY",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 2790200
+  },
+  {
+    "Ticker": "EAST",
+    "Date": "2026-07-28",
+    "Open": 90,
+    "High": 0,
+    "Low": 90,
+    "Close": 91,
+    "Volume": 182700
+  },
+  {
+    "Ticker": "LIFE",
+    "Date": "2026-07-28",
+    "Open": 5600,
+    "High": 0,
+    "Low": 5600,
+    "Close": 5700,
+    "Volume": 4100
+  },
+  {
+    "Ticker": "FUJI",
+    "Date": "2026-07-28",
+    "Open": 202,
+    "High": 0,
+    "Low": 197,
+    "Close": 206,
+    "Volume": 667700
+  },
+  {
+    "Ticker": "KOTA",
+    "Date": "2026-07-28",
+    "Open": 123,
+    "High": 0,
+    "Low": 119,
+    "Close": 128,
+    "Volume": 828369000
+  },
+  {
+    "Ticker": "INOV",
+    "Date": "2026-07-28",
+    "Open": 135,
+    "High": 0,
+    "Low": 131,
+    "Close": 131,
+    "Volume": 739100
+  },
+  {
+    "Ticker": "ARKA",
+    "Date": "2026-07-28",
+    "Open": 23,
+    "High": 0,
+    "Low": 22,
+    "Close": 22,
+    "Volume": 1600300
+  },
+  {
+    "Ticker": "SMKL",
+    "Date": "2026-07-28",
+    "Open": 145,
+    "High": 0,
+    "Low": 140,
+    "Close": 146,
+    "Volume": 472000
+  },
+  {
+    "Ticker": "HDIT",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 4838700
+  },
+  {
+    "Ticker": "KEEN",
+    "Date": "2026-07-28",
+    "Open": 855,
+    "High": 0,
+    "Low": 840,
+    "Close": 845,
+    "Volume": 8108600
+  },
+  {
+    "Ticker": "BAPI",
+    "Date": "2026-07-28",
+    "Open": 18,
+    "High": 0,
+    "Low": 18,
+    "Close": 18,
+    "Volume": 48691300
+  },
+  {
+    "Ticker": "TFAS",
+    "Date": "2026-07-28",
+    "Open": 212,
+    "High": 0,
+    "Low": 192,
+    "Close": 194,
+    "Volume": 3668400
+  },
+  {
+    "Ticker": "GGRP",
+    "Date": "2026-07-28",
+    "Open": 296,
+    "High": 0,
+    "Low": 290,
+    "Close": 292,
+    "Volume": 526300
+  },
+  {
+    "Ticker": "OPMS",
+    "Date": "2026-07-28",
+    "Open": 100,
+    "High": 0,
+    "Low": 100,
+    "Close": 104,
+    "Volume": 28790100
+  },
+  {
+    "Ticker": "NZIA",
+    "Date": "2026-07-28",
+    "Open": 140,
+    "High": 0,
+    "Low": 140,
+    "Close": 141,
+    "Volume": 2093600
+  },
+  {
+    "Ticker": "SLIS",
+    "Date": "2026-07-28",
+    "Open": 64,
+    "High": 0,
+    "Low": 62,
+    "Close": 62,
+    "Volume": 9534000
+  },
+  {
+    "Ticker": "PURE",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 51,
+    "Close": 51,
+    "Volume": 0
+  },
+  {
+    "Ticker": "IRRA",
+    "Date": "2026-07-28",
+    "Open": 372,
+    "High": 0,
+    "Low": 368,
+    "Close": 374,
+    "Volume": 437900
+  },
+  {
+    "Ticker": "DMMX",
+    "Date": "2026-07-28",
+    "Open": 258,
+    "High": 0,
+    "Low": 185,
+    "Close": 189,
+    "Volume": 77774600
+  },
+  {
+    "Ticker": "SINI",
+    "Date": "2026-07-28",
+    "Open": 7700,
+    "High": 0,
+    "Low": 7225,
+    "Close": 7225,
+    "Volume": 2117700
+  },
+  {
+    "Ticker": "WOWS",
+    "Date": "2026-07-28",
+    "Open": 59,
+    "High": 0,
+    "Low": 58,
+    "Close": 58,
+    "Volume": 2824200
+  },
+  {
+    "Ticker": "ESIP",
+    "Date": "2026-07-28",
+    "Open": 137,
+    "High": 0,
+    "Low": 130,
+    "Close": 131,
+    "Volume": 47918800
+  },
+  {
+    "Ticker": "TEBE",
+    "Date": "2026-07-28",
+    "Open": 1045,
+    "High": 0,
+    "Low": 1035,
+    "Close": 1040,
+    "Volume": 383500
+  },
+  {
+    "Ticker": "KEJU",
+    "Date": "2026-07-28",
+    "Open": 535,
+    "High": 0,
+    "Low": 535,
+    "Close": 545,
+    "Volume": 173200
+  },
+  {
+    "Ticker": "PSGO",
+    "Date": "2026-07-28",
+    "Open": 198,
+    "High": 0,
+    "Low": 197,
+    "Close": 198,
+    "Volume": 13400
+  },
+  {
+    "Ticker": "AGAR",
+    "Date": "2026-07-28",
+    "Open": 630,
+    "High": 0,
+    "Low": 630,
+    "Close": 630,
+    "Volume": 455600
+  },
+  {
+    "Ticker": "IFSH",
+    "Date": "2026-07-28",
+    "Open": 1235,
+    "High": 0,
+    "Low": 1200,
+    "Close": 1200,
+    "Volume": 3700
+  },
+  {
+    "Ticker": "REAL",
+    "Date": "2026-07-28",
+    "Open": 51,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 57154600
+  },
+  {
+    "Ticker": "IFII",
+    "Date": "2026-07-28",
+    "Open": 208,
+    "High": 0,
+    "Low": 202,
+    "Close": 208,
+    "Volume": 224500
+  },
+  {
+    "Ticker": "PMJS",
+    "Date": "2026-07-28",
+    "Open": 109,
+    "High": 0,
+    "Low": 105,
+    "Close": 108,
+    "Volume": 350400
+  },
+  {
+    "Ticker": "UCID",
+    "Date": "2026-07-28",
+    "Open": 382,
+    "High": 0,
+    "Low": 372,
+    "Close": 374,
+    "Volume": 1500700
+  },
+  {
+    "Ticker": "GLVA",
+    "Date": "2026-07-28",
+    "Open": 300,
+    "High": 0,
+    "Low": 300,
+    "Close": 304,
+    "Volume": 8400
+  },
+  {
+    "Ticker": "PGJO",
+    "Date": "2026-07-28",
+    "Open": 660,
+    "High": 0,
+    "Low": 660,
+    "Close": 665,
+    "Volume": 51700
+  },
+  {
+    "Ticker": "AMAR",
+    "Date": "2026-07-28",
+    "Open": 210,
+    "High": 0,
+    "Low": 206,
+    "Close": 208,
+    "Volume": 316200
+  },
+  {
+    "Ticker": "CSRA",
+    "Date": "2026-07-28",
+    "Open": 780,
+    "High": 0,
+    "Low": 765,
+    "Close": 770,
+    "Volume": 468500
+  },
+  {
+    "Ticker": "INDO",
+    "Date": "2026-07-28",
+    "Open": 172,
+    "High": 0,
+    "Low": 171,
+    "Close": 173,
+    "Volume": 36095000
+  },
+  {
+    "Ticker": "AMOR",
+    "Date": "2026-07-28",
+    "Open": 346,
+    "High": 0,
+    "Low": 342,
+    "Close": 352,
+    "Volume": 29200
+  },
+  {
+    "Ticker": "TRIN",
+    "Date": "2026-07-28",
+    "Open": 326,
+    "High": 0,
+    "Low": 322,
+    "Close": 332,
+    "Volume": 5647800
+  },
+  {
+    "Ticker": "DMND",
+    "Date": "2026-07-28",
+    "Open": 610,
+    "High": 0,
+    "Low": 560,
+    "Close": 610,
+    "Volume": 39800
+  },
+  {
+    "Ticker": "PURA",
+    "Date": "2026-07-28",
+    "Open": 30,
+    "High": 0,
+    "Low": 30,
+    "Close": 31,
+    "Volume": 1776200
+  },
+  {
+    "Ticker": "PTPW",
+    "Date": "2026-07-28",
+    "Open": 1125,
+    "High": 0,
+    "Low": 1120,
+    "Close": 1125,
+    "Volume": 22500
+  },
+  {
+    "Ticker": "TAMA",
+    "Date": "2026-07-28",
+    "Open": 256,
+    "High": 0,
+    "Low": 222,
+    "Close": 228,
+    "Volume": 17897500
+  },
+  {
+    "Ticker": "IKAN",
+    "Date": "2026-07-28",
+    "Open": 83,
+    "High": 0,
+    "Low": 82,
+    "Close": 83,
+    "Volume": 3967200
+  },
+  {
+    "Ticker": "SAMF",
+    "Date": "2026-07-28",
+    "Open": 278,
+    "High": 0,
+    "Low": 278,
+    "Close": 280,
+    "Volume": 30800
+  },
+  {
+    "Ticker": "SBAT",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 1,
+    "Close": 1,
+    "Volume": 0
+  },
+  {
+    "Ticker": "KBAG",
+    "Date": "2026-07-28",
+    "Open": 43,
+    "High": 0,
+    "Low": 42,
+    "Close": 42,
+    "Volume": 2995100
+  },
+  {
+    "Ticker": "CBMF",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "RONY",
+    "Date": "2026-07-28",
+    "Open": 1490,
+    "High": 0,
+    "Low": 1365,
+    "Close": 1465,
+    "Volume": 10000
+  },
+  {
+    "Ticker": "CSMI",
+    "Date": "2026-07-28",
+    "Open": 76,
+    "High": 0,
+    "Low": 74,
+    "Close": 76,
+    "Volume": 3872200
+  },
+  {
+    "Ticker": "BBSS",
+    "Date": "2026-07-28",
+    "Open": 95,
+    "High": 0,
+    "Low": 94,
+    "Close": 95,
+    "Volume": 136600
+  },
+  {
+    "Ticker": "BHAT",
+    "Date": "2026-07-28",
+    "Open": 2080,
+    "High": 0,
+    "Low": 1770,
+    "Close": 1770,
+    "Volume": 97800
+  },
+  {
+    "Ticker": "CASH",
+    "Date": "2026-07-28",
+    "Open": 220,
+    "High": 0,
+    "Low": 220,
+    "Close": 234,
+    "Volume": 2869700
+  },
+  {
+    "Ticker": "TECH",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 0
+  },
+  {
+    "Ticker": "EPAC",
+    "Date": "2026-07-28",
+    "Open": 61,
+    "High": 0,
+    "Low": 59,
+    "Close": 60,
+    "Volume": 34915500
+  },
+  {
+    "Ticker": "UANG",
+    "Date": "2026-07-28",
+    "Open": 2300,
+    "High": 0,
+    "Low": 2230,
+    "Close": 2250,
+    "Volume": 220100
+  },
+  {
+    "Ticker": "PGUN",
+    "Date": "2026-07-28",
+    "Open": 7800,
+    "High": 0,
+    "Low": 7200,
+    "Close": 7525,
+    "Volume": 84200
+  },
+  {
+    "Ticker": "SOFA",
+    "Date": "2026-07-28",
+    "Open": 214,
+    "High": 0,
+    "Low": 208,
+    "Close": 214,
+    "Volume": 1276400
+  },
+  {
+    "Ticker": "PPGL",
+    "Date": "2026-07-28",
+    "Open": 216,
+    "High": 0,
+    "Low": 202,
+    "Close": 208,
+    "Volume": 2578700
+  },
+  {
+    "Ticker": "TOYS",
+    "Date": "2026-07-28",
+    "Open": 0,
+    "High": 0,
+    "Low": 8,
+    "Close": 8,
+    "Volume": 0
+  },
+  {
+    "Ticker": "SGER",
+    "Date": "2026-07-28",
+    "Open": 442,
+    "High": 0,
+    "Low": 428,
+    "Close": 430,
+    "Volume": 1719200
+  },
+  {
+    "Ticker": "TRJA",
+    "Date": "2026-07-28",
+    "Open": 109,
+    "High": 0,
+    "Low": 107,
+    "Close": 109,
+    "Volume": 107600
+  },
+  {
+    "Ticker": "PNGO",
+    "Date": "2026-07-28",
+    "Open": 3540,
+    "High": 0,
+    "Low": 3540,
+    "Close": 3560,
+    "Volume": 31000
+  },
+  {
+    "Ticker": "SCNP",
+    "Date": "2026-07-28",
+    "Open": 159,
+    "High": 0,
+    "Low": 154,
+    "Close": 154,
+    "Volume": 88400
+  },
+  {
+    "Ticker": "BBSI",
+    "Date": "2026-07-28",
+    "Open": 4650,
+    "High": 0,
+    "Low": 4640,
+    "Close": 4700,
+    "Volume": 1500
+  },
+  {
+    "Ticker": "KMDS",
+    "Date": "2026-07-28",
+    "Open": 535,
+    "High": 0,
+    "Low": 530,
+    "Close": 545,
+    "Volume": 30400
+  },
+  {
+    "Ticker": "PURI",
+    "Date": "2026-07-28",
+    "Open": 135,
+    "High": 0,
+    "Low": 132,
+    "Close": 134,
+    "Volume": 1670300
+  },
+  {
+    "Ticker": "SOHO",
+    "Date": "2026-07-28",
+    "Open": 1185,
+    "High": 0,
+    "Low": 1170,
+    "Close": 1190,
+    "Volume": 5600
+  },
+  {
+    "Ticker": "HOMI",
+    "Date": "2026-07-28",
+    "Open": 174,
+    "High": 0,
+    "Low": 174,
+    "Close": 177,
+    "Volume": 1491300
+  },
+  {
+    "Ticker": "ROCK",
+    "Date": "2026-07-28",
+    "Open": 1780,
+    "High": 0,
+    "Low": 1725,
+    "Close": 1730,
+    "Volume": 5500
+  },
+  {
+    "Ticker": "ENZO",
+    "Date": "2026-07-28",
+    "Open": 63,
+    "High": 0,
+    "Low": 63,
+    "Close": 63,
+    "Volume": 1582500
+  },
+  {
+    "Ticker": "PLAN",
+    "Date": "2026-07-28",
+    "Open": 38,
+    "High": 0,
+    "Low": 37,
+    "Close": 38,
+    "Volume": 6490600
+  },
+  {
+    "Ticker": "PTDU",
+    "Date": "2026-07-28",
+    "Open": 69,
+    "High": 0,
+    "Low": 69,
+    "Close": 70,
+    "Volume": 856300
+  },
+  {
+    "Ticker": "ATAP",
+    "Date": "2026-07-28",
+    "Open": 565,
+    "High": 0,
+    "Low": 540,
+    "Close": 550,
+    "Volume": 551600
+  },
+  {
+    "Ticker": "VICI",
+    "Date": "2026-07-28",
+    "Open": 610,
+    "High": 0,
+    "Low": 580,
+    "Close": 590,
+    "Volume": 1061600
+  },
+  {
+    "Ticker": "PMMP",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 1092000
+  },
+  {
+    "Ticker": "BANK",
+    "Date": "2026-07-28",
+    "Open": 284,
+    "High": 0,
+    "Low": 278,
+    "Close": 284,
+    "Volume": 3509300
+  },
+  {
+    "Ticker": "WMUU",
+    "Date": "2026-07-28",
+    "Open": 53,
+    "High": 0,
+    "Low": 51,
+    "Close": 52,
+    "Volume": 114755300
+  },
+  {
+    "Ticker": "EDGE",
+    "Date": "2026-07-28",
+    "Open": 5250,
+    "High": 0,
+    "Low": 4460,
+    "Close": 4790,
+    "Volume": 111100
+  },
+  {
+    "Ticker": "UNIQ",
+    "Date": "2026-07-28",
+    "Open": 112,
+    "High": 0,
+    "Low": 107,
+    "Close": 109,
+    "Volume": 762000
+  },
+  {
+    "Ticker": "BEBS",
+    "Date": "2026-07-28",
+    "Open": 5,
+    "High": 0,
+    "Low": 5,
+    "Close": 5,
+    "Volume": 24293900
+  },
+  {
+    "Ticker": "SNLK",
+    "Date": "2026-07-28",
+    "Open": 224,
+    "High": 0,
+    "Low": 220,
+    "Close": 226,
+    "Volume": 12876700
+  },
+  {
+    "Ticker": "ZYRX",
+    "Date": "2026-07-28",
+    "Open": 130,
+    "High": 0,
+    "Low": 125,
+    "Close": 125,
+    "Volume": 468000
+  },
+  {
+    "Ticker": "LFLO",
+    "Date": "2026-07-28",
+    "Open": 486,
+    "High": 0,
+    "Low": 484,
+    "Close": 484,
+    "Volume": 21400
+  },
+  {
+    "Ticker": "FIMP",
+    "Date": "2026-07-28",
+    "Open": 69,
+    "High": 0,
+    "Low": 69,
+    "Close": 69,
+    "Volume": 35800
+  },
+  {
+    "Ticker": "TAPG",
+    "Date": "2026-07-28",
+    "Open": 1755,
+    "High": 0,
+    "Low": 1745,
+    "Close": 1755,
+    "Volume": 9364100
+  },
+  {
+    "Ticker": "NPGF",
+    "Date": "2026-07-28",
+    "Open": 58,
+    "High": 0,
+    "Low": 58,
+    "Close": 61,
+    "Volume": 25419200
+  },
+  {
+    "Ticker": "LUCY",
+    "Date": "2026-07-28",
+    "Open": 282,
+    "High": 0,
+    "Low": 252,
+    "Close": 254,
+    "Volume": 14264100
+  },
+  {
+    "Ticker": "ADCP",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 25400
+  },
+  {
+    "Ticker": "HOPE",
+    "Date": "2026-07-28",
+    "Open": 190,
+    "High": 0,
+    "Low": 184,
+    "Close": 192,
+    "Volume": 76834200
+  },
+  {
+    "Ticker": "MGLV",
+    "Date": "2026-07-28",
+    "Open": 8600,
+    "High": 0,
+    "Low": 8500,
+    "Close": 8650,
+    "Volume": 94500
+  },
+  {
+    "Ticker": "TRUE",
+    "Date": "2026-07-28",
+    "Open": 52,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 209848100
+  },
+  {
+    "Ticker": "LABA",
+    "Date": "2026-07-28",
+    "Open": 94,
+    "High": 0,
+    "Low": 93,
+    "Close": 96,
+    "Volume": 79642000
+  },
+  {
+    "Ticker": "ARCI",
+    "Date": "2026-07-28",
+    "Open": 1040,
+    "High": 0,
+    "Low": 1025,
+    "Close": 1055,
+    "Volume": 13381700
+  },
+  {
+    "Ticker": "IPAC",
+    "Date": "2026-07-28",
+    "Open": 158,
+    "High": 0,
+    "Low": 157,
+    "Close": 160,
+    "Volume": 268000
+  },
+  {
+    "Ticker": "MASB",
+    "Date": "2026-07-28",
+    "Open": 3380,
+    "High": 0,
+    "Low": 3380,
+    "Close": 3390,
+    "Volume": 10700
+  },
+  {
+    "Ticker": "BMHS",
+    "Date": "2026-07-28",
+    "Open": 181,
+    "High": 0,
+    "Low": 180,
+    "Close": 186,
+    "Volume": 10513100
+  },
+  {
+    "Ticker": "FLMC",
+    "Date": "2026-07-28",
+    "Open": 75,
+    "High": 0,
+    "Low": 75,
+    "Close": 80,
+    "Volume": 5857600
+  },
+  {
+    "Ticker": "NICL",
+    "Date": "2026-07-28",
+    "Open": 496,
+    "High": 0,
+    "Low": 484,
+    "Close": 490,
+    "Volume": 16646900
+  },
+  {
+    "Ticker": "UVCR",
+    "Date": "2026-07-28",
+    "Open": 155,
+    "High": 0,
+    "Low": 151,
+    "Close": 156,
+    "Volume": 20963700
+  },
+  {
+    "Ticker": "BUKA",
+    "Date": "2026-07-28",
+    "Open": 122,
+    "High": 0,
+    "Low": 117,
+    "Close": 117,
+    "Volume": 194163200
+  },
+  {
+    "Ticker": "HAIS",
+    "Date": "2026-07-28",
+    "Open": 184,
+    "High": 0,
+    "Low": 181,
+    "Close": 182,
+    "Volume": 142500
+  },
+  {
+    "Ticker": "OILS",
+    "Date": "2026-07-28",
+    "Open": 226,
+    "High": 0,
+    "Low": 220,
+    "Close": 224,
+    "Volume": 6006500
+  },
+  {
+    "Ticker": "GPSO",
+    "Date": "2026-07-28",
+    "Open": 278,
+    "High": 0,
+    "Low": 276,
+    "Close": 280,
+    "Volume": 9653100
+  },
+  {
+    "Ticker": "MCOL",
+    "Date": "2026-07-28",
+    "Open": 3720,
+    "High": 0,
+    "Low": 3690,
+    "Close": 3700,
+    "Volume": 9200
+  },
+  {
+    "Ticker": "RSGK",
+    "Date": "2026-07-28",
+    "Open": 995,
+    "High": 0,
+    "Low": 920,
+    "Close": 965,
+    "Volume": 6700
+  },
+  {
+    "Ticker": "RUNS",
+    "Date": "2026-07-28",
+    "Open": 67,
+    "High": 0,
+    "Low": 65,
+    "Close": 66,
+    "Volume": 638800
+  },
+  {
+    "Ticker": "SBMA",
+    "Date": "2026-07-28",
+    "Open": 106,
+    "High": 0,
+    "Low": 105,
+    "Close": 106,
+    "Volume": 113200
+  },
+  {
+    "Ticker": "CMNT",
+    "Date": "2026-07-28",
+    "Open": 800,
+    "High": 0,
+    "Low": 785,
+    "Close": 825,
+    "Volume": 24980900
+  },
+  {
+    "Ticker": "GTSI",
+    "Date": "2026-07-28",
+    "Open": 148,
+    "High": 0,
+    "Low": 143,
+    "Close": 143,
+    "Volume": 15974100
+  },
+  {
+    "Ticker": "IDEA",
+    "Date": "2026-07-28",
+    "Open": 62,
+    "High": 0,
+    "Low": 60,
+    "Close": 60,
+    "Volume": 1060000
+  },
+  {
+    "Ticker": "KUAS",
+    "Date": "2026-07-28",
+    "Open": 90,
+    "High": 0,
+    "Low": 89,
+    "Close": 93,
+    "Volume": 23027300
+  },
+  {
+    "Ticker": "BOBA",
+    "Date": "2026-07-28",
+    "Open": 234,
+    "High": 0,
+    "Low": 228,
+    "Close": 230,
+    "Volume": 288900
+  },
+  {
+    "Ticker": "MTEL",
+    "Date": "2026-07-28",
+    "Open": 448,
+    "High": 0,
+    "Low": 444,
+    "Close": 450,
+    "Volume": 51682200
+  },
+  {
+    "Ticker": "DEPO",
+    "Date": "2026-07-28",
+    "Open": 240,
+    "High": 0,
+    "Low": 238,
+    "Close": 242,
+    "Volume": 6318600
+  },
+  {
+    "Ticker": "BINO",
+    "Date": "2026-07-28",
+    "Open": 107,
+    "High": 0,
+    "Low": 105,
+    "Close": 110,
+    "Volume": 17419000
+  },
+  {
+    "Ticker": "CMRY",
+    "Date": "2026-07-28",
+    "Open": 4750,
+    "High": 0,
+    "Low": 4650,
+    "Close": 4650,
+    "Volume": 1023200
+  },
+  {
+    "Ticker": "WGSH",
+    "Date": "2026-07-28",
+    "Open": 136,
+    "High": 0,
+    "Low": 130,
+    "Close": 146,
+    "Volume": 82155800
+  },
+  {
+    "Ticker": "TAYS",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 9600
+  },
+  {
+    "Ticker": "ADMR",
+    "Date": "2026-07-28",
+    "Open": 1475,
+    "High": 0,
+    "Low": 1460,
+    "Close": 1470,
+    "Volume": 26240500
+  },
+  {
+    "Ticker": "SEMA",
+    "Date": "2026-07-28",
+    "Open": 96,
+    "High": 0,
+    "Low": 95,
+    "Close": 96,
+    "Volume": 9401700
+  },
+  {
+    "Ticker": "ASLC",
+    "Date": "2026-07-28",
+    "Open": 62,
+    "High": 0,
+    "Low": 59,
+    "Close": 67,
+    "Volume": 55363600
+  },
+  {
+    "Ticker": "NETV",
+    "Date": "2026-07-28",
+    "Open": 51,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 17583300
+  },
+  {
+    "Ticker": "BAUT",
+    "Date": "2026-07-28",
+    "Open": 27,
+    "High": 0,
+    "Low": 27,
+    "Close": 29,
+    "Volume": 1299800
+  },
+  {
+    "Ticker": "ENAK",
+    "Date": "2026-07-28",
+    "Open": 250,
+    "High": 0,
+    "Low": 238,
+    "Close": 248,
+    "Volume": 815700
+  },
+  {
+    "Ticker": "NTBK",
+    "Date": "2026-07-28",
+    "Open": 92,
+    "High": 0,
+    "Low": 92,
+    "Close": 99,
+    "Volume": 410290400
+  },
+  {
+    "Ticker": "SMKM",
+    "Date": "2026-07-28",
+    "Open": 66,
+    "High": 0,
+    "Low": 65,
+    "Close": 65,
+    "Volume": 1986800
+  },
+  {
+    "Ticker": "STAA",
+    "Date": "2026-07-28",
+    "Open": 1085,
+    "High": 0,
+    "Low": 1075,
+    "Close": 1090,
+    "Volume": 3721100
+  },
+  {
+    "Ticker": "NANO",
+    "Date": "2026-07-28",
+    "Open": 31,
+    "High": 0,
+    "Low": 31,
+    "Close": 34,
+    "Volume": 70240400
+  },
+  {
+    "Ticker": "BIKE",
+    "Date": "2026-07-28",
+    "Open": 530,
+    "High": 0,
+    "Low": 500,
+    "Close": 510,
+    "Volume": 546300
+  },
+  {
+    "Ticker": "WIRG",
+    "Date": "2026-07-28",
+    "Open": 56,
+    "High": 0,
+    "Low": 56,
+    "Close": 57,
+    "Volume": 34950400
+  },
+  {
+    "Ticker": "SICO",
+    "Date": "2026-07-28",
+    "Open": 109,
+    "High": 0,
+    "Low": 109,
+    "Close": 110,
+    "Volume": 1457900
+  },
+  {
+    "Ticker": "GOTO",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 23434900
+  },
+  {
+    "Ticker": "TLDN",
+    "Date": "2026-07-28",
+    "Open": 525,
+    "High": 0,
+    "Low": 515,
+    "Close": 525,
+    "Volume": 821100
+  },
+  {
+    "Ticker": "MTMH",
+    "Date": "2026-07-28",
+    "Open": 915,
+    "High": 0,
+    "Low": 890,
+    "Close": 890,
+    "Volume": 25200
+  },
+  {
+    "Ticker": "WINR",
+    "Date": "2026-07-28",
+    "Open": 21,
+    "High": 0,
+    "Low": 20,
+    "Close": 20,
+    "Volume": 39824000
+  },
+  {
+    "Ticker": "IBOS",
+    "Date": "2026-07-28",
+    "Open": 69,
+    "High": 0,
+    "Low": 66,
+    "Close": 66,
+    "Volume": 3458200
+  },
+  {
+    "Ticker": "OLIV",
+    "Date": "2026-07-28",
+    "Open": 49,
+    "High": 0,
+    "Low": 48,
+    "Close": 51,
+    "Volume": 4246200
+  },
+  {
+    "Ticker": "ASHA",
+    "Date": "2026-07-28",
+    "Open": 56,
+    "High": 0,
+    "Low": 55,
+    "Close": 57,
+    "Volume": 8595700
+  },
+  {
+    "Ticker": "SWID",
+    "Date": "2026-07-28",
+    "Open": 102,
+    "High": 0,
+    "Low": 99,
+    "Close": 101,
+    "Volume": 4367900
+  },
+  {
+    "Ticker": "TRGU",
+    "Date": "2026-07-28",
+    "Open": 163,
+    "High": 0,
+    "Low": 160,
+    "Close": 164,
+    "Volume": 107100
+  },
+  {
+    "Ticker": "ARKO",
+    "Date": "2026-07-28",
+    "Open": 5000,
+    "High": 0,
+    "Low": 4600,
+    "Close": 4600,
+    "Volume": 5373900
+  },
+  {
+    "Ticker": "CHEM",
+    "Date": "2026-07-28",
+    "Open": 64,
+    "High": 0,
+    "Low": 63,
+    "Close": 65,
+    "Volume": 37487100
+  },
+  {
+    "Ticker": "DEWI",
+    "Date": "2026-07-28",
+    "Open": 120,
+    "High": 0,
+    "Low": 117,
+    "Close": 119,
+    "Volume": 60749000
+  },
+  {
+    "Ticker": "AXIO",
+    "Date": "2026-07-28",
+    "Open": 111,
+    "High": 0,
+    "Low": 109,
+    "Close": 111,
+    "Volume": 220100
+  },
+  {
+    "Ticker": "KRYA",
+    "Date": "2026-07-28",
+    "Open": 60,
+    "High": 0,
+    "Low": 59,
+    "Close": 59,
+    "Volume": 41603300
+  },
+  {
+    "Ticker": "HATM",
+    "Date": "2026-07-28",
+    "Open": 472,
+    "High": 0,
+    "Low": 460,
+    "Close": 484,
+    "Volume": 23531700
+  },
+  {
+    "Ticker": "RCCC",
+    "Date": "2026-07-28",
+    "Open": 99,
+    "High": 0,
+    "Low": 91,
+    "Close": 95,
+    "Volume": 1343600
+  },
+  {
+    "Ticker": "GULA",
+    "Date": "2026-07-28",
+    "Open": 745,
+    "High": 0,
+    "Low": 740,
+    "Close": 770,
+    "Volume": 36792400
+  },
+  {
+    "Ticker": "JARR",
+    "Date": "2026-07-28",
+    "Open": 1890,
+    "High": 0,
+    "Low": 1860,
+    "Close": 1875,
+    "Volume": 406900
+  },
+  {
+    "Ticker": "AMMS",
+    "Date": "2026-07-28",
+    "Open": 300,
+    "High": 0,
+    "Low": 286,
+    "Close": 298,
+    "Volume": 73200
+  },
+  {
+    "Ticker": "RAFI",
+    "Date": "2026-07-28",
+    "Open": 36,
+    "High": 0,
+    "Low": 35,
+    "Close": 36,
+    "Volume": 1825900
+  },
+  {
+    "Ticker": "KKES",
+    "Date": "2026-07-28",
+    "Open": 66,
+    "High": 0,
+    "Low": 66,
+    "Close": 68,
+    "Volume": 3391500
+  },
+  {
+    "Ticker": "ELPI",
+    "Date": "2026-07-28",
+    "Open": 910,
+    "High": 0,
+    "Low": 870,
+    "Close": 870,
+    "Volume": 678000
+  },
+  {
+    "Ticker": "EURO",
+    "Date": "2026-07-28",
+    "Open": 1990,
+    "High": 0,
+    "Low": 1960,
+    "Close": 1975,
+    "Volume": 201300
+  },
+  {
+    "Ticker": "KLIN",
+    "Date": "2026-07-28",
+    "Open": 118,
+    "High": 0,
+    "Low": 112,
+    "Close": 120,
+    "Volume": 512700
+  },
+  {
+    "Ticker": "TOOL",
+    "Date": "2026-07-28",
+    "Open": 66,
+    "High": 0,
+    "Low": 65,
+    "Close": 65,
+    "Volume": 8665800
+  },
+  {
+    "Ticker": "BUAH",
+    "Date": "2026-07-28",
+    "Open": 505,
+    "High": 0,
+    "Low": 496,
+    "Close": 500,
+    "Volume": 378300
+  },
+  {
+    "Ticker": "CRAB",
+    "Date": "2026-07-28",
+    "Open": 212,
+    "High": 0,
+    "Low": 208,
+    "Close": 208,
+    "Volume": 853500
+  },
+  {
+    "Ticker": "MEDS",
+    "Date": "2026-07-28",
+    "Open": 76,
+    "High": 0,
+    "Low": 76,
+    "Close": 76,
+    "Volume": 18709600
+  },
+  {
+    "Ticker": "COAL",
+    "Date": "2026-07-28",
+    "Open": 22,
+    "High": 0,
+    "Low": 22,
+    "Close": 22,
+    "Volume": 12513500
+  },
+  {
+    "Ticker": "PRAY",
+    "Date": "2026-07-28",
+    "Open": 745,
+    "High": 0,
+    "Low": 730,
+    "Close": 730,
+    "Volume": 4600
+  },
+  {
+    "Ticker": "CBUT",
+    "Date": "2026-07-28",
+    "Open": 815,
+    "High": 0,
+    "Low": 800,
+    "Close": 810,
+    "Volume": 38600
+  },
+  {
+    "Ticker": "BELI",
+    "Date": "2026-07-28",
+    "Open": 256,
+    "High": 0,
+    "Low": 250,
+    "Close": 256,
+    "Volume": 368500
+  },
+  {
+    "Ticker": "MKTR",
+    "Date": "2026-07-28",
+    "Open": 120,
+    "High": 0,
+    "Low": 117,
+    "Close": 118,
+    "Volume": 85900
+  },
+  {
+    "Ticker": "OMED",
+    "Date": "2026-07-28",
+    "Open": 206,
+    "High": 0,
+    "Low": 202,
+    "Close": 212,
+    "Volume": 33290900
+  },
+  {
+    "Ticker": "BSBK",
+    "Date": "2026-07-28",
+    "Open": 52,
+    "High": 0,
+    "Low": 51,
+    "Close": 52,
+    "Volume": 21722200
+  },
+  {
+    "Ticker": "PDPP",
+    "Date": "2026-07-28",
+    "Open": 270,
+    "High": 0,
+    "Low": 252,
+    "Close": 268,
+    "Volume": 126200
+  },
+  {
+    "Ticker": "KDTN",
+    "Date": "2026-07-28",
+    "Open": 380,
+    "High": 0,
+    "Low": 320,
+    "Close": 320,
+    "Volume": 14768400
+  },
+  {
+    "Ticker": "ZATA",
+    "Date": "2026-07-28",
+    "Open": 70,
+    "High": 0,
+    "Low": 66,
+    "Close": 67,
+    "Volume": 109218400
+  },
+  {
+    "Ticker": "NINE",
+    "Date": "2026-07-28",
+    "Open": 75,
+    "High": 0,
+    "Low": 74,
+    "Close": 76,
+    "Volume": 3394600
+  },
+  {
+    "Ticker": "MMIX",
+    "Date": "2026-07-28",
+    "Open": 715,
+    "High": 0,
+    "Low": 680,
+    "Close": 715,
+    "Volume": 21549500
+  },
+  {
+    "Ticker": "PADA",
+    "Date": "2026-07-28",
+    "Open": 121,
+    "High": 0,
+    "Low": 117,
+    "Close": 118,
+    "Volume": 9885400
+  },
+  {
+    "Ticker": "ISAP",
+    "Date": "2026-07-28",
+    "Open": 25,
+    "High": 0,
+    "Low": 23,
+    "Close": 24,
+    "Volume": 13401900
+  },
+  {
+    "Ticker": "VTNY",
+    "Date": "2026-07-28",
+    "Open": 65,
+    "High": 0,
+    "Low": 64,
+    "Close": 64,
+    "Volume": 15365600
+  },
+  {
+    "Ticker": "SOUL",
+    "Date": "2026-07-28",
+    "Open": 39,
+    "High": 0,
+    "Low": 37,
+    "Close": 37,
+    "Volume": 383900
+  },
+  {
+    "Ticker": "ELIT",
+    "Date": "2026-07-28",
+    "Open": 180,
+    "High": 0,
+    "Low": 176,
+    "Close": 177,
+    "Volume": 2151700
+  },
+  {
+    "Ticker": "BEER",
+    "Date": "2026-07-28",
+    "Open": 76,
+    "High": 0,
+    "Low": 74,
+    "Close": 76,
+    "Volume": 13110600
+  },
+  {
+    "Ticker": "CBPE",
+    "Date": "2026-07-28",
+    "Open": 288,
+    "High": 0,
+    "Low": 286,
+    "Close": 286,
+    "Volume": 321900
+  },
+  {
+    "Ticker": "SUNI",
+    "Date": "2026-07-28",
+    "Open": 685,
+    "High": 0,
+    "Low": 665,
+    "Close": 685,
+    "Volume": 558000
+  },
+  {
+    "Ticker": "CBRE",
+    "Date": "2026-07-28",
+    "Open": 695,
+    "High": 0,
+    "Low": 680,
+    "Close": 685,
+    "Volume": 6922300
+  },
+  {
+    "Ticker": "WINE",
+    "Date": "2026-07-28",
+    "Open": 149,
+    "High": 0,
+    "Low": 149,
+    "Close": 150,
+    "Volume": 132400
+  },
+  {
+    "Ticker": "BMBL",
+    "Date": "2026-07-28",
+    "Open": 31,
+    "High": 0,
+    "Low": 31,
+    "Close": 32,
+    "Volume": 1522700
+  },
+  {
+    "Ticker": "PEVE",
+    "Date": "2026-07-28",
+    "Open": 328,
+    "High": 0,
+    "Low": 322,
+    "Close": 322,
+    "Volume": 1165200
+  },
+  {
+    "Ticker": "LAJU",
+    "Date": "2026-07-28",
+    "Open": 65,
+    "High": 0,
+    "Low": 64,
+    "Close": 65,
+    "Volume": 8542700
+  },
+  {
+    "Ticker": "FWCT",
+    "Date": "2026-07-28",
+    "Open": 90,
+    "High": 0,
+    "Low": 87,
+    "Close": 88,
+    "Volume": 4738300
+  },
+  {
+    "Ticker": "NAYZ",
+    "Date": "2026-07-28",
+    "Open": 58,
+    "High": 0,
+    "Low": 56,
+    "Close": 57,
+    "Volume": 8333400
+  },
+  {
+    "Ticker": "IRSX",
+    "Date": "2026-07-28",
+    "Open": 304,
+    "High": 0,
+    "Low": 298,
+    "Close": 304,
+    "Volume": 17805700
+  },
+  {
+    "Ticker": "PACK",
+    "Date": "2026-07-28",
+    "Open": 228,
+    "High": 0,
+    "Low": 224,
+    "Close": 226,
+    "Volume": 69332300
+  },
+  {
+    "Ticker": "VAST",
+    "Date": "2026-07-28",
+    "Open": 120,
+    "High": 0,
+    "Low": 117,
+    "Close": 118,
+    "Volume": 1438400
+  },
+  {
+    "Ticker": "CHIP",
+    "Date": "2026-07-28",
+    "Open": 910,
+    "High": 0,
+    "Low": 900,
+    "Close": 915,
+    "Volume": 132600
+  },
+  {
+    "Ticker": "HALO",
+    "Date": "2026-07-28",
+    "Open": 70,
+    "High": 0,
+    "Low": 66,
+    "Close": 67,
+    "Volume": 9397600
+  },
+  {
+    "Ticker": "KING",
+    "Date": "2026-07-28",
+    "Open": 280,
+    "High": 0,
+    "Low": 264,
+    "Close": 266,
+    "Volume": 572700
+  },
+  {
+    "Ticker": "PGEO",
+    "Date": "2026-07-28",
+    "Open": 1020,
+    "High": 0,
+    "Low": 1005,
+    "Close": 1005,
+    "Volume": 10007600
+  },
+  {
+    "Ticker": "FUTR",
+    "Date": "2026-07-28",
+    "Open": 278,
+    "High": 0,
+    "Low": 266,
+    "Close": 270,
+    "Volume": 54955300
+  },
+  {
+    "Ticker": "HILL",
+    "Date": "2026-07-28",
+    "Open": 16,
+    "High": 0,
+    "Low": 16,
+    "Close": 16,
+    "Volume": 9003600
+  },
+  {
+    "Ticker": "BDKR",
+    "Date": "2026-07-28",
+    "Open": 151,
+    "High": 0,
+    "Low": 149,
+    "Close": 151,
+    "Volume": 9444900
+  },
+  {
+    "Ticker": "PTMP",
+    "Date": "2026-07-28",
+    "Open": 65,
+    "High": 0,
+    "Low": 62,
+    "Close": 62,
+    "Volume": 32203500
+  },
+  {
+    "Ticker": "SAGE",
+    "Date": "2026-07-28",
+    "Open": 34,
+    "High": 0,
+    "Low": 33,
+    "Close": 33,
+    "Volume": 684300
+  },
+  {
+    "Ticker": "TRON",
+    "Date": "2026-07-28",
+    "Open": 113,
+    "High": 0,
+    "Low": 110,
+    "Close": 111,
+    "Volume": 9281100
+  },
+  {
+    "Ticker": "CUAN",
+    "Date": "2026-07-28",
+    "Open": 680,
+    "High": 0,
+    "Low": 670,
+    "Close": 670,
+    "Volume": 165911800
+  },
+  {
+    "Ticker": "NSSS",
+    "Date": "2026-07-28",
+    "Open": 835,
+    "High": 0,
+    "Low": 830,
+    "Close": 905,
+    "Volume": 16516200
+  },
+  {
+    "Ticker": "GTRA",
+    "Date": "2026-07-28",
+    "Open": 236,
+    "High": 0,
+    "Low": 228,
+    "Close": 236,
+    "Volume": 39400
+  },
+  {
+    "Ticker": "HAJJ",
+    "Date": "2026-07-28",
+    "Open": 105,
+    "High": 0,
+    "Low": 104,
+    "Close": 106,
+    "Volume": 8467900
+  },
+  {
+    "Ticker": "JATI",
+    "Date": "2026-07-28",
+    "Open": 97,
+    "High": 0,
+    "Low": 95,
+    "Close": 96,
+    "Volume": 21431300
+  },
+  {
+    "Ticker": "TYRE",
+    "Date": "2026-07-28",
+    "Open": 112,
+    "High": 0,
+    "Low": 111,
+    "Close": 114,
+    "Volume": 82200
+  },
+  {
+    "Ticker": "MPXL",
+    "Date": "2026-07-28",
+    "Open": 148,
+    "High": 0,
+    "Low": 145,
+    "Close": 147,
+    "Volume": 314200
+  },
+  {
+    "Ticker": "SMIL",
+    "Date": "2026-07-28",
+    "Open": 382,
+    "High": 0,
+    "Low": 374,
+    "Close": 380,
+    "Volume": 27330600
+  },
+  {
+    "Ticker": "KLAS",
+    "Date": "2026-07-28",
+    "Open": 74,
+    "High": 0,
+    "Low": 73,
+    "Close": 75,
+    "Volume": 16916500
+  },
+  {
+    "Ticker": "MAXI",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 258300
+  },
+  {
+    "Ticker": "VKTR",
+    "Date": "2026-07-28",
+    "Open": 785,
+    "High": 0,
+    "Low": 760,
+    "Close": 770,
+    "Volume": 39517600
+  },
+  {
+    "Ticker": "RELF",
+    "Date": "2026-07-28",
+    "Open": 36,
+    "High": 0,
+    "Low": 35,
+    "Close": 36,
+    "Volume": 1551100
+  },
+  {
+    "Ticker": "AMMN",
+    "Date": "2026-07-28",
+    "Open": 4000,
+    "High": 0,
+    "Low": 3980,
+    "Close": 4010,
+    "Volume": 60616800
+  },
+  {
+    "Ticker": "CRSN",
+    "Date": "2026-07-28",
+    "Open": 103,
+    "High": 0,
+    "Low": 102,
+    "Close": 106,
+    "Volume": 5890600
+  },
+  {
+    "Ticker": "GRPM",
+    "Date": "2026-07-28",
+    "Open": 240,
+    "High": 0,
+    "Low": 222,
+    "Close": 230,
+    "Volume": 879900
+  },
+  {
+    "Ticker": "WIDI",
+    "Date": "2026-07-28",
+    "Open": 26,
+    "High": 0,
+    "Low": 24,
+    "Close": 26,
+    "Volume": 7507200
+  },
+  {
+    "Ticker": "TGUK",
+    "Date": "2026-07-28",
+    "Open": 102,
+    "High": 0,
+    "Low": 102,
+    "Close": 137,
+    "Volume": 155950800
+  },
+  {
+    "Ticker": "INET",
+    "Date": "2026-07-28",
+    "Open": 230,
+    "High": 0,
+    "Low": 220,
+    "Close": 220,
+    "Volume": 103371500
+  },
+  {
+    "Ticker": "MAHA",
+    "Date": "2026-07-28",
+    "Open": 141,
+    "High": 0,
+    "Low": 140,
+    "Close": 143,
+    "Volume": 29860700
+  },
+  {
+    "Ticker": "RMKO",
+    "Date": "2026-07-28",
+    "Open": 302,
+    "High": 0,
+    "Low": 278,
+    "Close": 290,
+    "Volume": 3810700
+  },
+  {
+    "Ticker": "CNMA",
+    "Date": "2026-07-28",
+    "Open": 92,
+    "High": 0,
+    "Low": 91,
+    "Close": 91,
+    "Volume": 3312500
+  },
+  {
+    "Ticker": "FOLK",
+    "Date": "2026-07-28",
+    "Open": 210,
+    "High": 0,
+    "Low": 199,
+    "Close": 208,
+    "Volume": 5142700
+  },
+  {
+    "Ticker": "HBAT",
+    "Date": "2026-07-28",
+    "Open": 234,
+    "High": 0,
+    "Low": 212,
+    "Close": 236,
+    "Volume": 4420000
+  },
+  {
+    "Ticker": "GRIA",
+    "Date": "2026-07-28",
+    "Open": 119,
+    "High": 0,
+    "Low": 116,
+    "Close": 116,
+    "Volume": 3032100
+  },
+  {
+    "Ticker": "PPRI",
+    "Date": "2026-07-28",
+    "Open": 150,
+    "High": 0,
+    "Low": 149,
+    "Close": 149,
+    "Volume": 1619400
+  },
+  {
+    "Ticker": "ERAL",
+    "Date": "2026-07-28",
+    "Open": 300,
+    "High": 0,
+    "Low": 290,
+    "Close": 290,
+    "Volume": 6722000
+  },
+  {
+    "Ticker": "CYBR",
+    "Date": "2026-07-28",
+    "Open": 565,
+    "High": 0,
+    "Low": 550,
+    "Close": 560,
+    "Volume": 27127700
+  },
+  {
+    "Ticker": "MUTU",
+    "Date": "2026-07-28",
+    "Open": 106,
+    "High": 0,
+    "Low": 106,
+    "Close": 108,
+    "Volume": 1379300
+  },
+  {
+    "Ticker": "LMAX",
+    "Date": "2026-07-28",
+    "Open": 113,
+    "High": 0,
+    "Low": 112,
+    "Close": 117,
+    "Volume": 346400
+  },
+  {
+    "Ticker": "HUMI",
+    "Date": "2026-07-28",
+    "Open": 133,
+    "High": 0,
+    "Low": 130,
+    "Close": 131,
+    "Volume": 12838000
+  },
+  {
+    "Ticker": "MSIE",
+    "Date": "2026-07-28",
+    "Open": 80,
+    "High": 0,
+    "Low": 79,
+    "Close": 86,
+    "Volume": 12560600
+  },
+  {
+    "Ticker": "RSCH",
+    "Date": "2026-07-28",
+    "Open": 288,
+    "High": 0,
+    "Low": 276,
+    "Close": 294,
+    "Volume": 21728500
+  },
+  {
+    "Ticker": "BABY",
+    "Date": "2026-07-28",
+    "Open": 188,
+    "High": 0,
+    "Low": 186,
+    "Close": 186,
+    "Volume": 17126300
+  },
+  {
+    "Ticker": "AEGS",
+    "Date": "2026-07-28",
+    "Open": 43,
+    "High": 0,
+    "Low": 40,
+    "Close": 41,
+    "Volume": 1619400
+  },
+  {
+    "Ticker": "IOTF",
+    "Date": "2026-07-28",
+    "Open": 52,
+    "High": 0,
+    "Low": 51,
+    "Close": 52,
+    "Volume": 4300100
+  },
+  {
+    "Ticker": "KOCI",
+    "Date": "2026-07-28",
+    "Open": 100,
+    "High": 0,
+    "Low": 98,
+    "Close": 99,
+    "Volume": 4721300
+  },
+  {
+    "Ticker": "PTPS",
+    "Date": "2026-07-28",
+    "Open": 140,
+    "High": 0,
+    "Low": 138,
+    "Close": 139,
+    "Volume": 476700
+  },
+  {
+    "Ticker": "BREN",
+    "Date": "2026-07-28",
+    "Open": 3460,
+    "High": 0,
+    "Low": 3300,
+    "Close": 3430,
+    "Volume": 25878700
+  },
+  {
+    "Ticker": "STRK",
+    "Date": "2026-07-28",
+    "Open": 68,
+    "High": 0,
+    "Low": 66,
+    "Close": 67,
+    "Volume": 5521600
+  },
+  {
+    "Ticker": "KOKA",
+    "Date": "2026-07-28",
+    "Open": 208,
+    "High": 0,
+    "Low": 196,
+    "Close": 199,
+    "Volume": 15769600
+  },
+  {
+    "Ticker": "LOPI",
+    "Date": "2026-07-28",
+    "Open": 62,
+    "High": 0,
+    "Low": 61,
+    "Close": 63,
+    "Volume": 6078300
+  },
+  {
+    "Ticker": "UDNG",
+    "Date": "2026-07-28",
+    "Open": 1175,
+    "High": 0,
+    "Low": 1075,
+    "Close": 1185,
+    "Volume": 743300
+  },
+  {
+    "Ticker": "RGAS",
+    "Date": "2026-07-28",
+    "Open": 224,
+    "High": 0,
+    "Low": 220,
+    "Close": 220,
+    "Volume": 6271500
+  },
+  {
+    "Ticker": "MSTI",
+    "Date": "2026-07-28",
+    "Open": 1265,
+    "High": 0,
+    "Low": 1265,
+    "Close": 1335,
+    "Volume": 1031900
+  },
+  {
+    "Ticker": "IKPM",
+    "Date": "2026-07-28",
+    "Open": 182,
+    "High": 0,
+    "Low": 182,
+    "Close": 183,
+    "Volume": 222200
+  },
+  {
+    "Ticker": "AYAM",
+    "Date": "2026-07-28",
+    "Open": 396,
+    "High": 0,
+    "Low": 394,
+    "Close": 398,
+    "Volume": 41719200
+  },
+  {
+    "Ticker": "SURI",
+    "Date": "2026-07-28",
+    "Open": 72,
+    "High": 0,
+    "Low": 70,
+    "Close": 71,
+    "Volume": 4149800
+  },
+  {
+    "Ticker": "ASLI",
+    "Date": "2026-07-28",
+    "Open": 198,
+    "High": 0,
+    "Low": 190,
+    "Close": 197,
+    "Volume": 1399200
+  },
+  {
+    "Ticker": "GRPH",
+    "Date": "2026-07-28",
+    "Open": 63,
+    "High": 0,
+    "Low": 59,
+    "Close": 60,
+    "Volume": 2326600
+  },
+  {
+    "Ticker": "SMGA",
+    "Date": "2026-07-28",
+    "Open": 71,
+    "High": 0,
+    "Low": 68,
+    "Close": 68,
+    "Volume": 7790700
+  },
+  {
+    "Ticker": "UNTD",
+    "Date": "2026-07-28",
+    "Open": 80,
+    "High": 0,
+    "Low": 80,
+    "Close": 80,
+    "Volume": 15548500
+  },
+  {
+    "Ticker": "TOSK",
+    "Date": "2026-07-28",
+    "Open": 68,
+    "High": 0,
+    "Low": 67,
+    "Close": 67,
+    "Volume": 7199200
+  },
+  {
+    "Ticker": "MPIX",
+    "Date": "2026-07-28",
+    "Open": 92,
+    "High": 0,
+    "Low": 90,
+    "Close": 95,
+    "Volume": 20919400
+  },
+  {
+    "Ticker": "ALII",
+    "Date": "2026-07-28",
+    "Open": 735,
+    "High": 0,
+    "Low": 720,
+    "Close": 735,
+    "Volume": 473300
+  },
+  {
+    "Ticker": "MKAP",
+    "Date": "2026-07-28",
+    "Open": 1160,
+    "High": 0,
+    "Low": 1160,
+    "Close": 1165,
+    "Volume": 133400
+  },
+  {
+    "Ticker": "MEJA",
+    "Date": "2026-07-28",
+    "Open": 98,
+    "High": 0,
+    "Low": 92,
+    "Close": 95,
+    "Volume": 17339100
+  },
+  {
+    "Ticker": "LIVE",
+    "Date": "2026-07-28",
+    "Open": 200,
+    "High": 0,
+    "Low": 200,
+    "Close": 202,
+    "Volume": 126000
+  },
+  {
+    "Ticker": "HYGN",
+    "Date": "2026-07-28",
+    "Open": 161,
+    "High": 0,
+    "Low": 158,
+    "Close": 160,
+    "Volume": 2520700
+  },
+  {
+    "Ticker": "BAIK",
+    "Date": "2026-07-28",
+    "Open": 720,
+    "High": 0,
+    "Low": 705,
+    "Close": 735,
+    "Volume": 20364600
+  },
+  {
+    "Ticker": "VISI",
+    "Date": "2026-07-28",
+    "Open": 885,
+    "High": 0,
+    "Low": 860,
+    "Close": 860,
+    "Volume": 668900
+  },
+  {
+    "Ticker": "AREA",
+    "Date": "2026-07-28",
+    "Open": 294,
+    "High": 0,
+    "Low": 274,
+    "Close": 274,
+    "Volume": 320700
+  },
+  {
+    "Ticker": "MHKI",
+    "Date": "2026-07-28",
+    "Open": 137,
+    "High": 0,
+    "Low": 135,
+    "Close": 135,
+    "Volume": 1557000
+  },
+  {
+    "Ticker": "ATLA",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 1899500
+  },
+  {
+    "Ticker": "DATA",
+    "Date": "2026-07-28",
+    "Open": 1985,
+    "High": 0,
+    "Low": 1970,
+    "Close": 1995,
+    "Volume": 3697800
+  },
+  {
+    "Ticker": "SOLA",
+    "Date": "2026-07-28",
+    "Open": 110,
+    "High": 0,
+    "Low": 105,
+    "Close": 107,
+    "Volume": 2199800
+  },
+  {
+    "Ticker": "BATR",
+    "Date": "2026-07-28",
+    "Open": 94,
+    "High": 0,
+    "Low": 91,
+    "Close": 91,
+    "Volume": 478700
+  },
+  {
+    "Ticker": "SPRE",
+    "Date": "2026-07-28",
+    "Open": 93,
+    "High": 0,
+    "Low": 88,
+    "Close": 88,
+    "Volume": 3170100
+  },
+  {
+    "Ticker": "PART",
+    "Date": "2026-07-28",
+    "Open": 105,
+    "High": 0,
+    "Low": 103,
+    "Close": 103,
+    "Volume": 1344400
+  },
+  {
+    "Ticker": "GOLF",
+    "Date": "2026-07-28",
+    "Open": 157,
+    "High": 0,
+    "Low": 155,
+    "Close": 158,
+    "Volume": 1583500
+  },
+  {
+    "Ticker": "ISEA",
+    "Date": "2026-07-28",
+    "Open": 78,
+    "High": 0,
+    "Low": 78,
+    "Close": 80,
+    "Volume": 3820800
+  },
+  {
+    "Ticker": "BLES",
+    "Date": "2026-07-28",
+    "Open": 168,
+    "High": 0,
+    "Low": 166,
+    "Close": 178,
+    "Volume": 66334900
+  },
+  {
+    "Ticker": "GUNA",
+    "Date": "2026-07-28",
+    "Open": 198,
+    "High": 0,
+    "Low": 197,
+    "Close": 204,
+    "Volume": 32500
+  },
+  {
+    "Ticker": "LABS",
+    "Date": "2026-07-28",
+    "Open": 149,
+    "High": 0,
+    "Low": 147,
+    "Close": 150,
+    "Volume": 688500
+  },
+  {
+    "Ticker": "DOSS",
+    "Date": "2026-07-28",
+    "Open": 135,
+    "High": 0,
+    "Low": 134,
+    "Close": 134,
+    "Volume": 292100
+  },
+  {
+    "Ticker": "NEST",
+    "Date": "2026-07-28",
+    "Open": 600,
+    "High": 0,
+    "Low": 600,
+    "Close": 620,
+    "Volume": 5013600
+  },
+  {
+    "Ticker": "PTMR",
+    "Date": "2026-07-28",
+    "Open": 374,
+    "High": 0,
+    "Low": 344,
+    "Close": 374,
+    "Volume": 18583100
+  },
+  {
+    "Ticker": "VERN",
+    "Date": "2026-07-28",
+    "Open": 193,
+    "High": 0,
+    "Low": 193,
+    "Close": 199,
+    "Volume": 3346100
+  },
+  {
+    "Ticker": "DAAZ",
+    "Date": "2026-07-28",
+    "Open": 1580,
+    "High": 0,
+    "Low": 1540,
+    "Close": 1540,
+    "Volume": 79500
+  },
+  {
+    "Ticker": "BOAT",
+    "Date": "2026-07-28",
+    "Open": 135,
+    "High": 0,
+    "Low": 127,
+    "Close": 127,
+    "Volume": 2708900
+  },
+  {
+    "Ticker": "NAIK",
+    "Date": "2026-07-28",
+    "Open": 86,
+    "High": 0,
+    "Low": 85,
+    "Close": 86,
+    "Volume": 1235500
+  },
+  {
+    "Ticker": "AADI",
+    "Date": "2026-07-28",
+    "Open": 9100,
+    "High": 0,
+    "Low": 8800,
+    "Close": 8825,
+    "Volume": 6754100
+  },
+  {
+    "Ticker": "MDIY",
+    "Date": "2026-07-28",
+    "Open": 930,
+    "High": 0,
+    "Low": 910,
+    "Close": 920,
+    "Volume": 1916400
+  },
+  {
+    "Ticker": "KSIX",
+    "Date": "2026-07-28",
+    "Open": 286,
+    "High": 0,
+    "Low": 286,
+    "Close": 296,
+    "Volume": 52700
+  },
+  {
+    "Ticker": "RATU",
+    "Date": "2026-07-28",
+    "Open": 5000,
+    "High": 0,
+    "Low": 4990,
+    "Close": 5000,
+    "Volume": 8610500
+  },
+  {
+    "Ticker": "YOII",
+    "Date": "2026-07-28",
+    "Open": 84,
+    "High": 0,
+    "Low": 83,
+    "Close": 85,
+    "Volume": 2936200
+  },
+  {
+    "Ticker": "HGII",
+    "Date": "2026-07-28",
+    "Open": 120,
+    "High": 0,
+    "Low": 120,
+    "Close": 121,
+    "Volume": 127000
+  },
+  {
+    "Ticker": "BRRC",
+    "Date": "2026-07-28",
+    "Open": 57,
+    "High": 0,
+    "Low": 56,
+    "Close": 56,
+    "Volume": 2940600
+  },
+  {
+    "Ticker": "DGWG",
+    "Date": "2026-07-28",
+    "Open": 282,
+    "High": 0,
+    "Low": 278,
+    "Close": 280,
+    "Volume": 9889500
+  },
+  {
+    "Ticker": "CBDK",
+    "Date": "2026-07-28",
+    "Open": 3500,
+    "High": 0,
+    "Low": 3460,
+    "Close": 3480,
+    "Volume": 563800
+  },
+  {
+    "Ticker": "OBAT",
+    "Date": "2026-07-28",
+    "Open": 246,
+    "High": 0,
+    "Low": 242,
+    "Close": 246,
+    "Volume": 219900
+  },
+  {
+    "Ticker": "MINE",
+    "Date": "2026-07-28",
+    "Open": 220,
+    "High": 0,
+    "Low": 216,
+    "Close": 220,
+    "Volume": 1554700
+  },
+  {
+    "Ticker": "ASPR",
+    "Date": "2026-07-28",
+    "Open": 147,
+    "High": 0,
+    "Low": 145,
+    "Close": 149,
+    "Volume": 50587500
+  },
+  {
+    "Ticker": "PSAT",
+    "Date": "2026-07-28",
+    "Open": 835,
+    "High": 0,
+    "Low": 830,
+    "Close": 840,
+    "Volume": 88800
+  },
+  {
+    "Ticker": "COIN",
+    "Date": "2026-07-28",
+    "Open": 725,
+    "High": 0,
+    "Low": 685,
+    "Close": 685,
+    "Volume": 4844500
+  },
+  {
+    "Ticker": "CDIA",
+    "Date": "2026-07-28",
+    "Open": 680,
+    "High": 0,
+    "Low": 660,
+    "Close": 670,
+    "Volume": 39723600
+  },
+  {
+    "Ticker": "BLOG",
+    "Date": "2026-07-28",
+    "Open": 366,
+    "High": 0,
+    "Low": 340,
+    "Close": 356,
+    "Volume": 1988900
+  },
+  {
+    "Ticker": "MERI",
+    "Date": "2026-07-28",
+    "Open": 102,
+    "High": 0,
+    "Low": 101,
+    "Close": 102,
+    "Volume": 582300
+  },
+  {
+    "Ticker": "KAQI",
+    "Date": "2026-07-28",
+    "Open": 89,
+    "High": 0,
+    "Low": 87,
+    "Close": 91,
+    "Volume": 41300100
+  },
+  {
+    "Ticker": "YUPI",
+    "Date": "2026-07-28",
+    "Open": 1320,
+    "High": 0,
+    "Low": 1305,
+    "Close": 1305,
+    "Volume": 24300
+  },
+  {
+    "Ticker": "FORE",
+    "Date": "2026-07-28",
+    "Open": 635,
+    "High": 0,
+    "Low": 620,
+    "Close": 625,
+    "Volume": 4073500
+  },
+  {
+    "Ticker": "MDLA",
+    "Date": "2026-07-28",
+    "Open": 210,
+    "High": 0,
+    "Low": 206,
+    "Close": 210,
+    "Volume": 521400
+  },
+  {
+    "Ticker": "DKHH",
+    "Date": "2026-07-28",
+    "Open": 64,
+    "High": 0,
+    "Low": 63,
+    "Close": 64,
+    "Volume": 16073800
+  },
+  {
+    "Ticker": "AYLS",
+    "Date": "2026-07-28",
+    "Open": 150,
+    "High": 0,
+    "Low": 147,
+    "Close": 150,
+    "Volume": 758600
+  },
+  {
+    "Ticker": "DADA",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 53100
+  },
+  {
+    "Ticker": "ASPI",
+    "Date": "2026-07-28",
+    "Open": 406,
+    "High": 0,
+    "Low": 398,
+    "Close": 408,
+    "Volume": 495600
+  },
+  {
+    "Ticker": "ESTA",
+    "Date": "2026-07-28",
+    "Open": 191,
+    "High": 0,
+    "Low": 184,
+    "Close": 184,
+    "Volume": 557100
+  },
+  {
+    "Ticker": "BESS",
+    "Date": "2026-07-28",
+    "Open": 895,
+    "High": 0,
+    "Low": 870,
+    "Close": 875,
+    "Volume": 13900
+  },
+  {
+    "Ticker": "AMAN",
+    "Date": "2026-07-28",
+    "Open": 258,
+    "High": 0,
+    "Low": 256,
+    "Close": 258,
+    "Volume": 81900
+  },
+  {
+    "Ticker": "CARE",
+    "Date": "2026-07-28",
+    "Open": 418,
+    "High": 0,
+    "Low": 416,
+    "Close": 418,
+    "Volume": 65400
+  },
+  {
+    "Ticker": "PIPA",
+    "Date": "2026-07-28",
+    "Open": 115,
+    "High": 0,
+    "Low": 115,
+    "Close": 117,
+    "Volume": 20047100
+  },
+  {
+    "Ticker": "NCKL",
+    "Date": "2026-07-28",
+    "Open": 860,
+    "High": 0,
+    "Low": 845,
+    "Close": 845,
+    "Volume": 28307900
+  },
+  {
+    "Ticker": "MENN",
+    "Date": "2026-07-28",
+    "Open": 53,
+    "High": 0,
+    "Low": 52,
+    "Close": 53,
+    "Volume": 5178500
+  },
+  {
+    "Ticker": "AWAN",
+    "Date": "2026-07-28",
+    "Open": 150,
+    "High": 0,
+    "Low": 147,
+    "Close": 152,
+    "Volume": 16955000
+  },
+  {
+    "Ticker": "MBMA",
+    "Date": "2026-07-28",
+    "Open": 500,
+    "High": 0,
+    "Low": 496,
+    "Close": 496,
+    "Volume": 41461800
+  },
+  {
+    "Ticker": "RAAM",
+    "Date": "2026-07-28",
+    "Open": 210,
+    "High": 0,
+    "Low": 206,
+    "Close": 214,
+    "Volume": 162600
+  },
+  {
+    "Ticker": "DOOH",
+    "Date": "2026-07-28",
+    "Open": 210,
+    "High": 0,
+    "Low": 197,
+    "Close": 206,
+    "Volume": 127807800
+  },
+  {
+    "Ticker": "CGAS",
+    "Date": "2026-07-28",
+    "Open": 151,
+    "High": 0,
+    "Low": 151,
+    "Close": 153,
+    "Volume": 1537300
+  },
+  {
+    "Ticker": "NICE",
+    "Date": "2026-07-28",
+    "Open": 246,
+    "High": 0,
+    "Low": 242,
+    "Close": 248,
+    "Volume": 356100
+  },
+  {
+    "Ticker": "MSJA",
+    "Date": "2026-07-28",
+    "Open": 404,
+    "High": 0,
+    "Low": 396,
+    "Close": 396,
+    "Volume": 8929700
+  },
+  {
+    "Ticker": "SMLE",
+    "Date": "2026-07-28",
+    "Open": 159,
+    "High": 0,
+    "Low": 154,
+    "Close": 159,
+    "Volume": 9705900
+  },
+  {
+    "Ticker": "ACRO",
+    "Date": "2026-07-28",
+    "Open": 61,
+    "High": 0,
+    "Low": 60,
+    "Close": 60,
+    "Volume": 4348500
+  },
+  {
+    "Ticker": "MANG",
+    "Date": "2026-07-28",
+    "Open": 42,
+    "High": 0,
+    "Low": 40,
+    "Close": 41,
+    "Volume": 1924900
+  },
+  {
+    "Ticker": "WIFI",
+    "Date": "2026-07-28",
+    "Open": 2010,
+    "High": 0,
+    "Low": 1985,
+    "Close": 2000,
+    "Volume": 8551700
+  },
+  {
+    "Ticker": "FAPA",
+    "Date": "2026-07-28",
+    "Open": 7300,
+    "High": 0,
+    "Low": 7275,
+    "Close": 7325,
+    "Volume": 2000
+  },
+  {
+    "Ticker": "DCII",
+    "Date": "2026-07-28",
+    "Open": 191350,
+    "High": 0,
+    "Low": 191350,
+    "Close": 191375,
+    "Volume": 200
+  },
+  {
+    "Ticker": "KETR",
+    "Date": "2026-07-28",
+    "Open": 565,
+    "High": 0,
+    "Low": 550,
+    "Close": 550,
+    "Volume": 6336700
+  },
+  {
+    "Ticker": "DGNS",
+    "Date": "2026-07-28",
+    "Open": 240,
+    "High": 0,
+    "Low": 232,
+    "Close": 236,
+    "Volume": 157000
+  },
+  {
+    "Ticker": "UFOE",
+    "Date": "2026-07-28",
+    "Open": 137,
+    "High": 0,
+    "Low": 136,
+    "Close": 137,
+    "Volume": 89000
+  },
+  {
+    "Ticker": "CHEK",
+    "Date": "2026-07-28",
+    "Open": 132,
+    "High": 0,
+    "Low": 130,
+    "Close": 132,
+    "Volume": 343200
+  },
+  {
+    "Ticker": "PMUI",
+    "Date": "2026-07-28",
+    "Open": 84,
+    "High": 0,
+    "Low": 83,
+    "Close": 85,
+    "Volume": 5001600
+  },
+  {
+    "Ticker": "EMAS",
+    "Date": "2026-07-28",
+    "Open": 6150,
+    "High": 0,
+    "Low": 6100,
+    "Close": 6125,
+    "Volume": 23009100
+  },
+  {
+    "Ticker": "PJHB",
+    "Date": "2026-07-28",
+    "Open": 170,
+    "High": 0,
+    "Low": 163,
+    "Close": 166,
+    "Volume": 1668900
+  },
+  {
+    "Ticker": "RLCO",
+    "Date": "2026-07-28",
+    "Open": 4800,
+    "High": 0,
+    "Low": 4760,
+    "Close": 5050,
+    "Volume": 2629200
+  },
+  {
+    "Ticker": "SUPA",
+    "Date": "2026-07-28",
+    "Open": 605,
+    "High": 0,
+    "Low": 590,
+    "Close": 595,
+    "Volume": 11051800
+  },
+  {
+    "Ticker": "WBSA",
+    "Date": "2026-07-28",
+    "Open": 605,
+    "High": 0,
+    "Low": 590,
+    "Close": 600,
+    "Volume": 6906600
+  },
+  {
+    "Ticker": "JECX",
+    "Date": "2026-07-28",
+    "Open": 1440,
+    "High": 0,
+    "Low": 1305,
+    "Close": 1315,
+    "Volume": 7422800
+  },
+  {
+    "Ticker": "JELI",
+    "Date": "2026-07-28",
+    "Open": 650,
+    "High": 0,
+    "Low": 645,
+    "Close": 665,
+    "Volume": 18120400
+  },
+  {
+    "Ticker": "EMMI",
+    "Date": "2026-07-28",
+    "Open": 408,
+    "High": 0,
+    "Low": 404,
+    "Close": 424,
+    "Volume": 25247300
+  },
+  {
+    "Ticker": "BACH",
+    "Date": "2026-07-28",
+    "Open": 535,
+    "High": 0,
+    "Low": 535,
+    "Close": 590,
+    "Volume": 165925600
+  },
+  {
+    "Ticker": "PRDL",
+    "Date": "2026-07-28",
+    "Open": 270,
+    "High": 0,
+    "Low": 264,
+    "Close": 278,
+    "Volume": 121819100
+  },
+  {
+    "Ticker": "RANS",
+    "Date": "2026-07-28",
+    "Open": 206,
+    "High": 0,
+    "Low": 206,
+    "Close": 224,
+    "Volume": 470072900
+  },
+  {
+    "Ticker": "WMPP",
+    "Date": "2026-07-28",
+    "Open": 20,
+    "High": 0,
+    "Low": 20,
+    "Close": 20,
+    "Volume": 27475500
+  },
+  {
+    "Ticker": "RMKE",
+    "Date": "2026-07-28",
+    "Open": 418,
+    "High": 0,
+    "Low": 406,
+    "Close": 408,
+    "Volume": 105677600
+  },
+  {
+    "Ticker": "OBMD",
+    "Date": "2026-07-28",
+    "Open": 204,
+    "High": 0,
+    "Low": 190,
+    "Close": 193,
+    "Volume": 482300
+  },
+  {
+    "Ticker": "AVIA",
+    "Date": "2026-07-28",
+    "Open": 322,
+    "High": 0,
+    "Low": 314,
+    "Close": 316,
+    "Volume": 5519400
+  },
+  {
+    "Ticker": "IPPE",
+    "Date": "2026-07-28",
+    "Open": 13,
+    "High": 0,
+    "Low": 13,
+    "Close": 14,
+    "Volume": 2621200
+  },
+  {
+    "Ticker": "NASI",
+    "Date": "2026-07-28",
+    "Open": 124,
+    "High": 0,
+    "Low": 121,
+    "Close": 128,
+    "Volume": 39338500
+  },
+  {
+    "Ticker": "BSML",
+    "Date": "2026-07-28",
+    "Open": 520,
+    "High": 0,
+    "Low": 505,
+    "Close": 510,
+    "Volume": 23565900
+  },
+  {
+    "Ticker": "DRMA",
+    "Date": "2026-07-28",
+    "Open": 930,
+    "High": 0,
+    "Low": 915,
+    "Close": 940,
+    "Volume": 541900
+  },
+  {
+    "Ticker": "ADMF",
+    "Date": "2026-07-28",
+    "Open": 8250,
+    "High": 0,
+    "Low": 8225,
+    "Close": 8250,
+    "Volume": 17300
+  },
+  {
+    "Ticker": "ADMG",
+    "Date": "2026-07-28",
+    "Open": 222,
+    "High": 0,
+    "Low": 218,
+    "Close": 222,
+    "Volume": 212800
+  },
+  {
+    "Ticker": "ADRO",
+    "Date": "2026-07-28",
+    "Open": 2520,
+    "High": 0,
+    "Low": 2460,
+    "Close": 2460,
+    "Volume": 23498700
+  },
+  {
+    "Ticker": "AGII",
+    "Date": "2026-07-28",
+    "Open": 2800,
+    "High": 0,
+    "Low": 2800,
+    "Close": 2930,
+    "Volume": 99900
+  },
+  {
+    "Ticker": "AGRO",
+    "Date": "2026-07-28",
+    "Open": 145,
+    "High": 0,
+    "Low": 143,
+    "Close": 144,
+    "Volume": 3119900
+  },
+  {
+    "Ticker": "AGRS",
+    "Date": "2026-07-28",
+    "Open": 61,
+    "High": 0,
+    "Low": 61,
+    "Close": 63,
+    "Volume": 4904900
+  },
+  {
+    "Ticker": "AHAP",
+    "Date": "2026-07-28",
+    "Open": 93,
+    "High": 0,
+    "Low": 91,
+    "Close": 92,
+    "Volume": 5334100
+  },
+  {
+    "Ticker": "AIMS",
+    "Date": "2026-07-28",
+    "Open": 380,
+    "High": 0,
+    "Low": 362,
+    "Close": 380,
+    "Volume": 170800
+  },
+  {
+    "Ticker": "PNSE",
+    "Date": "2026-07-28",
+    "Open": 505,
+    "High": 0,
+    "Low": 482,
+    "Close": 498,
+    "Volume": 6700
+  },
+  {
+    "Ticker": "POLY",
+    "Date": "2026-07-28",
+    "Open": 32,
+    "High": 0,
+    "Low": 32,
+    "Close": 32,
+    "Volume": 450900
+  },
+  {
+    "Ticker": "POOL",
+    "Date": "2026-07-28",
+    "Open": 50,
+    "High": 0,
+    "Low": 50,
+    "Close": 50,
+    "Volume": 15400
+  },
+  {
+    "Ticker": "PPRO",
+    "Date": "2026-07-28",
+    "Open": 16,
+    "High": 0,
+    "Low": 15,
+    "Close": 16,
+    "Volume": 7810500
+  }
+]

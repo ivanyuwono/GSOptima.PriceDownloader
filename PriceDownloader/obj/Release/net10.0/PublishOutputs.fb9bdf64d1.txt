@@ -1,0 +1,10 @@
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\publish\PriceDownloader.exe
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\publish\PriceDownloader.dll
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\publish\PriceDownloader.deps.json
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\publish\PriceDownloader.runtimeconfig.json
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\publish\PriceDownloader.pdb
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\publish\CsvHelper.dll
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\publish\Flurl.dll
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\publish\Flurl.Http.dll
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\publish\Newtonsoft.Json.dll
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\publish\YahooFinanceApi.dll

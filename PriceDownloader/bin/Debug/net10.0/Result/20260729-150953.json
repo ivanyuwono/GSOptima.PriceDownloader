@@ -1,0 +1,8669 @@
+[
+  {
+    "Symbol": "AALI",
+    "Date": "2026-07-29",
+    "Open": "6575",
+    "High": "0",
+    "Low": "6475",
+    "Close": "6500",
+    "Volume": "877000"
+  },
+  {
+    "Symbol": "ABBA",
+    "Date": "2026-07-29",
+    "Open": "30",
+    "High": "0",
+    "Low": "30",
+    "Close": "30",
+    "Volume": "153000"
+  },
+  {
+    "Symbol": "ABDA",
+    "Date": "2026-07-29",
+    "Open": "3390",
+    "High": "0",
+    "Low": "3390",
+    "Close": "3420",
+    "Volume": "1200"
+  },
+  {
+    "Symbol": "ABMM",
+    "Date": "2026-07-29",
+    "Open": "2530",
+    "High": "0",
+    "Low": "2460",
+    "Close": "2500",
+    "Volume": "192800"
+  },
+  {
+    "Symbol": "ACES",
+    "Date": "2026-07-29",
+    "Open": "350",
+    "High": "0",
+    "Low": "344",
+    "Close": "344",
+    "Volume": "9857200"
+  },
+  {
+    "Symbol": "ACST",
+    "Date": "2026-07-29",
+    "Open": "84",
+    "High": "0",
+    "Low": "84",
+    "Close": "84",
+    "Volume": "1090200"
+  },
+  {
+    "Symbol": "ADES",
+    "Date": "2026-07-29",
+    "Open": "38025",
+    "High": "0",
+    "Low": "36575",
+    "Close": "37200",
+    "Volume": "48300"
+  },
+  {
+    "Symbol": "ADHI",
+    "Date": "2026-07-29",
+    "Open": "160",
+    "High": "0",
+    "Low": "156",
+    "Close": "157",
+    "Volume": "6452900"
+  },
+  {
+    "Symbol": "AISA",
+    "Date": "2026-07-29",
+    "Open": "121",
+    "High": "0",
+    "Low": "116",
+    "Close": "127",
+    "Volume": "158292100"
+  },
+  {
+    "Symbol": "AKKU",
+    "Date": "2026-07-29",
+    "Open": "37",
+    "High": "0",
+    "Low": "37",
+    "Close": "38",
+    "Volume": "137500"
+  },
+  {
+    "Symbol": "AKPI",
+    "Date": "2026-07-29",
+    "Open": "492",
+    "High": "0",
+    "Low": "490",
+    "Close": "490",
+    "Volume": "8000"
+  },
+  {
+    "Symbol": "AKRA",
+    "Date": "2026-07-29",
+    "Open": "1445",
+    "High": "0",
+    "Low": "1440",
+    "Close": "1470",
+    "Volume": "16608000"
+  },
+  {
+    "Symbol": "AKSI",
+    "Date": "2026-07-29",
+    "Open": "244",
+    "High": "0",
+    "Low": "234",
+    "Close": "242",
+    "Volume": "593100"
+  },
+  {
+    "Symbol": "ALDO",
+    "Date": "2026-07-29",
+    "Open": "935",
+    "High": "0",
+    "Low": "775",
+    "Close": "860",
+    "Volume": "957700"
+  },
+  {
+    "Symbol": "ALKA",
+    "Date": "2026-07-29",
+    "Open": "1420",
+    "High": "0",
+    "Low": "1420",
+    "Close": "1715",
+    "Volume": "192700"
+  },
+  {
+    "Symbol": "ALMI",
+    "Date": "2026-07-29",
+    "Open": "76",
+    "High": "0",
+    "Low": "74",
+    "Close": "74",
+    "Volume": "67100"
+  },
+  {
+    "Symbol": "ALTO",
+    "Date": "2026-07-29",
+    "Open": "18",
+    "High": "0",
+    "Low": "18",
+    "Close": "18",
+    "Volume": "44800"
+  },
+  {
+    "Symbol": "AMAG",
+    "Date": "2026-07-29",
+    "Open": "390",
+    "High": "0",
+    "Low": "376",
+    "Close": "382",
+    "Volume": "15700"
+  },
+  {
+    "Symbol": "AMFG",
+    "Date": "2026-07-29",
+    "Open": "3260",
+    "High": "0",
+    "Low": "3240",
+    "Close": "3240",
+    "Volume": "3100"
+  },
+  {
+    "Symbol": "AMIN",
+    "Date": "2026-07-29",
+    "Open": "240",
+    "High": "0",
+    "Low": "230",
+    "Close": "234",
+    "Volume": "109300"
+  },
+  {
+    "Symbol": "AMRT",
+    "Date": "2026-07-29",
+    "Open": "1355",
+    "High": "0",
+    "Low": "1295",
+    "Close": "1315",
+    "Volume": "26132400"
+  },
+  {
+    "Symbol": "ANJT",
+    "Date": "2026-07-29",
+    "Open": "1400",
+    "High": "0",
+    "Low": "1385",
+    "Close": "1415",
+    "Volume": "29500"
+  },
+  {
+    "Symbol": "ANTM",
+    "Date": "2026-07-29",
+    "Open": "2890",
+    "High": "0",
+    "Low": "2800",
+    "Close": "2840",
+    "Volume": "57672200"
+  },
+  {
+    "Symbol": "APEX",
+    "Date": "2026-07-29",
+    "Open": "145",
+    "High": "0",
+    "Low": "140",
+    "Close": "143",
+    "Volume": "7525400"
+  },
+  {
+    "Symbol": "APIC",
+    "Date": "2026-07-29",
+    "Open": "630",
+    "High": "0",
+    "Low": "600",
+    "Close": "615",
+    "Volume": "283900"
+  },
+  {
+    "Symbol": "APII",
+    "Date": "2026-07-29",
+    "Open": "184",
+    "High": "0",
+    "Low": "167",
+    "Close": "175",
+    "Volume": "1442200"
+  },
+  {
+    "Symbol": "APLI",
+    "Date": "2026-07-29",
+    "Open": "240",
+    "High": "0",
+    "Low": "234",
+    "Close": "248",
+    "Volume": "264000"
+  },
+  {
+    "Symbol": "APLN",
+    "Date": "2026-07-29",
+    "Open": "127",
+    "High": "0",
+    "Low": "121",
+    "Close": "122",
+    "Volume": "12562600"
+  },
+  {
+    "Symbol": "ARGO",
+    "Date": "2026-07-29",
+    "Open": "1165",
+    "High": "0",
+    "Low": "1145",
+    "Close": "1145",
+    "Volume": "148900"
+  },
+  {
+    "Symbol": "ARII",
+    "Date": "2026-07-29",
+    "Open": "272",
+    "High": "0",
+    "Low": "250",
+    "Close": "268",
+    "Volume": "738000"
+  },
+  {
+    "Symbol": "ARNA",
+    "Date": "2026-07-29",
+    "Open": "484",
+    "High": "0",
+    "Low": "484",
+    "Close": "486",
+    "Volume": "2774900"
+  },
+  {
+    "Symbol": "ARTA",
+    "Date": "2026-07-29",
+    "Open": "2420",
+    "High": "0",
+    "Low": "2400",
+    "Close": "2410",
+    "Volume": "6600"
+  },
+  {
+    "Symbol": "ARTI",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "2",
+    "Close": "2",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "ARTO",
+    "Date": "2026-07-29",
+    "Open": "1185",
+    "High": "0",
+    "Low": "1140",
+    "Close": "1150",
+    "Volume": "4356700"
+  },
+  {
+    "Symbol": "ASBI",
+    "Date": "2026-07-29",
+    "Open": "420",
+    "High": "0",
+    "Low": "412",
+    "Close": "426",
+    "Volume": "8300"
+  },
+  {
+    "Symbol": "ASDM",
+    "Date": "2026-07-29",
+    "Open": "505",
+    "High": "0",
+    "Low": "498",
+    "Close": "505",
+    "Volume": "41500"
+  },
+  {
+    "Symbol": "ASGR",
+    "Date": "2026-07-29",
+    "Open": "1930",
+    "High": "0",
+    "Low": "1910",
+    "Close": "1920",
+    "Volume": "241200"
+  },
+  {
+    "Symbol": "ASII",
+    "Date": "2026-07-29",
+    "Open": "5000",
+    "High": "0",
+    "Low": "4950",
+    "Close": "4970",
+    "Volume": "14221800"
+  },
+  {
+    "Symbol": "ASJT",
+    "Date": "2026-07-29",
+    "Open": "159",
+    "High": "0",
+    "Low": "149",
+    "Close": "150",
+    "Volume": "2181800"
+  },
+  {
+    "Symbol": "ASMI",
+    "Date": "2026-07-29",
+    "Open": "16",
+    "High": "0",
+    "Low": "16",
+    "Close": "16",
+    "Volume": "6834000"
+  },
+  {
+    "Symbol": "ASRI",
+    "Date": "2026-07-29",
+    "Open": "118",
+    "High": "0",
+    "Low": "116",
+    "Close": "117",
+    "Volume": "3766500"
+  },
+  {
+    "Symbol": "ASRM",
+    "Date": "2026-07-29",
+    "Open": "262",
+    "High": "0",
+    "Low": "250",
+    "Close": "260",
+    "Volume": "74200"
+  },
+  {
+    "Symbol": "ASSA",
+    "Date": "2026-07-29",
+    "Open": "590",
+    "High": "0",
+    "Low": "565",
+    "Close": "600",
+    "Volume": "6971800"
+  },
+  {
+    "Symbol": "ATIC",
+    "Date": "2026-07-29",
+    "Open": "478",
+    "High": "0",
+    "Low": "468",
+    "Close": "478",
+    "Volume": "71500"
+  },
+  {
+    "Symbol": "AUTO",
+    "Date": "2026-07-29",
+    "Open": "2710",
+    "High": "0",
+    "Low": "2670",
+    "Close": "2690",
+    "Volume": "1334700"
+  },
+  {
+    "Symbol": "BABP",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "28400"
+  },
+  {
+    "Symbol": "BACA",
+    "Date": "2026-07-29",
+    "Open": "114",
+    "High": "0",
+    "Low": "111",
+    "Close": "114",
+    "Volume": "663200"
+  },
+  {
+    "Symbol": "BAJA",
+    "Date": "2026-07-29",
+    "Open": "224",
+    "High": "0",
+    "Low": "191",
+    "Close": "191",
+    "Volume": "32947700"
+  },
+  {
+    "Symbol": "BALI",
+    "Date": "2026-07-29",
+    "Open": "1200",
+    "High": "0",
+    "Low": "1200",
+    "Close": "1230",
+    "Volume": "700"
+  },
+  {
+    "Symbol": "BAPA",
+    "Date": "2026-07-29",
+    "Open": "174",
+    "High": "0",
+    "Low": "150",
+    "Close": "156",
+    "Volume": "12232700"
+  },
+  {
+    "Symbol": "BATA",
+    "Date": "2026-07-29",
+    "Open": "59",
+    "High": "0",
+    "Low": "59",
+    "Close": "59",
+    "Volume": "53500"
+  },
+  {
+    "Symbol": "BAYU",
+    "Date": "2026-07-29",
+    "Open": "1155",
+    "High": "0",
+    "Low": "1140",
+    "Close": "1150",
+    "Volume": "6600"
+  },
+  {
+    "Symbol": "BBCA",
+    "Date": "2026-07-29",
+    "Open": "6175",
+    "High": "0",
+    "Low": "6175",
+    "Close": "6250",
+    "Volume": "80102600"
+  },
+  {
+    "Symbol": "BBHI",
+    "Date": "2026-07-29",
+    "Open": "910",
+    "High": "0",
+    "Low": "895",
+    "Close": "900",
+    "Volume": "265600"
+  },
+  {
+    "Symbol": "BBKP",
+    "Date": "2026-07-29",
+    "Open": "53",
+    "High": "0",
+    "Low": "51",
+    "Close": "52",
+    "Volume": "65525300"
+  },
+  {
+    "Symbol": "BBLD",
+    "Date": "2026-07-29",
+    "Open": "575",
+    "High": "0",
+    "Low": "570",
+    "Close": "575",
+    "Volume": "72800"
+  },
+  {
+    "Symbol": "BBMD",
+    "Date": "2026-07-29",
+    "Open": "1955",
+    "High": "0",
+    "Low": "1900",
+    "Close": "1900",
+    "Volume": "23300"
+  },
+  {
+    "Symbol": "BBNI",
+    "Date": "2026-07-29",
+    "Open": "3480",
+    "High": "0",
+    "Low": "3450",
+    "Close": "3470",
+    "Volume": "21455600"
+  },
+  {
+    "Symbol": "BBRI",
+    "Date": "2026-07-29",
+    "Open": "2930",
+    "High": "0",
+    "Low": "2910",
+    "Close": "2930",
+    "Volume": "74591900"
+  },
+  {
+    "Symbol": "BBRM",
+    "Date": "2026-07-29",
+    "Open": "111",
+    "High": "0",
+    "Low": "108",
+    "Close": "110",
+    "Volume": "1569500"
+  },
+  {
+    "Symbol": "BBTN",
+    "Date": "2026-07-29",
+    "Open": "1215",
+    "High": "0",
+    "Low": "1180",
+    "Close": "1190",
+    "Volume": "9465100"
+  },
+  {
+    "Symbol": "BBYB",
+    "Date": "2026-07-29",
+    "Open": "240",
+    "High": "0",
+    "Low": "220",
+    "Close": "232",
+    "Volume": "24420000"
+  },
+  {
+    "Symbol": "BCAP",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "89000"
+  },
+  {
+    "Symbol": "BCIC",
+    "Date": "2026-07-29",
+    "Open": "132",
+    "High": "0",
+    "Low": "125",
+    "Close": "126",
+    "Volume": "1407600"
+  },
+  {
+    "Symbol": "BCIP",
+    "Date": "2026-07-29",
+    "Open": "63",
+    "High": "0",
+    "Low": "62",
+    "Close": "63",
+    "Volume": "5976800"
+  },
+  {
+    "Symbol": "BDMN",
+    "Date": "2026-07-29",
+    "Open": "4070",
+    "High": "0",
+    "Low": "4010",
+    "Close": "4060",
+    "Volume": "765200"
+  },
+  {
+    "Symbol": "BEKS",
+    "Date": "2026-07-29",
+    "Open": "21",
+    "High": "0",
+    "Low": "20",
+    "Close": "21",
+    "Volume": "4089300"
+  },
+  {
+    "Symbol": "BEST",
+    "Date": "2026-07-29",
+    "Open": "100",
+    "High": "0",
+    "Low": "98",
+    "Close": "99",
+    "Volume": "3060000"
+  },
+  {
+    "Symbol": "BFIN",
+    "Date": "2026-07-29",
+    "Open": "845",
+    "High": "0",
+    "Low": "830",
+    "Close": "845",
+    "Volume": "19379600"
+  },
+  {
+    "Symbol": "BGTG",
+    "Date": "2026-07-29",
+    "Open": "108",
+    "High": "0",
+    "Low": "105",
+    "Close": "106",
+    "Volume": "2091600"
+  },
+  {
+    "Symbol": "BHIT",
+    "Date": "2026-07-29",
+    "Open": "25",
+    "High": "0",
+    "Low": "25",
+    "Close": "25",
+    "Volume": "7287000"
+  },
+  {
+    "Symbol": "BIKA",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "55",
+    "Close": "55",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "BIMA",
+    "Date": "2026-07-29",
+    "Open": "81",
+    "High": "0",
+    "Low": "81",
+    "Close": "82",
+    "Volume": "50700"
+  },
+  {
+    "Symbol": "BINA",
+    "Date": "2026-07-29",
+    "Open": "4100",
+    "High": "0",
+    "Low": "3960",
+    "Close": "3960",
+    "Volume": "266600"
+  },
+  {
+    "Symbol": "BIPI",
+    "Date": "2026-07-29",
+    "Open": "142",
+    "High": "0",
+    "Low": "132",
+    "Close": "133",
+    "Volume": "601146800"
+  },
+  {
+    "Symbol": "BIPP",
+    "Date": "2026-07-29",
+    "Open": "61",
+    "High": "0",
+    "Low": "58",
+    "Close": "60",
+    "Volume": "7373200"
+  },
+  {
+    "Symbol": "BIRD",
+    "Date": "2026-07-29",
+    "Open": "1615",
+    "High": "0",
+    "Low": "1580",
+    "Close": "1595",
+    "Volume": "700100"
+  },
+  {
+    "Symbol": "BISI",
+    "Date": "2026-07-29",
+    "Open": "645",
+    "High": "0",
+    "Low": "630",
+    "Close": "640",
+    "Volume": "316100"
+  },
+  {
+    "Symbol": "BJBR",
+    "Date": "2026-07-29",
+    "Open": "785",
+    "High": "0",
+    "Low": "770",
+    "Close": "775",
+    "Volume": "575200"
+  },
+  {
+    "Symbol": "BJTM",
+    "Date": "2026-07-29",
+    "Open": "515",
+    "High": "0",
+    "Low": "510",
+    "Close": "515",
+    "Volume": "2150400"
+  },
+  {
+    "Symbol": "BKDP",
+    "Date": "2026-07-29",
+    "Open": "146",
+    "High": "0",
+    "Low": "141",
+    "Close": "169",
+    "Volume": "72470300"
+  },
+  {
+    "Symbol": "BKSL",
+    "Date": "2026-07-29",
+    "Open": "67",
+    "High": "0",
+    "Low": "63",
+    "Close": "65",
+    "Volume": "122406000"
+  },
+  {
+    "Symbol": "BKSW",
+    "Date": "2026-07-29",
+    "Open": "53",
+    "High": "0",
+    "Low": "52",
+    "Close": "53",
+    "Volume": "386100"
+  },
+  {
+    "Symbol": "BLTA",
+    "Date": "2026-07-29",
+    "Open": "33",
+    "High": "0",
+    "Low": "32",
+    "Close": "32",
+    "Volume": "3157000"
+  },
+  {
+    "Symbol": "BLTZ",
+    "Date": "2026-07-29",
+    "Open": "2540",
+    "High": "0",
+    "Low": "2540",
+    "Close": "2540",
+    "Volume": "100"
+  },
+  {
+    "Symbol": "BMAS",
+    "Date": "2026-07-29",
+    "Open": "500",
+    "High": "0",
+    "Low": "472",
+    "Close": "472",
+    "Volume": "2500"
+  },
+  {
+    "Symbol": "BMRI",
+    "Date": "2026-07-29",
+    "Open": "4120",
+    "High": "0",
+    "Low": "4060",
+    "Close": "4100",
+    "Volume": "82436300"
+  },
+  {
+    "Symbol": "BMSR",
+    "Date": "2026-07-29",
+    "Open": "310",
+    "High": "0",
+    "Low": "306",
+    "Close": "308",
+    "Volume": "8000"
+  },
+  {
+    "Symbol": "BMTR",
+    "Date": "2026-07-29",
+    "Open": "114",
+    "High": "0",
+    "Low": "110",
+    "Close": "113",
+    "Volume": "23059800"
+  },
+  {
+    "Symbol": "BNBA",
+    "Date": "2026-07-29",
+    "Open": "735",
+    "High": "0",
+    "Low": "730",
+    "Close": "735",
+    "Volume": "121500"
+  },
+  {
+    "Symbol": "BNBR",
+    "Date": "2026-07-29",
+    "Open": "104",
+    "High": "0",
+    "Low": "89",
+    "Close": "90",
+    "Volume": "849945704"
+  },
+  {
+    "Symbol": "BNGA",
+    "Date": "2026-07-29",
+    "Open": "1645",
+    "High": "0",
+    "Low": "1630",
+    "Close": "1640",
+    "Volume": "842200"
+  },
+  {
+    "Symbol": "BNII",
+    "Date": "2026-07-29",
+    "Open": "189",
+    "High": "0",
+    "Low": "186",
+    "Close": "188",
+    "Volume": "440700"
+  },
+  {
+    "Symbol": "BNLI",
+    "Date": "2026-07-29",
+    "Open": "2340",
+    "High": "0",
+    "Low": "2250",
+    "Close": "2270",
+    "Volume": "92800"
+  },
+  {
+    "Symbol": "BOLT",
+    "Date": "2026-07-29",
+    "Open": "785",
+    "High": "0",
+    "Low": "770",
+    "Close": "775",
+    "Volume": "15300"
+  },
+  {
+    "Symbol": "BPFI",
+    "Date": "2026-07-29",
+    "Open": "264",
+    "High": "0",
+    "Low": "258",
+    "Close": "258",
+    "Volume": "4200"
+  },
+  {
+    "Symbol": "BPII",
+    "Date": "2026-07-29",
+    "Open": "436",
+    "High": "0",
+    "Low": "436",
+    "Close": "438",
+    "Volume": "1800"
+  },
+  {
+    "Symbol": "BRAM",
+    "Date": "2026-07-29",
+    "Open": "4520",
+    "High": "0",
+    "Low": "4460",
+    "Close": "4480",
+    "Volume": "900"
+  },
+  {
+    "Symbol": "BRMS",
+    "Date": "2026-07-29",
+    "Open": "560",
+    "High": "0",
+    "Low": "535",
+    "Close": "545",
+    "Volume": "190889200"
+  },
+  {
+    "Symbol": "BRNA",
+    "Date": "2026-07-29",
+    "Open": "600",
+    "High": "0",
+    "Low": "590",
+    "Close": "595",
+    "Volume": "26600"
+  },
+  {
+    "Symbol": "BRPT",
+    "Date": "2026-07-29",
+    "Open": "1765",
+    "High": "0",
+    "Low": "1695",
+    "Close": "1750",
+    "Volume": "155827700"
+  },
+  {
+    "Symbol": "BSDE",
+    "Date": "2026-07-29",
+    "Open": "565",
+    "High": "0",
+    "Low": "555",
+    "Close": "560",
+    "Volume": "8069000"
+  },
+  {
+    "Symbol": "BSIM",
+    "Date": "2026-07-29",
+    "Open": "720",
+    "High": "0",
+    "Low": "690",
+    "Close": "690",
+    "Volume": "14900"
+  },
+  {
+    "Symbol": "BSSR",
+    "Date": "2026-07-29",
+    "Open": "4240",
+    "High": "0",
+    "Low": "4220",
+    "Close": "4240",
+    "Volume": "374000"
+  },
+  {
+    "Symbol": "BSWD",
+    "Date": "2026-07-29",
+    "Open": "1125",
+    "High": "0",
+    "Low": "1125",
+    "Close": "1125",
+    "Volume": "100"
+  },
+  {
+    "Symbol": "BTEK",
+    "Date": "2026-07-29",
+    "Open": "10",
+    "High": "0",
+    "Low": "10",
+    "Close": "11",
+    "Volume": "26866500"
+  },
+  {
+    "Symbol": "BTEL",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "0",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "BTON",
+    "Date": "2026-07-29",
+    "Open": "354",
+    "High": "0",
+    "Low": "340",
+    "Close": "340",
+    "Volume": "4200"
+  },
+  {
+    "Symbol": "BTPN",
+    "Date": "2026-07-29",
+    "Open": "2160",
+    "High": "0",
+    "Low": "2140",
+    "Close": "2160",
+    "Volume": "9400"
+  },
+  {
+    "Symbol": "BUDI",
+    "Date": "2026-07-29",
+    "Open": "206",
+    "High": "0",
+    "Low": "206",
+    "Close": "208",
+    "Volume": "21400"
+  },
+  {
+    "Symbol": "BUKK",
+    "Date": "2026-07-29",
+    "Open": "1050",
+    "High": "0",
+    "Low": "1020",
+    "Close": "1020",
+    "Volume": "5100"
+  },
+  {
+    "Symbol": "BULL",
+    "Date": "2026-07-29",
+    "Open": "416",
+    "High": "0",
+    "Low": "386",
+    "Close": "398",
+    "Volume": "351645700"
+  },
+  {
+    "Symbol": "BUMI",
+    "Date": "2026-07-29",
+    "Open": "166",
+    "High": "0",
+    "Low": "157",
+    "Close": "159",
+    "Volume": "3310141200"
+  },
+  {
+    "Symbol": "BUVA",
+    "Date": "2026-07-29",
+    "Open": "825",
+    "High": "0",
+    "Low": "770",
+    "Close": "810",
+    "Volume": "204150900"
+  },
+  {
+    "Symbol": "BVIC",
+    "Date": "2026-07-29",
+    "Open": "93",
+    "High": "0",
+    "Low": "91",
+    "Close": "92",
+    "Volume": "1471600"
+  },
+  {
+    "Symbol": "BWPT",
+    "Date": "2026-07-29",
+    "Open": "78",
+    "High": "0",
+    "Low": "74",
+    "Close": "76",
+    "Volume": "74121100"
+  },
+  {
+    "Symbol": "BYAN",
+    "Date": "2026-07-29",
+    "Open": "12175",
+    "High": "0",
+    "Low": "12000",
+    "Close": "12075",
+    "Volume": "8100"
+  },
+  {
+    "Symbol": "CANI",
+    "Date": "2026-07-29",
+    "Open": "122",
+    "High": "0",
+    "Low": "122",
+    "Close": "135",
+    "Volume": "78500"
+  },
+  {
+    "Symbol": "CASS",
+    "Date": "2026-07-29",
+    "Open": "1865",
+    "High": "0",
+    "Low": "1850",
+    "Close": "1890",
+    "Volume": "4600"
+  },
+  {
+    "Symbol": "CEKA",
+    "Date": "2026-07-29",
+    "Open": "2260",
+    "High": "0",
+    "Low": "2180",
+    "Close": "2190",
+    "Volume": "20100"
+  },
+  {
+    "Symbol": "CENT",
+    "Date": "2026-07-29",
+    "Open": "82",
+    "High": "0",
+    "Low": "77",
+    "Close": "78",
+    "Volume": "5058700"
+  },
+  {
+    "Symbol": "CFIN",
+    "Date": "2026-07-29",
+    "Open": "334",
+    "High": "0",
+    "Low": "332",
+    "Close": "334",
+    "Volume": "472100"
+  },
+  {
+    "Symbol": "CINT",
+    "Date": "2026-07-29",
+    "Open": "176",
+    "High": "0",
+    "Low": "167",
+    "Close": "169",
+    "Volume": "8203400"
+  },
+  {
+    "Symbol": "CITA",
+    "Date": "2026-07-29",
+    "Open": "3240",
+    "High": "0",
+    "Low": "3160",
+    "Close": "3170",
+    "Volume": "61200"
+  },
+  {
+    "Symbol": "CLPI",
+    "Date": "2026-07-29",
+    "Open": "1550",
+    "High": "0",
+    "Low": "1525",
+    "Close": "1535",
+    "Volume": "43800"
+  },
+  {
+    "Symbol": "CMNP",
+    "Date": "2026-07-29",
+    "Open": "1350",
+    "High": "0",
+    "Low": "1325",
+    "Close": "1345",
+    "Volume": "3000"
+  },
+  {
+    "Symbol": "CMPP",
+    "Date": "2026-07-29",
+    "Open": "70",
+    "High": "0",
+    "Low": "69",
+    "Close": "69",
+    "Volume": "2500"
+  },
+  {
+    "Symbol": "CNKO",
+    "Date": "2026-07-29",
+    "Open": "37",
+    "High": "0",
+    "Low": "37",
+    "Close": "37",
+    "Volume": "2295200"
+  },
+  {
+    "Symbol": "CNTX",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "142",
+    "Close": "142",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "COWL",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "100"
+  },
+  {
+    "Symbol": "CPIN",
+    "Date": "2026-07-29",
+    "Open": "3150",
+    "High": "0",
+    "Low": "3110",
+    "Close": "3170",
+    "Volume": "3969000"
+  },
+  {
+    "Symbol": "CPRO",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "51",
+    "Volume": "91184000"
+  },
+  {
+    "Symbol": "CSAP",
+    "Date": "2026-07-29",
+    "Open": "284",
+    "High": "0",
+    "Low": "278",
+    "Close": "286",
+    "Volume": "7700"
+  },
+  {
+    "Symbol": "CTBN",
+    "Date": "2026-07-29",
+    "Open": "4490",
+    "High": "0",
+    "Low": "4300",
+    "Close": "4300",
+    "Volume": "12100"
+  },
+  {
+    "Symbol": "CTRA",
+    "Date": "2026-07-29",
+    "Open": "560",
+    "High": "0",
+    "Low": "550",
+    "Close": "560",
+    "Volume": "8522900"
+  },
+  {
+    "Symbol": "CTTH",
+    "Date": "2026-07-29",
+    "Open": "122",
+    "High": "0",
+    "Low": "115",
+    "Close": "118",
+    "Volume": "8946200"
+  },
+  {
+    "Symbol": "DART",
+    "Date": "2026-07-29",
+    "Open": "128",
+    "High": "0",
+    "Low": "124",
+    "Close": "131",
+    "Volume": "17293400"
+  },
+  {
+    "Symbol": "DEFI",
+    "Date": "2026-07-29",
+    "Open": "108",
+    "High": "0",
+    "Low": "101",
+    "Close": "103",
+    "Volume": "6255200"
+  },
+  {
+    "Symbol": "DEWA",
+    "Date": "2026-07-29",
+    "Open": "446",
+    "High": "0",
+    "Low": "432",
+    "Close": "442",
+    "Volume": "1090480900"
+  },
+  {
+    "Symbol": "DGIK",
+    "Date": "2026-07-29",
+    "Open": "128",
+    "High": "0",
+    "Low": "127",
+    "Close": "128",
+    "Volume": "430500"
+  },
+  {
+    "Symbol": "DILD",
+    "Date": "2026-07-29",
+    "Open": "115",
+    "High": "0",
+    "Low": "113",
+    "Close": "115",
+    "Volume": "7002700"
+  },
+  {
+    "Symbol": "DKFT",
+    "Date": "2026-07-29",
+    "Open": "660",
+    "High": "0",
+    "Low": "630",
+    "Close": "650",
+    "Volume": "12975000"
+  },
+  {
+    "Symbol": "DLTA",
+    "Date": "2026-07-29",
+    "Open": "1780",
+    "High": "0",
+    "Low": "1775",
+    "Close": "1780",
+    "Volume": "18600"
+  },
+  {
+    "Symbol": "DMAS",
+    "Date": "2026-07-29",
+    "Open": "140",
+    "High": "0",
+    "Low": "138",
+    "Close": "139",
+    "Volume": "40528500"
+  },
+  {
+    "Symbol": "DNAR",
+    "Date": "2026-07-29",
+    "Open": "122",
+    "High": "0",
+    "Low": "121",
+    "Close": "122",
+    "Volume": "825800"
+  },
+  {
+    "Symbol": "DNET",
+    "Date": "2026-07-29",
+    "Open": "9700",
+    "High": "0",
+    "Low": "9550",
+    "Close": "9550",
+    "Volume": "2700"
+  },
+  {
+    "Symbol": "DOID",
+    "Date": "2026-07-29",
+    "Open": "220",
+    "High": "0",
+    "Low": "200",
+    "Close": "206",
+    "Volume": "1825500"
+  },
+  {
+    "Symbol": "DPNS",
+    "Date": "2026-07-29",
+    "Open": "306",
+    "High": "0",
+    "Low": "306",
+    "Close": "310",
+    "Volume": "272500"
+  },
+  {
+    "Symbol": "DSFI",
+    "Date": "2026-07-29",
+    "Open": "79",
+    "High": "0",
+    "Low": "77",
+    "Close": "78",
+    "Volume": "3688100"
+  },
+  {
+    "Symbol": "DSNG",
+    "Date": "2026-07-29",
+    "Open": "1350",
+    "High": "0",
+    "Low": "1300",
+    "Close": "1340",
+    "Volume": "2740700"
+  },
+  {
+    "Symbol": "DSSA",
+    "Date": "2026-07-29",
+    "Open": "830",
+    "High": "0",
+    "Low": "805",
+    "Close": "830",
+    "Volume": "293348900"
+  },
+  {
+    "Symbol": "DUTI",
+    "Date": "2026-07-29",
+    "Open": "4290",
+    "High": "0",
+    "Low": "4290",
+    "Close": "4290",
+    "Volume": "2300"
+  },
+  {
+    "Symbol": "DVLA",
+    "Date": "2026-07-29",
+    "Open": "1575",
+    "High": "0",
+    "Low": "1575",
+    "Close": "1590",
+    "Volume": "300"
+  },
+  {
+    "Symbol": "DYAN",
+    "Date": "2026-07-29",
+    "Open": "83",
+    "High": "0",
+    "Low": "81",
+    "Close": "83",
+    "Volume": "23063400"
+  },
+  {
+    "Symbol": "ECII",
+    "Date": "2026-07-29",
+    "Open": "149",
+    "High": "0",
+    "Low": "149",
+    "Close": "171",
+    "Volume": "39703100"
+  },
+  {
+    "Symbol": "EKAD",
+    "Date": "2026-07-29",
+    "Open": "167",
+    "High": "0",
+    "Low": "164",
+    "Close": "167",
+    "Volume": "121200"
+  },
+  {
+    "Symbol": "ELSA",
+    "Date": "2026-07-29",
+    "Open": "685",
+    "High": "0",
+    "Low": "665",
+    "Close": "670",
+    "Volume": "22740000"
+  },
+  {
+    "Symbol": "ELTY",
+    "Date": "2026-07-29",
+    "Open": "30",
+    "High": "0",
+    "Low": "29",
+    "Close": "29",
+    "Volume": "136755000"
+  },
+  {
+    "Symbol": "EMDE",
+    "Date": "2026-07-29",
+    "Open": "69",
+    "High": "0",
+    "Low": "66",
+    "Close": "67",
+    "Volume": "7667700"
+  },
+  {
+    "Symbol": "EMTK",
+    "Date": "2026-07-29",
+    "Open": "520",
+    "High": "0",
+    "Low": "494",
+    "Close": "505",
+    "Volume": "29414500"
+  },
+  {
+    "Symbol": "ENRG",
+    "Date": "2026-07-29",
+    "Open": "1325",
+    "High": "0",
+    "Low": "1210",
+    "Close": "1220",
+    "Volume": "153505100"
+  },
+  {
+    "Symbol": "EPMT",
+    "Date": "2026-07-29",
+    "Open": "2330",
+    "High": "0",
+    "Low": "2260",
+    "Close": "2260",
+    "Volume": "20400"
+  },
+  {
+    "Symbol": "ERAA",
+    "Date": "2026-07-29",
+    "Open": "386",
+    "High": "0",
+    "Low": "372",
+    "Close": "386",
+    "Volume": "49853200"
+  },
+  {
+    "Symbol": "ERTX",
+    "Date": "2026-07-29",
+    "Open": "168",
+    "High": "0",
+    "Low": "166",
+    "Close": "168",
+    "Volume": "185600"
+  },
+  {
+    "Symbol": "ESSA",
+    "Date": "2026-07-29",
+    "Open": "610",
+    "High": "0",
+    "Low": "600",
+    "Close": "610",
+    "Volume": "52172300"
+  },
+  {
+    "Symbol": "ESTI",
+    "Date": "2026-07-29",
+    "Open": "130",
+    "High": "0",
+    "Low": "126",
+    "Close": "128",
+    "Volume": "718400"
+  },
+  {
+    "Symbol": "ETWA",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "70",
+    "Close": "70",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "EXCL",
+    "Date": "2026-07-29",
+    "Open": "2480",
+    "High": "0",
+    "Low": "2400",
+    "Close": "2410",
+    "Volume": "2020000"
+  },
+  {
+    "Symbol": "FAST",
+    "Date": "2026-07-29",
+    "Open": "274",
+    "High": "0",
+    "Low": "270",
+    "Close": "272",
+    "Volume": "665300"
+  },
+  {
+    "Symbol": "FASW",
+    "Date": "2026-07-29",
+    "Open": "5450",
+    "High": "0",
+    "Low": "5450",
+    "Close": "5450",
+    "Volume": "100"
+  },
+  {
+    "Symbol": "FISH",
+    "Date": "2026-07-29",
+    "Open": "610",
+    "High": "0",
+    "Low": "600",
+    "Close": "605",
+    "Volume": "21900"
+  },
+  {
+    "Symbol": "FMII",
+    "Date": "2026-07-29",
+    "Open": "252",
+    "High": "0",
+    "Low": "242",
+    "Close": "244",
+    "Volume": "1600"
+  },
+  {
+    "Symbol": "FORU",
+    "Date": "2026-07-29",
+    "Open": "3500",
+    "High": "0",
+    "Low": "3000",
+    "Close": "3030",
+    "Volume": "1087300"
+  },
+  {
+    "Symbol": "FPNI",
+    "Date": "2026-07-29",
+    "Open": "312",
+    "High": "0",
+    "Low": "302",
+    "Close": "320",
+    "Volume": "7368400"
+  },
+  {
+    "Symbol": "GAMA",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "18",
+    "Close": "18",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "GDST",
+    "Date": "2026-07-29",
+    "Open": "98",
+    "High": "0",
+    "Low": "92",
+    "Close": "94",
+    "Volume": "7620500"
+  },
+  {
+    "Symbol": "GDYR",
+    "Date": "2026-07-29",
+    "Open": "1085",
+    "High": "0",
+    "Low": "1085",
+    "Close": "1090",
+    "Volume": "13000"
+  },
+  {
+    "Symbol": "GEMA",
+    "Date": "2026-07-29",
+    "Open": "82",
+    "High": "0",
+    "Low": "80",
+    "Close": "80",
+    "Volume": "450100"
+  },
+  {
+    "Symbol": "GEMS",
+    "Date": "2026-07-29",
+    "Open": "6600",
+    "High": "0",
+    "Low": "6350",
+    "Close": "6450",
+    "Volume": "34300"
+  },
+  {
+    "Symbol": "GGRM",
+    "Date": "2026-07-29",
+    "Open": "18450",
+    "High": "0",
+    "Low": "17875",
+    "Close": "18275",
+    "Volume": "1466000"
+  },
+  {
+    "Symbol": "GIAA",
+    "Date": "2026-07-29",
+    "Open": "53",
+    "High": "0",
+    "Low": "53",
+    "Close": "53",
+    "Volume": "11320600"
+  },
+  {
+    "Symbol": "GJTL",
+    "Date": "2026-07-29",
+    "Open": "1215",
+    "High": "0",
+    "Low": "1200",
+    "Close": "1220",
+    "Volume": "8639100"
+  },
+  {
+    "Symbol": "GLOB",
+    "Date": "2026-07-29",
+    "Open": "155",
+    "High": "0",
+    "Low": "155",
+    "Close": "155",
+    "Volume": "124000"
+  },
+  {
+    "Symbol": "GMTD",
+    "Date": "2026-07-29",
+    "Open": "1395",
+    "High": "0",
+    "Low": "1315",
+    "Close": "1415",
+    "Volume": "50800"
+  },
+  {
+    "Symbol": "GOLD",
+    "Date": "2026-07-29",
+    "Open": "266",
+    "High": "0",
+    "Low": "260",
+    "Close": "272",
+    "Volume": "1156100"
+  },
+  {
+    "Symbol": "GOLL",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "0",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "GPRA",
+    "Date": "2026-07-29",
+    "Open": "100",
+    "High": "0",
+    "Low": "97",
+    "Close": "99",
+    "Volume": "106423400"
+  },
+  {
+    "Symbol": "GSMF",
+    "Date": "2026-07-29",
+    "Open": "87",
+    "High": "0",
+    "Low": "85",
+    "Close": "86",
+    "Volume": "1525500"
+  },
+  {
+    "Symbol": "GTBO",
+    "Date": "2026-07-29",
+    "Open": "160",
+    "High": "0",
+    "Low": "160",
+    "Close": "170",
+    "Volume": "1700"
+  },
+  {
+    "Symbol": "GWSA",
+    "Date": "2026-07-29",
+    "Open": "124",
+    "High": "0",
+    "Low": "120",
+    "Close": "125",
+    "Volume": "8129800"
+  },
+  {
+    "Symbol": "GZCO",
+    "Date": "2026-07-29",
+    "Open": "150",
+    "High": "0",
+    "Low": "142",
+    "Close": "147",
+    "Volume": "4037800"
+  },
+  {
+    "Symbol": "HADE",
+    "Date": "2026-07-29",
+    "Open": "17",
+    "High": "0",
+    "Low": "17",
+    "Close": "18",
+    "Volume": "339500"
+  },
+  {
+    "Symbol": "HDFA",
+    "Date": "2026-07-29",
+    "Open": "89",
+    "High": "0",
+    "Low": "87",
+    "Close": "90",
+    "Volume": "8739600"
+  },
+  {
+    "Symbol": "HERO",
+    "Date": "2026-07-29",
+    "Open": "330",
+    "High": "0",
+    "Low": "330",
+    "Close": "338",
+    "Volume": "94800"
+  },
+  {
+    "Symbol": "HEXA",
+    "Date": "2026-07-29",
+    "Open": "4460",
+    "High": "0",
+    "Low": "4370",
+    "Close": "4440",
+    "Volume": "136200"
+  },
+  {
+    "Symbol": "HITS",
+    "Date": "2026-07-29",
+    "Open": "191",
+    "High": "0",
+    "Low": "116",
+    "Close": "116",
+    "Volume": "16009800"
+  },
+  {
+    "Symbol": "HMSP",
+    "Date": "2026-07-29",
+    "Open": "720",
+    "High": "0",
+    "Low": "710",
+    "Close": "720",
+    "Volume": "7373900"
+  },
+  {
+    "Symbol": "HOME",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "703700"
+  },
+  {
+    "Symbol": "HOTL",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "HRUM",
+    "Date": "2026-07-29",
+    "Open": "800",
+    "High": "0",
+    "Low": "775",
+    "Close": "790",
+    "Volume": "3995700"
+  },
+  {
+    "Symbol": "IATA",
+    "Date": "2026-07-29",
+    "Open": "59",
+    "High": "0",
+    "Low": "57",
+    "Close": "58",
+    "Volume": "201851100"
+  },
+  {
+    "Symbol": "IBFN",
+    "Date": "2026-07-29",
+    "Open": "74",
+    "High": "0",
+    "Low": "62",
+    "Close": "63",
+    "Volume": "799400"
+  },
+  {
+    "Symbol": "IBST",
+    "Date": "2026-07-29",
+    "Open": "8450",
+    "High": "0",
+    "Low": "8450",
+    "Close": "8475",
+    "Volume": "900"
+  },
+  {
+    "Symbol": "ICBP",
+    "Date": "2026-07-29",
+    "Open": "6950",
+    "High": "0",
+    "Low": "6900",
+    "Close": "6925",
+    "Volume": "1262200"
+  },
+  {
+    "Symbol": "ICON",
+    "Date": "2026-07-29",
+    "Open": "104",
+    "High": "0",
+    "Low": "102",
+    "Close": "108",
+    "Volume": "10182200"
+  },
+  {
+    "Symbol": "IGAR",
+    "Date": "2026-07-29",
+    "Open": "416",
+    "High": "0",
+    "Low": "416",
+    "Close": "448",
+    "Volume": "236100"
+  },
+  {
+    "Symbol": "IIKP",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "200"
+  },
+  {
+    "Symbol": "IKAI",
+    "Date": "2026-07-29",
+    "Open": "20",
+    "High": "0",
+    "Low": "19",
+    "Close": "20",
+    "Volume": "3919100"
+  },
+  {
+    "Symbol": "IKBI",
+    "Date": "2026-07-29",
+    "Open": "545",
+    "High": "0",
+    "Low": "540",
+    "Close": "545",
+    "Volume": "24500"
+  },
+  {
+    "Symbol": "IMAS",
+    "Date": "2026-07-29",
+    "Open": "860",
+    "High": "0",
+    "Low": "830",
+    "Close": "845",
+    "Volume": "42800"
+  },
+  {
+    "Symbol": "IMJS",
+    "Date": "2026-07-29",
+    "Open": "148",
+    "High": "0",
+    "Low": "145",
+    "Close": "148",
+    "Volume": "1309000"
+  },
+  {
+    "Symbol": "IMPC",
+    "Date": "2026-07-29",
+    "Open": "1475",
+    "High": "0",
+    "Low": "1470",
+    "Close": "1505",
+    "Volume": "3545300"
+  },
+  {
+    "Symbol": "INAF",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "126",
+    "Close": "126",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "INAI",
+    "Date": "2026-07-29",
+    "Open": "180",
+    "High": "0",
+    "Low": "179",
+    "Close": "180",
+    "Volume": "6358300"
+  },
+  {
+    "Symbol": "INCI",
+    "Date": "2026-07-29",
+    "Open": "660",
+    "High": "0",
+    "Low": "645",
+    "Close": "650",
+    "Volume": "2200"
+  },
+  {
+    "Symbol": "INCO",
+    "Date": "2026-07-29",
+    "Open": "4820",
+    "High": "0",
+    "Low": "4680",
+    "Close": "4700",
+    "Volume": "8558700"
+  },
+  {
+    "Symbol": "INDF",
+    "Date": "2026-07-29",
+    "Open": "6825",
+    "High": "0",
+    "Low": "6825",
+    "Close": "6900",
+    "Volume": "8459200"
+  },
+  {
+    "Symbol": "INDR",
+    "Date": "2026-07-29",
+    "Open": "2000",
+    "High": "0",
+    "Low": "1955",
+    "Close": "1990",
+    "Volume": "900"
+  },
+  {
+    "Symbol": "INDS",
+    "Date": "2026-07-29",
+    "Open": "274",
+    "High": "0",
+    "Low": "264",
+    "Close": "272",
+    "Volume": "590000"
+  },
+  {
+    "Symbol": "INDX",
+    "Date": "2026-07-29",
+    "Open": "60",
+    "High": "0",
+    "Low": "58",
+    "Close": "60",
+    "Volume": "1636400"
+  },
+  {
+    "Symbol": "INDY",
+    "Date": "2026-07-29",
+    "Open": "2610",
+    "High": "0",
+    "Low": "2470",
+    "Close": "2570",
+    "Volume": "23611800"
+  },
+  {
+    "Symbol": "INKP",
+    "Date": "2026-07-29",
+    "Open": "8000",
+    "High": "0",
+    "Low": "7825",
+    "Close": "7825",
+    "Volume": "2394100"
+  },
+  {
+    "Symbol": "INPC",
+    "Date": "2026-07-29",
+    "Open": "136",
+    "High": "0",
+    "Low": "129",
+    "Close": "133",
+    "Volume": "6241400"
+  },
+  {
+    "Symbol": "INPP",
+    "Date": "2026-07-29",
+    "Open": "690",
+    "High": "0",
+    "Low": "680",
+    "Close": "690",
+    "Volume": "305500"
+  },
+  {
+    "Symbol": "INRU",
+    "Date": "2026-07-29",
+    "Open": "605",
+    "High": "0",
+    "Low": "590",
+    "Close": "590",
+    "Volume": "34500"
+  },
+  {
+    "Symbol": "INTA",
+    "Date": "2026-07-29",
+    "Open": "65",
+    "High": "0",
+    "Low": "61",
+    "Close": "61",
+    "Volume": "124400"
+  },
+  {
+    "Symbol": "INTD",
+    "Date": "2026-07-29",
+    "Open": "250",
+    "High": "0",
+    "Low": "238",
+    "Close": "250",
+    "Volume": "80900"
+  },
+  {
+    "Symbol": "INTP",
+    "Date": "2026-07-29",
+    "Open": "4590",
+    "High": "0",
+    "Low": "4540",
+    "Close": "4550",
+    "Volume": "417300"
+  },
+  {
+    "Symbol": "IPOL",
+    "Date": "2026-07-29",
+    "Open": "105",
+    "High": "0",
+    "Low": "104",
+    "Close": "107",
+    "Volume": "316600"
+  },
+  {
+    "Symbol": "ISAT",
+    "Date": "2026-07-29",
+    "Open": "1970",
+    "High": "0",
+    "Low": "1855",
+    "Close": "1900",
+    "Volume": "19279300"
+  },
+  {
+    "Symbol": "ISSP",
+    "Date": "2026-07-29",
+    "Open": "434",
+    "High": "0",
+    "Low": "416",
+    "Close": "420",
+    "Volume": "1940100"
+  },
+  {
+    "Symbol": "ITMA",
+    "Date": "2026-07-29",
+    "Open": "1390",
+    "High": "0",
+    "Low": "1365",
+    "Close": "1365",
+    "Volume": "41200"
+  },
+  {
+    "Symbol": "ITMG",
+    "Date": "2026-07-29",
+    "Open": "24225",
+    "High": "0",
+    "Low": "24175",
+    "Close": "24450",
+    "Volume": "805900"
+  },
+  {
+    "Symbol": "JAWA",
+    "Date": "2026-07-29",
+    "Open": "122",
+    "High": "0",
+    "Low": "119",
+    "Close": "120",
+    "Volume": "487900"
+  },
+  {
+    "Symbol": "JECC",
+    "Date": "2026-07-29",
+    "Open": "625",
+    "High": "0",
+    "Low": "585",
+    "Close": "605",
+    "Volume": "26600"
+  },
+  {
+    "Symbol": "JIHD",
+    "Date": "2026-07-29",
+    "Open": "422",
+    "High": "0",
+    "Low": "410",
+    "Close": "412",
+    "Volume": "223500"
+  },
+  {
+    "Symbol": "JKON",
+    "Date": "2026-07-29",
+    "Open": "67",
+    "High": "0",
+    "Low": "65",
+    "Close": "66",
+    "Volume": "898300"
+  },
+  {
+    "Symbol": "JPFA",
+    "Date": "2026-07-29",
+    "Open": "2100",
+    "High": "0",
+    "Low": "2080",
+    "Close": "2110",
+    "Volume": "2393000"
+  },
+  {
+    "Symbol": "JRPT",
+    "Date": "2026-07-29",
+    "Open": "1070",
+    "High": "0",
+    "Low": "1070",
+    "Close": "1075",
+    "Volume": "68300"
+  },
+  {
+    "Symbol": "JSMR",
+    "Date": "2026-07-29",
+    "Open": "2690",
+    "High": "0",
+    "Low": "2660",
+    "Close": "2680",
+    "Volume": "684800"
+  },
+  {
+    "Symbol": "JSPT",
+    "Date": "2026-07-29",
+    "Open": "1355",
+    "High": "0",
+    "Low": "1330",
+    "Close": "1330",
+    "Volume": "5600"
+  },
+  {
+    "Symbol": "JTPE",
+    "Date": "2026-07-29",
+    "Open": "615",
+    "High": "0",
+    "Low": "605",
+    "Close": "605",
+    "Volume": "666700"
+  },
+  {
+    "Symbol": "KAEF",
+    "Date": "2026-07-29",
+    "Open": "446",
+    "High": "0",
+    "Low": "444",
+    "Close": "446",
+    "Volume": "262700"
+  },
+  {
+    "Symbol": "KARW",
+    "Date": "2026-07-29",
+    "Open": "214",
+    "High": "0",
+    "Low": "212",
+    "Close": "212",
+    "Volume": "76100"
+  },
+  {
+    "Symbol": "KBLI",
+    "Date": "2026-07-29",
+    "Open": "322",
+    "High": "0",
+    "Low": "320",
+    "Close": "322",
+    "Volume": "592900"
+  },
+  {
+    "Symbol": "KBLM",
+    "Date": "2026-07-29",
+    "Open": "292",
+    "High": "0",
+    "Low": "292",
+    "Close": "294",
+    "Volume": "121200"
+  },
+  {
+    "Symbol": "KBLV",
+    "Date": "2026-07-29",
+    "Open": "125",
+    "High": "0",
+    "Low": "116",
+    "Close": "118",
+    "Volume": "9201000"
+  },
+  {
+    "Symbol": "KBRI",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "0",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "KDSI",
+    "Date": "2026-07-29",
+    "Open": "442",
+    "High": "0",
+    "Low": "430",
+    "Close": "430",
+    "Volume": "13000"
+  },
+  {
+    "Symbol": "KIAS",
+    "Date": "2026-07-29",
+    "Open": "20",
+    "High": "0",
+    "Low": "20",
+    "Close": "21",
+    "Volume": "41100"
+  },
+  {
+    "Symbol": "KICI",
+    "Date": "2026-07-29",
+    "Open": "195",
+    "High": "0",
+    "Low": "182",
+    "Close": "192",
+    "Volume": "685100"
+  },
+  {
+    "Symbol": "KIJA",
+    "Date": "2026-07-29",
+    "Open": "125",
+    "High": "0",
+    "Low": "120",
+    "Close": "122",
+    "Volume": "38869100"
+  },
+  {
+    "Symbol": "KKGI",
+    "Date": "2026-07-29",
+    "Open": "278",
+    "High": "0",
+    "Low": "264",
+    "Close": "266",
+    "Volume": "611600"
+  },
+  {
+    "Symbol": "KLBF",
+    "Date": "2026-07-29",
+    "Open": "705",
+    "High": "0",
+    "Low": "695",
+    "Close": "700",
+    "Volume": "31934400"
+  },
+  {
+    "Symbol": "KOBX",
+    "Date": "2026-07-29",
+    "Open": "193",
+    "High": "0",
+    "Low": "171",
+    "Close": "175",
+    "Volume": "155762600"
+  },
+  {
+    "Symbol": "KOIN",
+    "Date": "2026-07-29",
+    "Open": "79",
+    "High": "0",
+    "Low": "78",
+    "Close": "78",
+    "Volume": "61500"
+  },
+  {
+    "Symbol": "KONI",
+    "Date": "2026-07-29",
+    "Open": "2420",
+    "High": "0",
+    "Low": "2330",
+    "Close": "2400",
+    "Volume": "21300"
+  },
+  {
+    "Symbol": "KOPI",
+    "Date": "2026-07-29",
+    "Open": "210",
+    "High": "0",
+    "Low": "210",
+    "Close": "224",
+    "Volume": "17878500"
+  },
+  {
+    "Symbol": "KPIG",
+    "Date": "2026-07-29",
+    "Open": "83",
+    "High": "0",
+    "Low": "78",
+    "Close": "80",
+    "Volume": "87183200"
+  },
+  {
+    "Symbol": "KRAS",
+    "Date": "2026-07-29",
+    "Open": "222",
+    "High": "0",
+    "Low": "210",
+    "Close": "212",
+    "Volume": "4050000"
+  },
+  {
+    "Symbol": "KREN",
+    "Date": "2026-07-29",
+    "Open": "14",
+    "High": "0",
+    "Low": "13",
+    "Close": "13",
+    "Volume": "4797400"
+  },
+  {
+    "Symbol": "LAPD",
+    "Date": "2026-07-29",
+    "Open": "64",
+    "High": "0",
+    "Low": "59",
+    "Close": "60",
+    "Volume": "12990600"
+  },
+  {
+    "Symbol": "LCGP",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "0",
+    "Close": "114",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "LEAD",
+    "Date": "2026-07-29",
+    "Open": "101",
+    "High": "0",
+    "Low": "97",
+    "Close": "100",
+    "Volume": "11377600"
+  },
+  {
+    "Symbol": "LINK",
+    "Date": "2026-07-29",
+    "Open": "1410",
+    "High": "0",
+    "Low": "1390",
+    "Close": "1390",
+    "Volume": "10200"
+  },
+  {
+    "Symbol": "LION",
+    "Date": "2026-07-29",
+    "Open": "356",
+    "High": "0",
+    "Low": "344",
+    "Close": "348",
+    "Volume": "186000"
+  },
+  {
+    "Symbol": "LMAS",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "LMPI",
+    "Date": "2026-07-29",
+    "Open": "146",
+    "High": "0",
+    "Low": "142",
+    "Close": "145",
+    "Volume": "4002800"
+  },
+  {
+    "Symbol": "LMSH",
+    "Date": "2026-07-29",
+    "Open": "256",
+    "High": "0",
+    "Low": "256",
+    "Close": "256",
+    "Volume": "100"
+  },
+  {
+    "Symbol": "LPCK",
+    "Date": "2026-07-29",
+    "Open": "535",
+    "High": "0",
+    "Low": "505",
+    "Close": "515",
+    "Volume": "358700"
+  },
+  {
+    "Symbol": "LPGI",
+    "Date": "2026-07-29",
+    "Open": "635",
+    "High": "0",
+    "Low": "615",
+    "Close": "635",
+    "Volume": "900"
+  },
+  {
+    "Symbol": "LPIN",
+    "Date": "2026-07-29",
+    "Open": "416",
+    "High": "0",
+    "Low": "410",
+    "Close": "414",
+    "Volume": "33000"
+  },
+  {
+    "Symbol": "LPKR",
+    "Date": "2026-07-29",
+    "Open": "61",
+    "High": "0",
+    "Low": "59",
+    "Close": "61",
+    "Volume": "45502400"
+  },
+  {
+    "Symbol": "LPLI",
+    "Date": "2026-07-29",
+    "Open": "256",
+    "High": "0",
+    "Low": "246",
+    "Close": "250",
+    "Volume": "3198500"
+  },
+  {
+    "Symbol": "LPPF",
+    "Date": "2026-07-29",
+    "Open": "1530",
+    "High": "0",
+    "Low": "1520",
+    "Close": "1530",
+    "Volume": "1071000"
+  },
+  {
+    "Symbol": "LPPS",
+    "Date": "2026-07-29",
+    "Open": "78",
+    "High": "0",
+    "Low": "78",
+    "Close": "80",
+    "Volume": "1053100"
+  },
+  {
+    "Symbol": "LRNA",
+    "Date": "2026-07-29",
+    "Open": "196",
+    "High": "0",
+    "Low": "181",
+    "Close": "185",
+    "Volume": "803100"
+  },
+  {
+    "Symbol": "LSIP",
+    "Date": "2026-07-29",
+    "Open": "1385",
+    "High": "0",
+    "Low": "1350",
+    "Close": "1360",
+    "Volume": "3895400"
+  },
+  {
+    "Symbol": "LTLS",
+    "Date": "2026-07-29",
+    "Open": "810",
+    "High": "0",
+    "Low": "770",
+    "Close": "780",
+    "Volume": "229800"
+  },
+  {
+    "Symbol": "MAGP",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "MAIN",
+    "Date": "2026-07-29",
+    "Open": "705",
+    "High": "0",
+    "Low": "700",
+    "Close": "705",
+    "Volume": "260800"
+  },
+  {
+    "Symbol": "MAPI",
+    "Date": "2026-07-29",
+    "Open": "1405",
+    "High": "0",
+    "Low": "1395",
+    "Close": "1475",
+    "Volume": "3111900"
+  },
+  {
+    "Symbol": "MAYA",
+    "Date": "2026-07-29",
+    "Open": "199",
+    "High": "0",
+    "Low": "195",
+    "Close": "197",
+    "Volume": "427600"
+  },
+  {
+    "Symbol": "MBAP",
+    "Date": "2026-07-29",
+    "Open": "1430",
+    "High": "0",
+    "Low": "1400",
+    "Close": "1415",
+    "Volume": "188400"
+  },
+  {
+    "Symbol": "MBSS",
+    "Date": "2026-07-29",
+    "Open": "2700",
+    "High": "0",
+    "Low": "2660",
+    "Close": "2750",
+    "Volume": "759600"
+  },
+  {
+    "Symbol": "MBTO",
+    "Date": "2026-07-29",
+    "Open": "120",
+    "High": "0",
+    "Low": "115",
+    "Close": "120",
+    "Volume": "1127400"
+  },
+  {
+    "Symbol": "MCOR",
+    "Date": "2026-07-29",
+    "Open": "67",
+    "High": "0",
+    "Low": "67",
+    "Close": "68",
+    "Volume": "1528600"
+  },
+  {
+    "Symbol": "MDIA",
+    "Date": "2026-07-29",
+    "Open": "131",
+    "High": "0",
+    "Low": "118",
+    "Close": "121",
+    "Volume": "447015000"
+  },
+  {
+    "Symbol": "MDKA",
+    "Date": "2026-07-29",
+    "Open": "2640",
+    "High": "0",
+    "Low": "2550",
+    "Close": "2600",
+    "Volume": "23949500"
+  },
+  {
+    "Symbol": "MDLN",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "1395700"
+  },
+  {
+    "Symbol": "MDRN",
+    "Date": "2026-07-29",
+    "Open": "28",
+    "High": "0",
+    "Low": "26",
+    "Close": "26",
+    "Volume": "3269700"
+  },
+  {
+    "Symbol": "MEDC",
+    "Date": "2026-07-29",
+    "Open": "1280",
+    "High": "0",
+    "Low": "1225",
+    "Close": "1225",
+    "Volume": "35369200"
+  },
+  {
+    "Symbol": "MEGA",
+    "Date": "2026-07-29",
+    "Open": "1985",
+    "High": "0",
+    "Low": "1750",
+    "Close": "1925",
+    "Volume": "22100"
+  },
+  {
+    "Symbol": "MERK",
+    "Date": "2026-07-29",
+    "Open": "3940",
+    "High": "0",
+    "Low": "3900",
+    "Close": "3900",
+    "Volume": "4400"
+  },
+  {
+    "Symbol": "META",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "238",
+    "Close": "238",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "MFMI",
+    "Date": "2026-07-29",
+    "Open": "1300",
+    "High": "0",
+    "Low": "1300",
+    "Close": "1300",
+    "Volume": "3700"
+  },
+  {
+    "Symbol": "MGNA",
+    "Date": "2026-07-29",
+    "Open": "91",
+    "High": "0",
+    "Low": "91",
+    "Close": "121",
+    "Volume": "151983200"
+  },
+  {
+    "Symbol": "MICE",
+    "Date": "2026-07-29",
+    "Open": "530",
+    "High": "0",
+    "Low": "500",
+    "Close": "500",
+    "Volume": "2300"
+  },
+  {
+    "Symbol": "MIDI",
+    "Date": "2026-07-29",
+    "Open": "288",
+    "High": "0",
+    "Low": "278",
+    "Close": "280",
+    "Volume": "3890100"
+  },
+  {
+    "Symbol": "MIKA",
+    "Date": "2026-07-29",
+    "Open": "1785",
+    "High": "0",
+    "Low": "1725",
+    "Close": "1730",
+    "Volume": "3547300"
+  },
+  {
+    "Symbol": "MIRA",
+    "Date": "2026-07-29",
+    "Open": "21",
+    "High": "0",
+    "Low": "21",
+    "Close": "21",
+    "Volume": "2430300"
+  },
+  {
+    "Symbol": "MITI",
+    "Date": "2026-07-29",
+    "Open": "166",
+    "High": "0",
+    "Low": "153",
+    "Close": "157",
+    "Volume": "3331000"
+  },
+  {
+    "Symbol": "MKPI",
+    "Date": "2026-07-29",
+    "Open": "21800",
+    "High": "0",
+    "Low": "21600",
+    "Close": "21775",
+    "Volume": "41000"
+  },
+  {
+    "Symbol": "MLBI",
+    "Date": "2026-07-29",
+    "Open": "6500",
+    "High": "0",
+    "Low": "6425",
+    "Close": "6425",
+    "Volume": "26500"
+  },
+  {
+    "Symbol": "MLIA",
+    "Date": "2026-07-29",
+    "Open": "230",
+    "High": "0",
+    "Low": "230",
+    "Close": "230",
+    "Volume": "54500"
+  },
+  {
+    "Symbol": "MLPL",
+    "Date": "2026-07-29",
+    "Open": "93",
+    "High": "0",
+    "Low": "91",
+    "Close": "92",
+    "Volume": "17502200"
+  },
+  {
+    "Symbol": "MLPT",
+    "Date": "2026-07-29",
+    "Open": "1510",
+    "High": "0",
+    "Low": "1510",
+    "Close": "1555",
+    "Volume": "6001500"
+  },
+  {
+    "Symbol": "MMLP",
+    "Date": "2026-07-29",
+    "Open": "288",
+    "High": "0",
+    "Low": "282",
+    "Close": "286",
+    "Volume": "408500"
+  },
+  {
+    "Symbol": "MNCN",
+    "Date": "2026-07-29",
+    "Open": "204",
+    "High": "0",
+    "Low": "200",
+    "Close": "200",
+    "Volume": "29614900"
+  },
+  {
+    "Symbol": "MPMX",
+    "Date": "2026-07-29",
+    "Open": "985",
+    "High": "0",
+    "Low": "975",
+    "Close": "980",
+    "Volume": "2161900"
+  },
+  {
+    "Symbol": "MPPA",
+    "Date": "2026-07-29",
+    "Open": "48",
+    "High": "0",
+    "Low": "48",
+    "Close": "48",
+    "Volume": "15717500"
+  },
+  {
+    "Symbol": "MRAT",
+    "Date": "2026-07-29",
+    "Open": "442",
+    "High": "0",
+    "Low": "434",
+    "Close": "438",
+    "Volume": "205300"
+  },
+  {
+    "Symbol": "MREI",
+    "Date": "2026-07-29",
+    "Open": "965",
+    "High": "0",
+    "Low": "920",
+    "Close": "920",
+    "Volume": "700"
+  },
+  {
+    "Symbol": "MSKY",
+    "Date": "2026-07-29",
+    "Open": "59",
+    "High": "0",
+    "Low": "56",
+    "Close": "58",
+    "Volume": "6413000"
+  },
+  {
+    "Symbol": "MTDL",
+    "Date": "2026-07-29",
+    "Open": "515",
+    "High": "0",
+    "Low": "505",
+    "Close": "510",
+    "Volume": "596700"
+  },
+  {
+    "Symbol": "MTFN",
+    "Date": "2026-07-29",
+    "Open": "12",
+    "High": "0",
+    "Low": "12",
+    "Close": "13",
+    "Volume": "21343300"
+  },
+  {
+    "Symbol": "MTLA",
+    "Date": "2026-07-29",
+    "Open": "505",
+    "High": "0",
+    "Low": "500",
+    "Close": "515",
+    "Volume": "2400"
+  },
+  {
+    "Symbol": "MTSM",
+    "Date": "2026-07-29",
+    "Open": "460",
+    "High": "0",
+    "Low": "460",
+    "Close": "500",
+    "Volume": "8700"
+  },
+  {
+    "Symbol": "MYOH",
+    "Date": "2026-07-29",
+    "Open": "1040",
+    "High": "0",
+    "Low": "1030",
+    "Close": "1065",
+    "Volume": "134800"
+  },
+  {
+    "Symbol": "MYOR",
+    "Date": "2026-07-29",
+    "Open": "1720",
+    "High": "0",
+    "Low": "1715",
+    "Close": "1715",
+    "Volume": "2838200"
+  },
+  {
+    "Symbol": "MYTX",
+    "Date": "2026-07-29",
+    "Open": "41",
+    "High": "0",
+    "Low": "41",
+    "Close": "41",
+    "Volume": "48300"
+  },
+  {
+    "Symbol": "NELY",
+    "Date": "2026-07-29",
+    "Open": "200",
+    "High": "0",
+    "Low": "198",
+    "Close": "200",
+    "Volume": "504000"
+  },
+  {
+    "Symbol": "NIKL",
+    "Date": "2026-07-29",
+    "Open": "190",
+    "High": "0",
+    "Low": "180",
+    "Close": "183",
+    "Volume": "4588100"
+  },
+  {
+    "Symbol": "NIRO",
+    "Date": "2026-07-29",
+    "Open": "145",
+    "High": "0",
+    "Low": "140",
+    "Close": "148",
+    "Volume": "1399700"
+  },
+  {
+    "Symbol": "NISP",
+    "Date": "2026-07-29",
+    "Open": "1255",
+    "High": "0",
+    "Low": "1235",
+    "Close": "1250",
+    "Volume": "663000"
+  },
+  {
+    "Symbol": "NOBU",
+    "Date": "2026-07-29",
+    "Open": "438",
+    "High": "0",
+    "Low": "436",
+    "Close": "440",
+    "Volume": "1577500"
+  },
+  {
+    "Symbol": "NRCA",
+    "Date": "2026-07-29",
+    "Open": "480",
+    "High": "0",
+    "Low": "462",
+    "Close": "472",
+    "Volume": "2210600"
+  },
+  {
+    "Symbol": "OCAP",
+    "Date": "2026-07-29",
+    "Open": "159",
+    "High": "0",
+    "Low": "159",
+    "Close": "159",
+    "Volume": "100"
+  },
+  {
+    "Symbol": "OKAS",
+    "Date": "2026-07-29",
+    "Open": "103",
+    "High": "0",
+    "Low": "97",
+    "Close": "99",
+    "Volume": "2160800"
+  },
+  {
+    "Symbol": "OMRE",
+    "Date": "2026-07-29",
+    "Open": "1000",
+    "High": "0",
+    "Low": "995",
+    "Close": "1005",
+    "Volume": "7400"
+  },
+  {
+    "Symbol": "PADI",
+    "Date": "2026-07-29",
+    "Open": "75",
+    "High": "0",
+    "Low": "70",
+    "Close": "72",
+    "Volume": "513628000"
+  },
+  {
+    "Symbol": "PALM",
+    "Date": "2026-07-29",
+    "Open": "306",
+    "High": "0",
+    "Low": "296",
+    "Close": "298",
+    "Volume": "206200"
+  },
+  {
+    "Symbol": "PANR",
+    "Date": "2026-07-29",
+    "Open": "410",
+    "High": "0",
+    "Low": "404",
+    "Close": "408",
+    "Volume": "12500"
+  },
+  {
+    "Symbol": "PANS",
+    "Date": "2026-07-29",
+    "Open": "1585",
+    "High": "0",
+    "Low": "1555",
+    "Close": "1560",
+    "Volume": "80400"
+  },
+  {
+    "Symbol": "PBRX",
+    "Date": "2026-07-29",
+    "Open": "26",
+    "High": "0",
+    "Low": "26",
+    "Close": "26",
+    "Volume": "1263000"
+  },
+  {
+    "Symbol": "PDES",
+    "Date": "2026-07-29",
+    "Open": "400",
+    "High": "0",
+    "Low": "392",
+    "Close": "398",
+    "Volume": "447200"
+  },
+  {
+    "Symbol": "PEGE",
+    "Date": "2026-07-29",
+    "Open": "91",
+    "High": "0",
+    "Low": "89",
+    "Close": "90",
+    "Volume": "15233100"
+  },
+  {
+    "Symbol": "PGAS",
+    "Date": "2026-07-29",
+    "Open": "1495",
+    "High": "0",
+    "Low": "1480",
+    "Close": "1490",
+    "Volume": "11664800"
+  },
+  {
+    "Symbol": "PGLI",
+    "Date": "2026-07-29",
+    "Open": "192",
+    "High": "0",
+    "Low": "192",
+    "Close": "210",
+    "Volume": "1278700"
+  },
+  {
+    "Symbol": "PICO",
+    "Date": "2026-07-29",
+    "Open": "131",
+    "High": "0",
+    "Low": "126",
+    "Close": "130",
+    "Volume": "149700"
+  },
+  {
+    "Symbol": "PJAA",
+    "Date": "2026-07-29",
+    "Open": "460",
+    "High": "0",
+    "Low": "448",
+    "Close": "448",
+    "Volume": "114000"
+  },
+  {
+    "Symbol": "PKPK",
+    "Date": "2026-07-29",
+    "Open": "3800",
+    "High": "0",
+    "Low": "3700",
+    "Close": "3850",
+    "Volume": "1221400"
+  },
+  {
+    "Symbol": "PLAS",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "0",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "PLIN",
+    "Date": "2026-07-29",
+    "Open": "2510",
+    "High": "0",
+    "Low": "2510",
+    "Close": "2510",
+    "Volume": "700"
+  },
+  {
+    "Symbol": "PNBN",
+    "Date": "2026-07-29",
+    "Open": "890",
+    "High": "0",
+    "Low": "875",
+    "Close": "885",
+    "Volume": "507700"
+  },
+  {
+    "Symbol": "PNBS",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "259100"
+  },
+  {
+    "Symbol": "PNIN",
+    "Date": "2026-07-29",
+    "Open": "715",
+    "High": "0",
+    "Low": "700",
+    "Close": "700",
+    "Volume": "313700"
+  },
+  {
+    "Symbol": "PNLF",
+    "Date": "2026-07-29",
+    "Open": "228",
+    "High": "0",
+    "Low": "222",
+    "Close": "222",
+    "Volume": "12384600"
+  },
+  {
+    "Symbol": "PSAB",
+    "Date": "2026-07-29",
+    "Open": "426",
+    "High": "0",
+    "Low": "412",
+    "Close": "416",
+    "Volume": "66129700"
+  },
+  {
+    "Symbol": "PSDN",
+    "Date": "2026-07-29",
+    "Open": "121",
+    "High": "0",
+    "Low": "115",
+    "Close": "119",
+    "Volume": "4596000"
+  },
+  {
+    "Symbol": "PSKT",
+    "Date": "2026-07-29",
+    "Open": "228",
+    "High": "0",
+    "Low": "200",
+    "Close": "208",
+    "Volume": "9223700"
+  },
+  {
+    "Symbol": "PTBA",
+    "Date": "2026-07-29",
+    "Open": "2330",
+    "High": "0",
+    "Low": "2320",
+    "Close": "2330",
+    "Volume": "7899000"
+  },
+  {
+    "Symbol": "PTIS",
+    "Date": "2026-07-29",
+    "Open": "270",
+    "High": "0",
+    "Low": "262",
+    "Close": "268",
+    "Volume": "2500"
+  },
+  {
+    "Symbol": "PTPP",
+    "Date": "2026-07-29",
+    "Open": "202",
+    "High": "0",
+    "Low": "197",
+    "Close": "199",
+    "Volume": "4396700"
+  },
+  {
+    "Symbol": "PTRO",
+    "Date": "2026-07-29",
+    "Open": "4680",
+    "High": "0",
+    "Low": "4420",
+    "Close": "4560",
+    "Volume": "44296800"
+  },
+  {
+    "Symbol": "PTSN",
+    "Date": "2026-07-29",
+    "Open": "262",
+    "High": "0",
+    "Low": "254",
+    "Close": "258",
+    "Volume": "180200"
+  },
+  {
+    "Symbol": "PTSP",
+    "Date": "2026-07-29",
+    "Open": "890",
+    "High": "0",
+    "Low": "850",
+    "Close": "895",
+    "Volume": "33200"
+  },
+  {
+    "Symbol": "PUDP",
+    "Date": "2026-07-29",
+    "Open": "302",
+    "High": "0",
+    "Low": "296",
+    "Close": "302",
+    "Volume": "63300"
+  },
+  {
+    "Symbol": "PWON",
+    "Date": "2026-07-29",
+    "Open": "262",
+    "High": "0",
+    "Low": "260",
+    "Close": "262",
+    "Volume": "25281000"
+  },
+  {
+    "Symbol": "PYFA",
+    "Date": "2026-07-29",
+    "Open": "212",
+    "High": "0",
+    "Low": "197",
+    "Close": "204",
+    "Volume": "10102700"
+  },
+  {
+    "Symbol": "RAJA",
+    "Date": "2026-07-29",
+    "Open": "905",
+    "High": "0",
+    "Low": "850",
+    "Close": "870",
+    "Volume": "138483600"
+  },
+  {
+    "Symbol": "RALS",
+    "Date": "2026-07-29",
+    "Open": "380",
+    "High": "0",
+    "Low": "374",
+    "Close": "380",
+    "Volume": "531800"
+  },
+  {
+    "Symbol": "RANC",
+    "Date": "2026-07-29",
+    "Open": "520",
+    "High": "0",
+    "Low": "510",
+    "Close": "520",
+    "Volume": "2100"
+  },
+  {
+    "Symbol": "RBMS",
+    "Date": "2026-07-29",
+    "Open": "65",
+    "High": "0",
+    "Low": "61",
+    "Close": "63",
+    "Volume": "15944800"
+  },
+  {
+    "Symbol": "RDTX",
+    "Date": "2026-07-29",
+    "Open": "13800",
+    "High": "0",
+    "Low": "13600",
+    "Close": "13600",
+    "Volume": "1700"
+  },
+  {
+    "Symbol": "RELI",
+    "Date": "2026-07-29",
+    "Open": "484",
+    "High": "0",
+    "Low": "460",
+    "Close": "486",
+    "Volume": "24400"
+  },
+  {
+    "Symbol": "RICY",
+    "Date": "2026-07-29",
+    "Open": "78",
+    "High": "0",
+    "Low": "75",
+    "Close": "77",
+    "Volume": "7650200"
+  },
+  {
+    "Symbol": "RIGS",
+    "Date": "2026-07-29",
+    "Open": "675",
+    "High": "0",
+    "Low": "665",
+    "Close": "685",
+    "Volume": "49500"
+  },
+  {
+    "Symbol": "RIMO",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "500"
+  },
+  {
+    "Symbol": "RODA",
+    "Date": "2026-07-29",
+    "Open": "60",
+    "High": "0",
+    "Low": "57",
+    "Close": "58",
+    "Volume": "4852200"
+  },
+  {
+    "Symbol": "ROTI",
+    "Date": "2026-07-29",
+    "Open": "600",
+    "High": "0",
+    "Low": "585",
+    "Close": "595",
+    "Volume": "612300"
+  },
+  {
+    "Symbol": "RUIS",
+    "Date": "2026-07-29",
+    "Open": "202",
+    "High": "0",
+    "Low": "195",
+    "Close": "197",
+    "Volume": "338600"
+  },
+  {
+    "Symbol": "SAFE",
+    "Date": "2026-07-29",
+    "Open": "376",
+    "High": "0",
+    "Low": "362",
+    "Close": "370",
+    "Volume": "72900"
+  },
+  {
+    "Symbol": "SAME",
+    "Date": "2026-07-29",
+    "Open": "298",
+    "High": "0",
+    "Low": "294",
+    "Close": "296",
+    "Volume": "475500"
+  },
+  {
+    "Symbol": "SCCO",
+    "Date": "2026-07-29",
+    "Open": "2280",
+    "High": "0",
+    "Low": "2260",
+    "Close": "2290",
+    "Volume": "21400"
+  },
+  {
+    "Symbol": "SCMA",
+    "Date": "2026-07-29",
+    "Open": "199",
+    "High": "0",
+    "Low": "192",
+    "Close": "194",
+    "Volume": "48931800"
+  },
+  {
+    "Symbol": "SCPI",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "0",
+    "Close": "0",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "SDMU",
+    "Date": "2026-07-29",
+    "Open": "81",
+    "High": "0",
+    "Low": "75",
+    "Close": "78",
+    "Volume": "6734500"
+  },
+  {
+    "Symbol": "SDPC",
+    "Date": "2026-07-29",
+    "Open": "182",
+    "High": "0",
+    "Low": "178",
+    "Close": "180",
+    "Volume": "6495500"
+  },
+  {
+    "Symbol": "SDRA",
+    "Date": "2026-07-29",
+    "Open": "210",
+    "High": "0",
+    "Low": "206",
+    "Close": "210",
+    "Volume": "237500"
+  },
+  {
+    "Symbol": "SGRO",
+    "Date": "2026-07-29",
+    "Open": "3250",
+    "High": "0",
+    "Low": "3230",
+    "Close": "3250",
+    "Volume": "19800"
+  },
+  {
+    "Symbol": "SHID",
+    "Date": "2026-07-29",
+    "Open": "630",
+    "High": "0",
+    "Low": "590",
+    "Close": "615",
+    "Volume": "4900"
+  },
+  {
+    "Symbol": "SIDO",
+    "Date": "2026-07-29",
+    "Open": "364",
+    "High": "0",
+    "Low": "362",
+    "Close": "364",
+    "Volume": "12647400"
+  },
+  {
+    "Symbol": "SILO",
+    "Date": "2026-07-29",
+    "Open": "2010",
+    "High": "0",
+    "Low": "2000",
+    "Close": "2010",
+    "Volume": "77400"
+  },
+  {
+    "Symbol": "SIMA",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "1000"
+  },
+  {
+    "Symbol": "SIMP",
+    "Date": "2026-07-29",
+    "Open": "580",
+    "High": "0",
+    "Low": "565",
+    "Close": "575",
+    "Volume": "7315900"
+  },
+  {
+    "Symbol": "SIPD",
+    "Date": "2026-07-29",
+    "Open": "685",
+    "High": "0",
+    "Low": "680",
+    "Close": "695",
+    "Volume": "12800"
+  },
+  {
+    "Symbol": "SKBM",
+    "Date": "2026-07-29",
+    "Open": "535",
+    "High": "0",
+    "Low": "515",
+    "Close": "525",
+    "Volume": "270200"
+  },
+  {
+    "Symbol": "SKLT",
+    "Date": "2026-07-29",
+    "Open": "195",
+    "High": "0",
+    "Low": "183",
+    "Close": "190",
+    "Volume": "240000"
+  },
+  {
+    "Symbol": "SKYB",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "51",
+    "Volume": "1399000"
+  },
+  {
+    "Symbol": "SMAR",
+    "Date": "2026-07-29",
+    "Open": "5575",
+    "High": "0",
+    "Low": "5400",
+    "Close": "5425",
+    "Volume": "11600"
+  },
+  {
+    "Symbol": "SMBR",
+    "Date": "2026-07-29",
+    "Open": "162",
+    "High": "0",
+    "Low": "156",
+    "Close": "158",
+    "Volume": "1582100"
+  },
+  {
+    "Symbol": "SMCB",
+    "Date": "2026-07-29",
+    "Open": "750",
+    "High": "0",
+    "Low": "750",
+    "Close": "775",
+    "Volume": "10800"
+  },
+  {
+    "Symbol": "SMDM",
+    "Date": "2026-07-29",
+    "Open": "560",
+    "High": "0",
+    "Low": "560",
+    "Close": "560",
+    "Volume": "54700"
+  },
+  {
+    "Symbol": "SMDR",
+    "Date": "2026-07-29",
+    "Open": "292",
+    "High": "0",
+    "Low": "282",
+    "Close": "286",
+    "Volume": "3298400"
+  },
+  {
+    "Symbol": "SMGR",
+    "Date": "2026-07-29",
+    "Open": "1480",
+    "High": "0",
+    "Low": "1430",
+    "Close": "1455",
+    "Volume": "9991100"
+  },
+  {
+    "Symbol": "SMMA",
+    "Date": "2026-07-29",
+    "Open": "20200",
+    "High": "0",
+    "Low": "20150",
+    "Close": "20200",
+    "Volume": "800"
+  },
+  {
+    "Symbol": "SMMT",
+    "Date": "2026-07-29",
+    "Open": "1815",
+    "High": "0",
+    "Low": "1800",
+    "Close": "1820",
+    "Volume": "9200"
+  },
+  {
+    "Symbol": "SMRA",
+    "Date": "2026-07-29",
+    "Open": "328",
+    "High": "0",
+    "Low": "318",
+    "Close": "318",
+    "Volume": "8065200"
+  },
+  {
+    "Symbol": "SMRU",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "115300"
+  },
+  {
+    "Symbol": "SMSM",
+    "Date": "2026-07-29",
+    "Open": "1740",
+    "High": "0",
+    "Low": "1695",
+    "Close": "1710",
+    "Volume": "1680900"
+  },
+  {
+    "Symbol": "SOCI",
+    "Date": "2026-07-29",
+    "Open": "420",
+    "High": "0",
+    "Low": "402",
+    "Close": "416",
+    "Volume": "5994800"
+  },
+  {
+    "Symbol": "SONA",
+    "Date": "2026-07-29",
+    "Open": "2490",
+    "High": "0",
+    "Low": "2460",
+    "Close": "2470",
+    "Volume": "25400"
+  },
+  {
+    "Symbol": "SPMA",
+    "Date": "2026-07-29",
+    "Open": "170",
+    "High": "0",
+    "Low": "165",
+    "Close": "167",
+    "Volume": "377200"
+  },
+  {
+    "Symbol": "SQMI",
+    "Date": "2026-07-29",
+    "Open": "68",
+    "High": "0",
+    "Low": "63",
+    "Close": "64",
+    "Volume": "14474600"
+  },
+  {
+    "Symbol": "SRAJ",
+    "Date": "2026-07-29",
+    "Open": "11850",
+    "High": "0",
+    "Low": "10850",
+    "Close": "10875",
+    "Volume": "6000"
+  },
+  {
+    "Symbol": "SRIL",
+    "Date": "2026-07-29",
+    "Open": "152",
+    "High": "0",
+    "Low": "145",
+    "Close": "146",
+    "Volume": "65711100"
+  },
+  {
+    "Symbol": "SRSN",
+    "Date": "2026-07-29",
+    "Open": "65",
+    "High": "0",
+    "Low": "62",
+    "Close": "62",
+    "Volume": "34111900"
+  },
+  {
+    "Symbol": "SRTG",
+    "Date": "2026-07-29",
+    "Open": "1735",
+    "High": "0",
+    "Low": "1700",
+    "Close": "1715",
+    "Volume": "2259200"
+  },
+  {
+    "Symbol": "SSIA",
+    "Date": "2026-07-29",
+    "Open": "1605",
+    "High": "0",
+    "Low": "1555",
+    "Close": "1585",
+    "Volume": "12277000"
+  },
+  {
+    "Symbol": "SSMS",
+    "Date": "2026-07-29",
+    "Open": "940",
+    "High": "0",
+    "Low": "930",
+    "Close": "965",
+    "Volume": "11744600"
+  },
+  {
+    "Symbol": "SSTM",
+    "Date": "2026-07-29",
+    "Open": "402",
+    "High": "0",
+    "Low": "382",
+    "Close": "382",
+    "Volume": "167400"
+  },
+  {
+    "Symbol": "STAR",
+    "Date": "2026-07-29",
+    "Open": "272",
+    "High": "0",
+    "Low": "270",
+    "Close": "272",
+    "Volume": "4400"
+  },
+  {
+    "Symbol": "STTP",
+    "Date": "2026-07-29",
+    "Open": "9625",
+    "High": "0",
+    "Low": "9600",
+    "Close": "10000",
+    "Volume": "55200"
+  },
+  {
+    "Symbol": "SUGI",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "0",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "SULI",
+    "Date": "2026-07-29",
+    "Open": "88",
+    "High": "0",
+    "Low": "83",
+    "Close": "86",
+    "Volume": "3369600"
+  },
+  {
+    "Symbol": "SUPR",
+    "Date": "2026-07-29",
+    "Open": "43850",
+    "High": "0",
+    "Low": "43850",
+    "Close": "43850",
+    "Volume": "200"
+  },
+  {
+    "Symbol": "TALF",
+    "Date": "2026-07-29",
+    "Open": "580",
+    "High": "0",
+    "Low": "580",
+    "Close": "580",
+    "Volume": "49500"
+  },
+  {
+    "Symbol": "TARA",
+    "Date": "2026-07-29",
+    "Open": "30",
+    "High": "0",
+    "Low": "30",
+    "Close": "30",
+    "Volume": "663200"
+  },
+  {
+    "Symbol": "TAXI",
+    "Date": "2026-07-29",
+    "Open": "12",
+    "High": "0",
+    "Low": "12",
+    "Close": "12",
+    "Volume": "9868500"
+  },
+  {
+    "Symbol": "TBIG",
+    "Date": "2026-07-29",
+    "Open": "1470",
+    "High": "0",
+    "Low": "1385",
+    "Close": "1390",
+    "Volume": "854500"
+  },
+  {
+    "Symbol": "TBLA",
+    "Date": "2026-07-29",
+    "Open": "640",
+    "High": "0",
+    "Low": "625",
+    "Close": "630",
+    "Volume": "771700"
+  },
+  {
+    "Symbol": "TBMS",
+    "Date": "2026-07-29",
+    "Open": "1190",
+    "High": "0",
+    "Low": "1095",
+    "Close": "1120",
+    "Volume": "97100"
+  },
+  {
+    "Symbol": "TCID",
+    "Date": "2026-07-29",
+    "Open": "2770",
+    "High": "0",
+    "Low": "2670",
+    "Close": "2770",
+    "Volume": "2500"
+  },
+  {
+    "Symbol": "TELE",
+    "Date": "2026-07-29",
+    "Open": "10",
+    "High": "0",
+    "Low": "9",
+    "Close": "9",
+    "Volume": "779300"
+  },
+  {
+    "Symbol": "TFCO",
+    "Date": "2026-07-29",
+    "Open": "725",
+    "High": "0",
+    "Low": "725",
+    "Close": "730",
+    "Volume": "1700"
+  },
+  {
+    "Symbol": "TGKA",
+    "Date": "2026-07-29",
+    "Open": "4850",
+    "High": "0",
+    "Low": "4800",
+    "Close": "4800",
+    "Volume": "33100"
+  },
+  {
+    "Symbol": "TIFA",
+    "Date": "2026-07-29",
+    "Open": "264",
+    "High": "0",
+    "Low": "250",
+    "Close": "262",
+    "Volume": "17000"
+  },
+  {
+    "Symbol": "TINS",
+    "Date": "2026-07-29",
+    "Open": "3500",
+    "High": "0",
+    "Low": "3430",
+    "Close": "3440",
+    "Volume": "39126900"
+  },
+  {
+    "Symbol": "TIRA",
+    "Date": "2026-07-29",
+    "Open": "505",
+    "High": "0",
+    "Low": "488",
+    "Close": "505",
+    "Volume": "20300"
+  },
+  {
+    "Symbol": "TIRT",
+    "Date": "2026-07-29",
+    "Open": "650",
+    "High": "0",
+    "Low": "590",
+    "Close": "590",
+    "Volume": "520000"
+  },
+  {
+    "Symbol": "TKIM",
+    "Date": "2026-07-29",
+    "Open": "6125",
+    "High": "0",
+    "Low": "5975",
+    "Close": "6050",
+    "Volume": "1769900"
+  },
+  {
+    "Symbol": "TLKM",
+    "Date": "2026-07-29",
+    "Open": "2560",
+    "High": "0",
+    "Low": "2540",
+    "Close": "2600",
+    "Volume": "37845500"
+  },
+  {
+    "Symbol": "TMAS",
+    "Date": "2026-07-29",
+    "Open": "123",
+    "High": "0",
+    "Low": "120",
+    "Close": "120",
+    "Volume": "6071500"
+  },
+  {
+    "Symbol": "TMPO",
+    "Date": "2026-07-29",
+    "Open": "106",
+    "High": "0",
+    "Low": "104",
+    "Close": "104",
+    "Volume": "6094700"
+  },
+  {
+    "Symbol": "TOBA",
+    "Date": "2026-07-29",
+    "Open": "460",
+    "High": "0",
+    "Low": "438",
+    "Close": "448",
+    "Volume": "6218300"
+  },
+  {
+    "Symbol": "TOTL",
+    "Date": "2026-07-29",
+    "Open": "1070",
+    "High": "0",
+    "Low": "1060",
+    "Close": "1065",
+    "Volume": "833800"
+  },
+  {
+    "Symbol": "TOTO",
+    "Date": "2026-07-29",
+    "Open": "244",
+    "High": "0",
+    "Low": "240",
+    "Close": "240",
+    "Volume": "140100"
+  },
+  {
+    "Symbol": "TOWR",
+    "Date": "2026-07-29",
+    "Open": "402",
+    "High": "0",
+    "Low": "396",
+    "Close": "398",
+    "Volume": "20683200"
+  },
+  {
+    "Symbol": "TPIA",
+    "Date": "2026-07-29",
+    "Open": "2090",
+    "High": "0",
+    "Low": "2030",
+    "Close": "2160",
+    "Volume": "465057900"
+  },
+  {
+    "Symbol": "TPMA",
+    "Date": "2026-07-29",
+    "Open": "442",
+    "High": "0",
+    "Low": "440",
+    "Close": "442",
+    "Volume": "380300"
+  },
+  {
+    "Symbol": "TRAM",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "100800"
+  },
+  {
+    "Symbol": "TRIL",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "0",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "TRIM",
+    "Date": "2026-07-29",
+    "Open": "560",
+    "High": "0",
+    "Low": "545",
+    "Close": "550",
+    "Volume": "127300"
+  },
+  {
+    "Symbol": "TRIO",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "0",
+    "Close": "426",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "TRIS",
+    "Date": "2026-07-29",
+    "Open": "167",
+    "High": "0",
+    "Low": "165",
+    "Close": "165",
+    "Volume": "184100"
+  },
+  {
+    "Symbol": "TRST",
+    "Date": "2026-07-29",
+    "Open": "460",
+    "High": "0",
+    "Low": "460",
+    "Close": "464",
+    "Volume": "2700"
+  },
+  {
+    "Symbol": "TRUS",
+    "Date": "2026-07-29",
+    "Open": "422",
+    "High": "0",
+    "Low": "410",
+    "Close": "410",
+    "Volume": "28300"
+  },
+  {
+    "Symbol": "TSPC",
+    "Date": "2026-07-29",
+    "Open": "2710",
+    "High": "0",
+    "Low": "2700",
+    "Close": "2750",
+    "Volume": "687900"
+  },
+  {
+    "Symbol": "ULTJ",
+    "Date": "2026-07-29",
+    "Open": "1350",
+    "High": "0",
+    "Low": "1350",
+    "Close": "1365",
+    "Volume": "478300"
+  },
+  {
+    "Symbol": "UNIC",
+    "Date": "2026-07-29",
+    "Open": "12800",
+    "High": "0",
+    "Low": "12600",
+    "Close": "12775",
+    "Volume": "3100"
+  },
+  {
+    "Symbol": "UNIT",
+    "Date": "2026-07-29",
+    "Open": "318",
+    "High": "0",
+    "Low": "300",
+    "Close": "316",
+    "Volume": "10100"
+  },
+  {
+    "Symbol": "UNSP",
+    "Date": "2026-07-29",
+    "Open": "187",
+    "High": "0",
+    "Low": "187",
+    "Close": "206",
+    "Volume": "8122200"
+  },
+  {
+    "Symbol": "UNTR",
+    "Date": "2026-07-29",
+    "Open": "25000",
+    "High": "0",
+    "Low": "24525",
+    "Close": "24550",
+    "Volume": "3113500"
+  },
+  {
+    "Symbol": "UNVR",
+    "Date": "2026-07-29",
+    "Open": "1705",
+    "High": "0",
+    "Low": "1685",
+    "Close": "1695",
+    "Volume": "8079200"
+  },
+  {
+    "Symbol": "VICO",
+    "Date": "2026-07-29",
+    "Open": "142",
+    "High": "0",
+    "Low": "138",
+    "Close": "138",
+    "Volume": "277400"
+  },
+  {
+    "Symbol": "VINS",
+    "Date": "2026-07-29",
+    "Open": "137",
+    "High": "0",
+    "Low": "135",
+    "Close": "140",
+    "Volume": "94200"
+  },
+  {
+    "Symbol": "VIVA",
+    "Date": "2026-07-29",
+    "Open": "35",
+    "High": "0",
+    "Low": "35",
+    "Close": "37",
+    "Volume": "6529100"
+  },
+  {
+    "Symbol": "VOKS",
+    "Date": "2026-07-29",
+    "Open": "202",
+    "High": "0",
+    "Low": "199",
+    "Close": "206",
+    "Volume": "330800"
+  },
+  {
+    "Symbol": "VRNA",
+    "Date": "2026-07-29",
+    "Open": "76",
+    "High": "0",
+    "Low": "75",
+    "Close": "77",
+    "Volume": "83400"
+  },
+  {
+    "Symbol": "WAPO",
+    "Date": "2026-07-29",
+    "Open": "124",
+    "High": "0",
+    "Low": "119",
+    "Close": "120",
+    "Volume": "308800"
+  },
+  {
+    "Symbol": "WEHA",
+    "Date": "2026-07-29",
+    "Open": "104",
+    "High": "0",
+    "Low": "99",
+    "Close": "101",
+    "Volume": "4056600"
+  },
+  {
+    "Symbol": "WICO",
+    "Date": "2026-07-29",
+    "Open": "123",
+    "High": "0",
+    "Low": "123",
+    "Close": "123",
+    "Volume": "200"
+  },
+  {
+    "Symbol": "WIIM",
+    "Date": "2026-07-29",
+    "Open": "1655",
+    "High": "0",
+    "Low": "1620",
+    "Close": "1650",
+    "Volume": "1073400"
+  },
+  {
+    "Symbol": "WIKA",
+    "Date": "2026-07-29",
+    "Open": "199",
+    "High": "0",
+    "Low": "199",
+    "Close": "204",
+    "Volume": "19976800"
+  },
+  {
+    "Symbol": "WINS",
+    "Date": "2026-07-29",
+    "Open": "520",
+    "High": "0",
+    "Low": "510",
+    "Close": "525",
+    "Volume": "848400"
+  },
+  {
+    "Symbol": "WOMF",
+    "Date": "2026-07-29",
+    "Open": "254",
+    "High": "0",
+    "Low": "246",
+    "Close": "252",
+    "Volume": "20900"
+  },
+  {
+    "Symbol": "WSKT",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "202",
+    "Close": "202",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "WTON",
+    "Date": "2026-07-29",
+    "Open": "77",
+    "High": "0",
+    "Low": "75",
+    "Close": "76",
+    "Volume": "675500"
+  },
+  {
+    "Symbol": "YPAS",
+    "Date": "2026-07-29",
+    "Open": "575",
+    "High": "0",
+    "Low": "555",
+    "Close": "575",
+    "Volume": "13400"
+  },
+  {
+    "Symbol": "YULE",
+    "Date": "2026-07-29",
+    "Open": "3530",
+    "High": "0",
+    "Low": "3370",
+    "Close": "3370",
+    "Volume": "3400"
+  },
+  {
+    "Symbol": "ZBRA",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "3100"
+  },
+  {
+    "Symbol": "SHIP",
+    "Date": "2026-07-29",
+    "Open": "1820",
+    "High": "0",
+    "Low": "1755",
+    "Close": "1840",
+    "Volume": "7700"
+  },
+  {
+    "Symbol": "CASA",
+    "Date": "2026-07-29",
+    "Open": "1800",
+    "High": "0",
+    "Low": "1800",
+    "Close": "1805",
+    "Volume": "1800"
+  },
+  {
+    "Symbol": "DAYA",
+    "Date": "2026-07-29",
+    "Open": "920",
+    "High": "0",
+    "Low": "920",
+    "Close": "990",
+    "Volume": "20200"
+  },
+  {
+    "Symbol": "DPUM",
+    "Date": "2026-07-29",
+    "Open": "96",
+    "High": "0",
+    "Low": "93",
+    "Close": "95",
+    "Volume": "5445400"
+  },
+  {
+    "Symbol": "IDPR",
+    "Date": "2026-07-29",
+    "Open": "292",
+    "High": "0",
+    "Low": "278",
+    "Close": "284",
+    "Volume": "424000"
+  },
+  {
+    "Symbol": "JGLE",
+    "Date": "2026-07-29",
+    "Open": "63",
+    "High": "0",
+    "Low": "58",
+    "Close": "60",
+    "Volume": "582906700"
+  },
+  {
+    "Symbol": "KINO",
+    "Date": "2026-07-29",
+    "Open": "1180",
+    "High": "0",
+    "Low": "1175",
+    "Close": "1180",
+    "Volume": "2200"
+  },
+  {
+    "Symbol": "MARI",
+    "Date": "2026-07-29",
+    "Open": "23",
+    "High": "0",
+    "Low": "23",
+    "Close": "23",
+    "Volume": "565900"
+  },
+  {
+    "Symbol": "MKNT",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "1",
+    "Close": "1",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "MTRA",
+    "Date": "2026-07-29",
+    "Open": "244",
+    "High": "0",
+    "Low": "244",
+    "Close": "244",
+    "Volume": "21000"
+  },
+  {
+    "Symbol": "OASA",
+    "Date": "2026-07-29",
+    "Open": "332",
+    "High": "0",
+    "Low": "310",
+    "Close": "316",
+    "Volume": "21551900"
+  },
+  {
+    "Symbol": "POWR",
+    "Date": "2026-07-29",
+    "Open": "725",
+    "High": "0",
+    "Low": "715",
+    "Close": "715",
+    "Volume": "1718800"
+  },
+  {
+    "Symbol": "INCF",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "66300"
+  },
+  {
+    "Symbol": "WSBP",
+    "Date": "2026-07-29",
+    "Open": "13",
+    "High": "0",
+    "Low": "13",
+    "Close": "14",
+    "Volume": "20352300"
+  },
+  {
+    "Symbol": "PBSA",
+    "Date": "2026-07-29",
+    "Open": "760",
+    "High": "0",
+    "Low": "725",
+    "Close": "735",
+    "Volume": "491900"
+  },
+  {
+    "Symbol": "PRDA",
+    "Date": "2026-07-29",
+    "Open": "2350",
+    "High": "0",
+    "Low": "2330",
+    "Close": "2340",
+    "Volume": "283600"
+  },
+  {
+    "Symbol": "BOGA",
+    "Date": "2026-07-29",
+    "Open": "1505",
+    "High": "0",
+    "Low": "1500",
+    "Close": "1500",
+    "Volume": "1600"
+  },
+  {
+    "Symbol": "BRIS",
+    "Date": "2026-07-29",
+    "Open": "1795",
+    "High": "0",
+    "Low": "1755",
+    "Close": "1755",
+    "Volume": "10094100"
+  },
+  {
+    "Symbol": "PORT",
+    "Date": "2026-07-29",
+    "Open": "875",
+    "High": "0",
+    "Low": "875",
+    "Close": "875",
+    "Volume": "1100"
+  },
+  {
+    "Symbol": "CARS",
+    "Date": "2026-07-29",
+    "Open": "89",
+    "High": "0",
+    "Low": "87",
+    "Close": "88",
+    "Volume": "2192800"
+  },
+  {
+    "Symbol": "MINA",
+    "Date": "2026-07-29",
+    "Open": "272",
+    "High": "0",
+    "Low": "252",
+    "Close": "264",
+    "Volume": "51673300"
+  },
+  {
+    "Symbol": "CLEO",
+    "Date": "2026-07-29",
+    "Open": "376",
+    "High": "0",
+    "Low": "374",
+    "Close": "376",
+    "Volume": "5421800"
+  },
+  {
+    "Symbol": "TAMU",
+    "Date": "2026-07-29",
+    "Open": "21",
+    "High": "0",
+    "Low": "20",
+    "Close": "20",
+    "Volume": "3061400"
+  },
+  {
+    "Symbol": "CSIS",
+    "Date": "2026-07-29",
+    "Open": "175",
+    "High": "0",
+    "Low": "173",
+    "Close": "177",
+    "Volume": "2359500"
+  },
+  {
+    "Symbol": "TGRA",
+    "Date": "2026-07-29",
+    "Open": "31",
+    "High": "0",
+    "Low": "27",
+    "Close": "27",
+    "Volume": "84600"
+  },
+  {
+    "Symbol": "FIRE",
+    "Date": "2026-07-29",
+    "Open": "109",
+    "High": "0",
+    "Low": "104",
+    "Close": "105",
+    "Volume": "2267900"
+  },
+  {
+    "Symbol": "TOPS",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "1",
+    "Close": "1",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "KMTR",
+    "Date": "2026-07-29",
+    "Open": "246",
+    "High": "0",
+    "Low": "228",
+    "Close": "236",
+    "Volume": "701400"
+  },
+  {
+    "Symbol": "ARMY",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "38700"
+  },
+  {
+    "Symbol": "MAPB",
+    "Date": "2026-07-29",
+    "Open": "1195",
+    "High": "0",
+    "Low": "1175",
+    "Close": "1175",
+    "Volume": "400"
+  },
+  {
+    "Symbol": "WOOD",
+    "Date": "2026-07-29",
+    "Open": "234",
+    "High": "0",
+    "Low": "220",
+    "Close": "224",
+    "Volume": "2440300"
+  },
+  {
+    "Symbol": "HRTA",
+    "Date": "2026-07-29",
+    "Open": "1895",
+    "High": "0",
+    "Low": "1830",
+    "Close": "1865",
+    "Volume": "6461100"
+  },
+  {
+    "Symbol": "MABA",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "100"
+  },
+  {
+    "Symbol": "HOKI",
+    "Date": "2026-07-29",
+    "Open": "57",
+    "High": "0",
+    "Low": "54",
+    "Close": "54",
+    "Volume": "42266600"
+  },
+  {
+    "Symbol": "MPOW",
+    "Date": "2026-07-29",
+    "Open": "106",
+    "High": "0",
+    "Low": "101",
+    "Close": "102",
+    "Volume": "2298800"
+  },
+  {
+    "Symbol": "MARK",
+    "Date": "2026-07-29",
+    "Open": "965",
+    "High": "0",
+    "Low": "950",
+    "Close": "975",
+    "Volume": "16332500"
+  },
+  {
+    "Symbol": "NASA",
+    "Date": "2026-07-29",
+    "Open": "30",
+    "High": "0",
+    "Low": "29",
+    "Close": "29",
+    "Volume": "279200"
+  },
+  {
+    "Symbol": "MDKI",
+    "Date": "2026-07-29",
+    "Open": "182",
+    "High": "0",
+    "Low": "178",
+    "Close": "179",
+    "Volume": "306400"
+  },
+  {
+    "Symbol": "BELL",
+    "Date": "2026-07-29",
+    "Open": "114",
+    "High": "0",
+    "Low": "105",
+    "Close": "107",
+    "Volume": "16809700"
+  },
+  {
+    "Symbol": "KIOS",
+    "Date": "2026-07-29",
+    "Open": "94",
+    "High": "0",
+    "Low": "91",
+    "Close": "94",
+    "Volume": "11518200"
+  },
+  {
+    "Symbol": "GMFI",
+    "Date": "2026-07-29",
+    "Open": "55",
+    "High": "0",
+    "Low": "54",
+    "Close": "55",
+    "Volume": "51505600"
+  },
+  {
+    "Symbol": "MTWI",
+    "Date": "2026-07-29",
+    "Open": "272",
+    "High": "0",
+    "Low": "256",
+    "Close": "270",
+    "Volume": "726500"
+  },
+  {
+    "Symbol": "ZINC",
+    "Date": "2026-07-29",
+    "Open": "28",
+    "High": "0",
+    "Low": "28",
+    "Close": "30",
+    "Volume": "5269100"
+  },
+  {
+    "Symbol": "MCAS",
+    "Date": "2026-07-29",
+    "Open": "324",
+    "High": "0",
+    "Low": "276",
+    "Close": "276",
+    "Volume": "12764500"
+  },
+  {
+    "Symbol": "PPRE",
+    "Date": "2026-07-29",
+    "Open": "105",
+    "High": "0",
+    "Low": "96",
+    "Close": "101",
+    "Volume": "27166000"
+  },
+  {
+    "Symbol": "WEGE",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "209100"
+  },
+  {
+    "Symbol": "PSSI",
+    "Date": "2026-07-29",
+    "Open": "312",
+    "High": "0",
+    "Low": "308",
+    "Close": "310",
+    "Volume": "308500"
+  },
+  {
+    "Symbol": "MORA",
+    "Date": "2026-07-29",
+    "Open": "6400",
+    "High": "0",
+    "Low": "5900",
+    "Close": "6175",
+    "Volume": "289200"
+  },
+  {
+    "Symbol": "DWGL",
+    "Date": "2026-07-29",
+    "Open": "278",
+    "High": "0",
+    "Low": "252",
+    "Close": "342",
+    "Volume": "56447900"
+  },
+  {
+    "Symbol": "PBID",
+    "Date": "2026-07-29",
+    "Open": "530",
+    "High": "0",
+    "Low": "525",
+    "Close": "530",
+    "Volume": "4187200"
+  },
+  {
+    "Symbol": "JMAS",
+    "Date": "2026-07-29",
+    "Open": "228",
+    "High": "0",
+    "Low": "228",
+    "Close": "228",
+    "Volume": "164700"
+  },
+  {
+    "Symbol": "CAMP",
+    "Date": "2026-07-29",
+    "Open": "169",
+    "High": "0",
+    "Low": "166",
+    "Close": "168",
+    "Volume": "134800"
+  },
+  {
+    "Symbol": "IPCM",
+    "Date": "2026-07-29",
+    "Open": "318",
+    "High": "0",
+    "Low": "308",
+    "Close": "310",
+    "Volume": "1331700"
+  },
+  {
+    "Symbol": "PCAR",
+    "Date": "2026-07-29",
+    "Open": "38",
+    "High": "0",
+    "Low": "38",
+    "Close": "38",
+    "Volume": "192600"
+  },
+  {
+    "Symbol": "LCKM",
+    "Date": "2026-07-29",
+    "Open": "110",
+    "High": "0",
+    "Low": "106",
+    "Close": "107",
+    "Volume": "5440300"
+  },
+  {
+    "Symbol": "BOSS",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "HELI",
+    "Date": "2026-07-29",
+    "Open": "195",
+    "High": "0",
+    "Low": "186",
+    "Close": "186",
+    "Volume": "1143600"
+  },
+  {
+    "Symbol": "JSKY",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "52",
+    "Close": "52",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "INPS",
+    "Date": "2026-07-29",
+    "Open": "665",
+    "High": "0",
+    "Low": "635",
+    "Close": "635",
+    "Volume": "31300"
+  },
+  {
+    "Symbol": "GHON",
+    "Date": "2026-07-29",
+    "Open": "1660",
+    "High": "0",
+    "Low": "1595",
+    "Close": "1605",
+    "Volume": "16300"
+  },
+  {
+    "Symbol": "TDPM",
+    "Date": "2026-07-29",
+    "Open": "121",
+    "High": "0",
+    "Low": "118",
+    "Close": "119",
+    "Volume": "2543500"
+  },
+  {
+    "Symbol": "DFAM",
+    "Date": "2026-07-29",
+    "Open": "84",
+    "High": "0",
+    "Low": "72",
+    "Close": "79",
+    "Volume": "24428900"
+  },
+  {
+    "Symbol": "NICK",
+    "Date": "2026-07-29",
+    "Open": "1095",
+    "High": "0",
+    "Low": "1015",
+    "Close": "1015",
+    "Volume": "10100"
+  },
+  {
+    "Symbol": "BTPS",
+    "Date": "2026-07-29",
+    "Open": "980",
+    "High": "0",
+    "Low": "965",
+    "Close": "975",
+    "Volume": "1568200"
+  },
+  {
+    "Symbol": "SPTO",
+    "Date": "2026-07-29",
+    "Open": "595",
+    "High": "0",
+    "Low": "590",
+    "Close": "590",
+    "Volume": "311900"
+  },
+  {
+    "Symbol": "PRIM",
+    "Date": "2026-07-29",
+    "Open": "102",
+    "High": "0",
+    "Low": "101",
+    "Close": "102",
+    "Volume": "5477100"
+  },
+  {
+    "Symbol": "HEAL",
+    "Date": "2026-07-29",
+    "Open": "770",
+    "High": "0",
+    "Low": "770",
+    "Close": "805",
+    "Volume": "16231700"
+  },
+  {
+    "Symbol": "TRUK",
+    "Date": "2026-07-29",
+    "Open": "420",
+    "High": "0",
+    "Low": "410",
+    "Close": "418",
+    "Volume": "595100"
+  },
+  {
+    "Symbol": "PZZA",
+    "Date": "2026-07-29",
+    "Open": "185",
+    "High": "0",
+    "Low": "181",
+    "Close": "185",
+    "Volume": "69900"
+  },
+  {
+    "Symbol": "TUGU",
+    "Date": "2026-07-29",
+    "Open": "1190",
+    "High": "0",
+    "Low": "1190",
+    "Close": "1195",
+    "Volume": "245400"
+  },
+  {
+    "Symbol": "MSIN",
+    "Date": "2026-07-29",
+    "Open": "402",
+    "High": "0",
+    "Low": "386",
+    "Close": "394",
+    "Volume": "39183600"
+  },
+  {
+    "Symbol": "SWAT",
+    "Date": "2026-07-29",
+    "Open": "16",
+    "High": "0",
+    "Low": "16",
+    "Close": "16",
+    "Volume": "204000"
+  },
+  {
+    "Symbol": "TNCA",
+    "Date": "2026-07-29",
+    "Open": "163",
+    "High": "0",
+    "Low": "160",
+    "Close": "166",
+    "Volume": "19202900"
+  },
+  {
+    "Symbol": "MAPA",
+    "Date": "2026-07-29",
+    "Open": "600",
+    "High": "0",
+    "Low": "590",
+    "Close": "595",
+    "Volume": "4192300"
+  },
+  {
+    "Symbol": "TCPI",
+    "Date": "2026-07-29",
+    "Open": "5300",
+    "High": "0",
+    "Low": "4970",
+    "Close": "5100",
+    "Volume": "2317200"
+  },
+  {
+    "Symbol": "IPCC",
+    "Date": "2026-07-29",
+    "Open": "1145",
+    "High": "0",
+    "Low": "1140",
+    "Close": "1140",
+    "Volume": "521000"
+  },
+  {
+    "Symbol": "RISE",
+    "Date": "2026-07-29",
+    "Open": "1000",
+    "High": "0",
+    "Low": "945",
+    "Close": "955",
+    "Volume": "701300"
+  },
+  {
+    "Symbol": "BPTR",
+    "Date": "2026-07-29",
+    "Open": "74",
+    "High": "0",
+    "Low": "72",
+    "Close": "73",
+    "Volume": "1634000"
+  },
+  {
+    "Symbol": "POLL",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "112",
+    "Close": "112",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "NFCX",
+    "Date": "2026-07-29",
+    "Open": "1500",
+    "High": "0",
+    "Low": "1475",
+    "Close": "1480",
+    "Volume": "27700"
+  },
+  {
+    "Symbol": "MGRO",
+    "Date": "2026-07-29",
+    "Open": "685",
+    "High": "0",
+    "Low": "670",
+    "Close": "670",
+    "Volume": "3448900"
+  },
+  {
+    "Symbol": "NUSA",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "4800"
+  },
+  {
+    "Symbol": "FILM",
+    "Date": "2026-07-29",
+    "Open": "1005",
+    "High": "0",
+    "Low": "975",
+    "Close": "1045",
+    "Volume": "9800300"
+  },
+  {
+    "Symbol": "ANDI",
+    "Date": "2026-07-29",
+    "Open": "17",
+    "High": "0",
+    "Low": "16",
+    "Close": "17",
+    "Volume": "3467900"
+  },
+  {
+    "Symbol": "LAND",
+    "Date": "2026-07-29",
+    "Open": "73",
+    "High": "0",
+    "Low": "68",
+    "Close": "71",
+    "Volume": "22257900"
+  },
+  {
+    "Symbol": "MOLI",
+    "Date": "2026-07-29",
+    "Open": "248",
+    "High": "0",
+    "Low": "242",
+    "Close": "242",
+    "Volume": "759200"
+  },
+  {
+    "Symbol": "PANI",
+    "Date": "2026-07-29",
+    "Open": "6000",
+    "High": "0",
+    "Low": "5800",
+    "Close": "5900",
+    "Volume": "3294600"
+  },
+  {
+    "Symbol": "DIGI",
+    "Date": "2026-07-29",
+    "Open": "29",
+    "High": "0",
+    "Low": "29",
+    "Close": "29",
+    "Volume": "67900"
+  },
+  {
+    "Symbol": "CITY",
+    "Date": "2026-07-29",
+    "Open": "169",
+    "High": "0",
+    "Low": "165",
+    "Close": "167",
+    "Volume": "576700"
+  },
+  {
+    "Symbol": "SAPX",
+    "Date": "2026-07-29",
+    "Open": "212",
+    "High": "0",
+    "Low": "208",
+    "Close": "218",
+    "Volume": "3990800"
+  },
+  {
+    "Symbol": "SURE",
+    "Date": "2026-07-29",
+    "Open": "2710",
+    "High": "0",
+    "Low": "2710",
+    "Close": "2790",
+    "Volume": "1000"
+  },
+  {
+    "Symbol": "HKMU",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "MPRO",
+    "Date": "2026-07-29",
+    "Open": "12250",
+    "High": "0",
+    "Low": "10525",
+    "Close": "10550",
+    "Volume": "9700"
+  },
+  {
+    "Symbol": "DUCK",
+    "Date": "2026-07-29",
+    "Open": "182",
+    "High": "0",
+    "Low": "173",
+    "Close": "176",
+    "Volume": "31739700"
+  },
+  {
+    "Symbol": "GOOD",
+    "Date": "2026-07-29",
+    "Open": "292",
+    "High": "0",
+    "Low": "290",
+    "Close": "294",
+    "Volume": "67500"
+  },
+  {
+    "Symbol": "SKRN",
+    "Date": "2026-07-29",
+    "Open": "412",
+    "High": "0",
+    "Low": "390",
+    "Close": "398",
+    "Volume": "258000"
+  },
+  {
+    "Symbol": "YELO",
+    "Date": "2026-07-29",
+    "Open": "77",
+    "High": "0",
+    "Low": "75",
+    "Close": "78",
+    "Volume": "34301100"
+  },
+  {
+    "Symbol": "CAKK",
+    "Date": "2026-07-29",
+    "Open": "134",
+    "High": "0",
+    "Low": "130",
+    "Close": "130",
+    "Volume": "159000"
+  },
+  {
+    "Symbol": "SATU",
+    "Date": "2026-07-29",
+    "Open": "264",
+    "High": "0",
+    "Low": "258",
+    "Close": "258",
+    "Volume": "260000"
+  },
+  {
+    "Symbol": "SOSS",
+    "Date": "2026-07-29",
+    "Open": "870",
+    "High": "0",
+    "Low": "870",
+    "Close": "870",
+    "Volume": "200"
+  },
+  {
+    "Symbol": "DEAL",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "6",
+    "Close": "6",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "POLA",
+    "Date": "2026-07-29",
+    "Open": "57",
+    "High": "0",
+    "Low": "54",
+    "Close": "55",
+    "Volume": "3561300"
+  },
+  {
+    "Symbol": "DIVA",
+    "Date": "2026-07-29",
+    "Open": "125",
+    "High": "0",
+    "Low": "119",
+    "Close": "121",
+    "Volume": "14572300"
+  },
+  {
+    "Symbol": "LUCK",
+    "Date": "2026-07-29",
+    "Open": "112",
+    "High": "0",
+    "Low": "99",
+    "Close": "106",
+    "Volume": "4050600"
+  },
+  {
+    "Symbol": "URBN",
+    "Date": "2026-07-29",
+    "Open": "214",
+    "High": "0",
+    "Low": "202",
+    "Close": "202",
+    "Volume": "136300"
+  },
+  {
+    "Symbol": "SOTS",
+    "Date": "2026-07-29",
+    "Open": "595",
+    "High": "0",
+    "Low": "580",
+    "Close": "585",
+    "Volume": "37800"
+  },
+  {
+    "Symbol": "ZONE",
+    "Date": "2026-07-29",
+    "Open": "900",
+    "High": "0",
+    "Low": "765",
+    "Close": "790",
+    "Volume": "1737600"
+  },
+  {
+    "Symbol": "PEHA",
+    "Date": "2026-07-29",
+    "Open": "266",
+    "High": "0",
+    "Low": "254",
+    "Close": "258",
+    "Volume": "124900"
+  },
+  {
+    "Symbol": "FOOD",
+    "Date": "2026-07-29",
+    "Open": "180",
+    "High": "0",
+    "Low": "175",
+    "Close": "176",
+    "Volume": "2900"
+  },
+  {
+    "Symbol": "BEEF",
+    "Date": "2026-07-29",
+    "Open": "360",
+    "High": "0",
+    "Low": "354",
+    "Close": "370",
+    "Volume": "20549500"
+  },
+  {
+    "Symbol": "POLI",
+    "Date": "2026-07-29",
+    "Open": "720",
+    "High": "0",
+    "Low": "685",
+    "Close": "690",
+    "Volume": "2800"
+  },
+  {
+    "Symbol": "CLAY",
+    "Date": "2026-07-29",
+    "Open": "2300",
+    "High": "0",
+    "Low": "2210",
+    "Close": "2320",
+    "Volume": "37100"
+  },
+  {
+    "Symbol": "NATO",
+    "Date": "2026-07-29",
+    "Open": "680",
+    "High": "0",
+    "Low": "610",
+    "Close": "620",
+    "Volume": "98800"
+  },
+  {
+    "Symbol": "JAYA",
+    "Date": "2026-07-29",
+    "Open": "128",
+    "High": "0",
+    "Low": "122",
+    "Close": "125",
+    "Volume": "972900"
+  },
+  {
+    "Symbol": "COCO",
+    "Date": "2026-07-29",
+    "Open": "112",
+    "High": "0",
+    "Low": "103",
+    "Close": "106",
+    "Volume": "381604000"
+  },
+  {
+    "Symbol": "MTPS",
+    "Date": "2026-07-29",
+    "Open": "89",
+    "High": "0",
+    "Low": "81",
+    "Close": "81",
+    "Volume": "1710800"
+  },
+  {
+    "Symbol": "CPRI",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "HRME",
+    "Date": "2026-07-29",
+    "Open": "42",
+    "High": "0",
+    "Low": "40",
+    "Close": "41",
+    "Volume": "3399200"
+  },
+  {
+    "Symbol": "POSA",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "105700"
+  },
+  {
+    "Symbol": "JAST",
+    "Date": "2026-07-29",
+    "Open": "84",
+    "High": "0",
+    "Low": "81",
+    "Close": "82",
+    "Volume": "2895500"
+  },
+  {
+    "Symbol": "FITT",
+    "Date": "2026-07-29",
+    "Open": "360",
+    "High": "0",
+    "Low": "344",
+    "Close": "350",
+    "Volume": "127200"
+  },
+  {
+    "Symbol": "BOLA",
+    "Date": "2026-07-29",
+    "Open": "164",
+    "High": "0",
+    "Low": "158",
+    "Close": "161",
+    "Volume": "942000"
+  },
+  {
+    "Symbol": "CCSI",
+    "Date": "2026-07-29",
+    "Open": "250",
+    "High": "0",
+    "Low": "246",
+    "Close": "248",
+    "Volume": "3200"
+  },
+  {
+    "Symbol": "SFAN",
+    "Date": "2026-07-29",
+    "Open": "1955",
+    "High": "0",
+    "Low": "1950",
+    "Close": "1950",
+    "Volume": "27600"
+  },
+  {
+    "Symbol": "POLU",
+    "Date": "2026-07-29",
+    "Open": "12575",
+    "High": "0",
+    "Low": "11875",
+    "Close": "12100",
+    "Volume": "1800"
+  },
+  {
+    "Symbol": "KJEN",
+    "Date": "2026-07-29",
+    "Open": "127",
+    "High": "0",
+    "Low": "122",
+    "Close": "126",
+    "Volume": "25359900"
+  },
+  {
+    "Symbol": "KAYU",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "18",
+    "Close": "18",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "ITIC",
+    "Date": "2026-07-29",
+    "Open": "220",
+    "High": "0",
+    "Low": "216",
+    "Close": "220",
+    "Volume": "915000"
+  },
+  {
+    "Symbol": "PAMG",
+    "Date": "2026-07-29",
+    "Open": "57",
+    "High": "0",
+    "Low": "55",
+    "Close": "57",
+    "Volume": "21048200"
+  },
+  {
+    "Symbol": "IPTV",
+    "Date": "2026-07-29",
+    "Open": "32",
+    "High": "0",
+    "Low": "30",
+    "Close": "30",
+    "Volume": "1141200"
+  },
+  {
+    "Symbol": "BLUE",
+    "Date": "2026-07-29",
+    "Open": "2870",
+    "High": "0",
+    "Low": "2800",
+    "Close": "2820",
+    "Volume": "119400"
+  },
+  {
+    "Symbol": "ENVY",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "2790200"
+  },
+  {
+    "Symbol": "EAST",
+    "Date": "2026-07-29",
+    "Open": "90",
+    "High": "0",
+    "Low": "89",
+    "Close": "90",
+    "Volume": "413500"
+  },
+  {
+    "Symbol": "LIFE",
+    "Date": "2026-07-29",
+    "Open": "5700",
+    "High": "0",
+    "Low": "5700",
+    "Close": "5775",
+    "Volume": "3500"
+  },
+  {
+    "Symbol": "FUJI",
+    "Date": "2026-07-29",
+    "Open": "206",
+    "High": "0",
+    "Low": "199",
+    "Close": "200",
+    "Volume": "740600"
+  },
+  {
+    "Symbol": "KOTA",
+    "Date": "2026-07-29",
+    "Open": "129",
+    "High": "0",
+    "Low": "121",
+    "Close": "123",
+    "Volume": "1071485300"
+  },
+  {
+    "Symbol": "INOV",
+    "Date": "2026-07-29",
+    "Open": "133",
+    "High": "0",
+    "Low": "127",
+    "Close": "129",
+    "Volume": "3100800"
+  },
+  {
+    "Symbol": "ARKA",
+    "Date": "2026-07-29",
+    "Open": "23",
+    "High": "0",
+    "Low": "22",
+    "Close": "22",
+    "Volume": "1600300"
+  },
+  {
+    "Symbol": "SMKL",
+    "Date": "2026-07-29",
+    "Open": "145",
+    "High": "0",
+    "Low": "142",
+    "Close": "143",
+    "Volume": "283400"
+  },
+  {
+    "Symbol": "HDIT",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "3049700"
+  },
+  {
+    "Symbol": "KEEN",
+    "Date": "2026-07-29",
+    "Open": "845",
+    "High": "0",
+    "Low": "820",
+    "Close": "830",
+    "Volume": "6837200"
+  },
+  {
+    "Symbol": "BAPI",
+    "Date": "2026-07-29",
+    "Open": "17",
+    "High": "0",
+    "Low": "17",
+    "Close": "19",
+    "Volume": "58368000"
+  },
+  {
+    "Symbol": "TFAS",
+    "Date": "2026-07-29",
+    "Open": "206",
+    "High": "0",
+    "Low": "195",
+    "Close": "196",
+    "Volume": "11837500"
+  },
+  {
+    "Symbol": "GGRP",
+    "Date": "2026-07-29",
+    "Open": "294",
+    "High": "0",
+    "Low": "292",
+    "Close": "296",
+    "Volume": "254800"
+  },
+  {
+    "Symbol": "OPMS",
+    "Date": "2026-07-29",
+    "Open": "107",
+    "High": "0",
+    "Low": "100",
+    "Close": "105",
+    "Volume": "120380600"
+  },
+  {
+    "Symbol": "NZIA",
+    "Date": "2026-07-29",
+    "Open": "143",
+    "High": "0",
+    "Low": "131",
+    "Close": "136",
+    "Volume": "4405700"
+  },
+  {
+    "Symbol": "SLIS",
+    "Date": "2026-07-29",
+    "Open": "62",
+    "High": "0",
+    "Low": "60",
+    "Close": "61",
+    "Volume": "11364300"
+  },
+  {
+    "Symbol": "PURE",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "51",
+    "Close": "51",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "IRRA",
+    "Date": "2026-07-29",
+    "Open": "374",
+    "High": "0",
+    "Low": "368",
+    "Close": "370",
+    "Volume": "569100"
+  },
+  {
+    "Symbol": "DMMX",
+    "Date": "2026-07-29",
+    "Open": "189",
+    "High": "0",
+    "Low": "168",
+    "Close": "173",
+    "Volume": "8137000"
+  },
+  {
+    "Symbol": "SINI",
+    "Date": "2026-07-29",
+    "Open": "6900",
+    "High": "0",
+    "Low": "6725",
+    "Close": "7100",
+    "Volume": "1430600"
+  },
+  {
+    "Symbol": "WOWS",
+    "Date": "2026-07-29",
+    "Open": "59",
+    "High": "0",
+    "Low": "58",
+    "Close": "58",
+    "Volume": "3513600"
+  },
+  {
+    "Symbol": "ESIP",
+    "Date": "2026-07-29",
+    "Open": "131",
+    "High": "0",
+    "Low": "118",
+    "Close": "121",
+    "Volume": "46701500"
+  },
+  {
+    "Symbol": "TEBE",
+    "Date": "2026-07-29",
+    "Open": "1050",
+    "High": "0",
+    "Low": "995",
+    "Close": "1040",
+    "Volume": "960400"
+  },
+  {
+    "Symbol": "KEJU",
+    "Date": "2026-07-29",
+    "Open": "550",
+    "High": "0",
+    "Low": "540",
+    "Close": "545",
+    "Volume": "18100"
+  },
+  {
+    "Symbol": "PSGO",
+    "Date": "2026-07-29",
+    "Open": "198",
+    "High": "0",
+    "Low": "192",
+    "Close": "192",
+    "Volume": "81900"
+  },
+  {
+    "Symbol": "AGAR",
+    "Date": "2026-07-29",
+    "Open": "630",
+    "High": "0",
+    "Low": "630",
+    "Close": "630",
+    "Volume": "455600"
+  },
+  {
+    "Symbol": "IFSH",
+    "Date": "2026-07-29",
+    "Open": "1205",
+    "High": "0",
+    "Low": "1190",
+    "Close": "1190",
+    "Volume": "23000"
+  },
+  {
+    "Symbol": "REAL",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "56461300"
+  },
+  {
+    "Symbol": "IFII",
+    "Date": "2026-07-29",
+    "Open": "208",
+    "High": "0",
+    "Low": "198",
+    "Close": "206",
+    "Volume": "1377700"
+  },
+  {
+    "Symbol": "PMJS",
+    "Date": "2026-07-29",
+    "Open": "109",
+    "High": "0",
+    "Low": "107",
+    "Close": "108",
+    "Volume": "9074400"
+  },
+  {
+    "Symbol": "UCID",
+    "Date": "2026-07-29",
+    "Open": "374",
+    "High": "0",
+    "Low": "360",
+    "Close": "368",
+    "Volume": "2638100"
+  },
+  {
+    "Symbol": "GLVA",
+    "Date": "2026-07-29",
+    "Open": "308",
+    "High": "0",
+    "Low": "298",
+    "Close": "298",
+    "Volume": "31300"
+  },
+  {
+    "Symbol": "PGJO",
+    "Date": "2026-07-29",
+    "Open": "680",
+    "High": "0",
+    "Low": "660",
+    "Close": "660",
+    "Volume": "21700"
+  },
+  {
+    "Symbol": "AMAR",
+    "Date": "2026-07-29",
+    "Open": "208",
+    "High": "0",
+    "Low": "206",
+    "Close": "208",
+    "Volume": "23700"
+  },
+  {
+    "Symbol": "CSRA",
+    "Date": "2026-07-29",
+    "Open": "775",
+    "High": "0",
+    "Low": "775",
+    "Close": "780",
+    "Volume": "48800"
+  },
+  {
+    "Symbol": "INDO",
+    "Date": "2026-07-29",
+    "Open": "173",
+    "High": "0",
+    "Low": "168",
+    "Close": "169",
+    "Volume": "37911400"
+  },
+  {
+    "Symbol": "AMOR",
+    "Date": "2026-07-29",
+    "Open": "346",
+    "High": "0",
+    "Low": "344",
+    "Close": "346",
+    "Volume": "28300"
+  },
+  {
+    "Symbol": "TRIN",
+    "Date": "2026-07-29",
+    "Open": "334",
+    "High": "0",
+    "Low": "316",
+    "Close": "318",
+    "Volume": "4419800"
+  },
+  {
+    "Symbol": "DMND",
+    "Date": "2026-07-29",
+    "Open": "610",
+    "High": "0",
+    "Low": "610",
+    "Close": "610",
+    "Volume": "8500"
+  },
+  {
+    "Symbol": "PURA",
+    "Date": "2026-07-29",
+    "Open": "31",
+    "High": "0",
+    "Low": "30",
+    "Close": "30",
+    "Volume": "412600"
+  },
+  {
+    "Symbol": "PTPW",
+    "Date": "2026-07-29",
+    "Open": "1130",
+    "High": "0",
+    "Low": "1125",
+    "Close": "1125",
+    "Volume": "12600"
+  },
+  {
+    "Symbol": "TAMA",
+    "Date": "2026-07-29",
+    "Open": "228",
+    "High": "0",
+    "Low": "210",
+    "Close": "222",
+    "Volume": "12626900"
+  },
+  {
+    "Symbol": "IKAN",
+    "Date": "2026-07-29",
+    "Open": "83",
+    "High": "0",
+    "Low": "80",
+    "Close": "83",
+    "Volume": "2734900"
+  },
+  {
+    "Symbol": "SAMF",
+    "Date": "2026-07-29",
+    "Open": "280",
+    "High": "0",
+    "Low": "276",
+    "Close": "278",
+    "Volume": "25100"
+  },
+  {
+    "Symbol": "SBAT",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "1",
+    "Close": "1",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "KBAG",
+    "Date": "2026-07-29",
+    "Open": "41",
+    "High": "0",
+    "Low": "40",
+    "Close": "40",
+    "Volume": "2844400"
+  },
+  {
+    "Symbol": "CBMF",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "RONY",
+    "Date": "2026-07-29",
+    "Open": "1480",
+    "High": "0",
+    "Low": "1330",
+    "Close": "1400",
+    "Volume": "13400"
+  },
+  {
+    "Symbol": "CSMI",
+    "Date": "2026-07-29",
+    "Open": "76",
+    "High": "0",
+    "Low": "70",
+    "Close": "72",
+    "Volume": "4438400"
+  },
+  {
+    "Symbol": "BBSS",
+    "Date": "2026-07-29",
+    "Open": "95",
+    "High": "0",
+    "Low": "92",
+    "Close": "93",
+    "Volume": "2622700"
+  },
+  {
+    "Symbol": "BHAT",
+    "Date": "2026-07-29",
+    "Open": "2080",
+    "High": "0",
+    "Low": "1770",
+    "Close": "1770",
+    "Volume": "97800"
+  },
+  {
+    "Symbol": "CASH",
+    "Date": "2026-07-29",
+    "Open": "234",
+    "High": "0",
+    "Low": "224",
+    "Close": "230",
+    "Volume": "1766700"
+  },
+  {
+    "Symbol": "TECH",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "EPAC",
+    "Date": "2026-07-29",
+    "Open": "60",
+    "High": "0",
+    "Low": "59",
+    "Close": "60",
+    "Volume": "22818900"
+  },
+  {
+    "Symbol": "UANG",
+    "Date": "2026-07-29",
+    "Open": "2230",
+    "High": "0",
+    "Low": "2150",
+    "Close": "2160",
+    "Volume": "139400"
+  },
+  {
+    "Symbol": "PGUN",
+    "Date": "2026-07-29",
+    "Open": "7550",
+    "High": "0",
+    "Low": "7150",
+    "Close": "7275",
+    "Volume": "23900"
+  },
+  {
+    "Symbol": "SOFA",
+    "Date": "2026-07-29",
+    "Open": "212",
+    "High": "0",
+    "Low": "206",
+    "Close": "214",
+    "Volume": "3694200"
+  },
+  {
+    "Symbol": "PPGL",
+    "Date": "2026-07-29",
+    "Open": "208",
+    "High": "0",
+    "Low": "204",
+    "Close": "208",
+    "Volume": "1038800"
+  },
+  {
+    "Symbol": "TOYS",
+    "Date": "2026-07-29",
+    "Open": "0",
+    "High": "0",
+    "Low": "8",
+    "Close": "8",
+    "Volume": "0"
+  },
+  {
+    "Symbol": "SGER",
+    "Date": "2026-07-29",
+    "Open": "430",
+    "High": "0",
+    "Low": "424",
+    "Close": "430",
+    "Volume": "22807600"
+  },
+  {
+    "Symbol": "TRJA",
+    "Date": "2026-07-29",
+    "Open": "110",
+    "High": "0",
+    "Low": "105",
+    "Close": "113",
+    "Volume": "2186000"
+  },
+  {
+    "Symbol": "PNGO",
+    "Date": "2026-07-29",
+    "Open": "3560",
+    "High": "0",
+    "Low": "3540",
+    "Close": "3550",
+    "Volume": "44300"
+  },
+  {
+    "Symbol": "SCNP",
+    "Date": "2026-07-29",
+    "Open": "155",
+    "High": "0",
+    "Low": "153",
+    "Close": "188",
+    "Volume": "18618500"
+  },
+  {
+    "Symbol": "BBSI",
+    "Date": "2026-07-29",
+    "Open": "4690",
+    "High": "0",
+    "Low": "4600",
+    "Close": "4690",
+    "Volume": "1000"
+  },
+  {
+    "Symbol": "KMDS",
+    "Date": "2026-07-29",
+    "Open": "530",
+    "High": "0",
+    "Low": "525",
+    "Close": "525",
+    "Volume": "138400"
+  },
+  {
+    "Symbol": "PURI",
+    "Date": "2026-07-29",
+    "Open": "139",
+    "High": "0",
+    "Low": "132",
+    "Close": "134",
+    "Volume": "647500"
+  },
+  {
+    "Symbol": "SOHO",
+    "Date": "2026-07-29",
+    "Open": "1190",
+    "High": "0",
+    "Low": "1180",
+    "Close": "1180",
+    "Volume": "18100"
+  },
+  {
+    "Symbol": "HOMI",
+    "Date": "2026-07-29",
+    "Open": "178",
+    "High": "0",
+    "Low": "172",
+    "Close": "173",
+    "Volume": "1370200"
+  },
+  {
+    "Symbol": "ROCK",
+    "Date": "2026-07-29",
+    "Open": "1830",
+    "High": "0",
+    "Low": "1735",
+    "Close": "1755",
+    "Volume": "26300"
+  },
+  {
+    "Symbol": "ENZO",
+    "Date": "2026-07-29",
+    "Open": "64",
+    "High": "0",
+    "Low": "61",
+    "Close": "67",
+    "Volume": "68125800"
+  },
+  {
+    "Symbol": "PLAN",
+    "Date": "2026-07-29",
+    "Open": "37",
+    "High": "0",
+    "Low": "37",
+    "Close": "38",
+    "Volume": "1404000"
+  },
+  {
+    "Symbol": "PTDU",
+    "Date": "2026-07-29",
+    "Open": "69",
+    "High": "0",
+    "Low": "69",
+    "Close": "70",
+    "Volume": "856300"
+  },
+  {
+    "Symbol": "ATAP",
+    "Date": "2026-07-29",
+    "Open": "550",
+    "High": "0",
+    "Low": "525",
+    "Close": "535",
+    "Volume": "425100"
+  },
+  {
+    "Symbol": "VICI",
+    "Date": "2026-07-29",
+    "Open": "590",
+    "High": "0",
+    "Low": "565",
+    "Close": "580",
+    "Volume": "738300"
+  },
+  {
+    "Symbol": "PMMP",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "1092000"
+  },
+  {
+    "Symbol": "BANK",
+    "Date": "2026-07-29",
+    "Open": "282",
+    "High": "0",
+    "Low": "276",
+    "Close": "278",
+    "Volume": "2377000"
+  },
+  {
+    "Symbol": "WMUU",
+    "Date": "2026-07-29",
+    "Open": "52",
+    "High": "0",
+    "Low": "50",
+    "Close": "51",
+    "Volume": "91566000"
+  },
+  {
+    "Symbol": "EDGE",
+    "Date": "2026-07-29",
+    "Open": "5250",
+    "High": "0",
+    "Low": "4460",
+    "Close": "4790",
+    "Volume": "111100"
+  },
+  {
+    "Symbol": "UNIQ",
+    "Date": "2026-07-29",
+    "Open": "110",
+    "High": "0",
+    "Low": "104",
+    "Close": "106",
+    "Volume": "2123100"
+  },
+  {
+    "Symbol": "BEBS",
+    "Date": "2026-07-29",
+    "Open": "5",
+    "High": "0",
+    "Low": "5",
+    "Close": "5",
+    "Volume": "24293900"
+  },
+  {
+    "Symbol": "SNLK",
+    "Date": "2026-07-29",
+    "Open": "226",
+    "High": "0",
+    "Low": "218",
+    "Close": "218",
+    "Volume": "15237200"
+  },
+  {
+    "Symbol": "ZYRX",
+    "Date": "2026-07-29",
+    "Open": "125",
+    "High": "0",
+    "Low": "123",
+    "Close": "125",
+    "Volume": "417600"
+  },
+  {
+    "Symbol": "LFLO",
+    "Date": "2026-07-29",
+    "Open": "494",
+    "High": "0",
+    "Low": "480",
+    "Close": "480",
+    "Volume": "1400"
+  },
+  {
+    "Symbol": "FIMP",
+    "Date": "2026-07-29",
+    "Open": "69",
+    "High": "0",
+    "Low": "69",
+    "Close": "69",
+    "Volume": "35800"
+  },
+  {
+    "Symbol": "TAPG",
+    "Date": "2026-07-29",
+    "Open": "1770",
+    "High": "0",
+    "Low": "1755",
+    "Close": "1765",
+    "Volume": "7103500"
+  },
+  {
+    "Symbol": "NPGF",
+    "Date": "2026-07-29",
+    "Open": "59",
+    "High": "0",
+    "Low": "59",
+    "Close": "60",
+    "Volume": "26974100"
+  },
+  {
+    "Symbol": "LUCY",
+    "Date": "2026-07-29",
+    "Open": "256",
+    "High": "0",
+    "Low": "238",
+    "Close": "262",
+    "Volume": "9282000"
+  },
+  {
+    "Symbol": "ADCP",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "25400"
+  },
+  {
+    "Symbol": "HOPE",
+    "Date": "2026-07-29",
+    "Open": "194",
+    "High": "0",
+    "Low": "194",
+    "Close": "196",
+    "Volume": "44291000"
+  },
+  {
+    "Symbol": "MGLV",
+    "Date": "2026-07-29",
+    "Open": "8850",
+    "High": "0",
+    "Low": "8000",
+    "Close": "8100",
+    "Volume": "435600"
+  },
+  {
+    "Symbol": "TRUE",
+    "Date": "2026-07-29",
+    "Open": "52",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "209848100"
+  },
+  {
+    "Symbol": "LABA",
+    "Date": "2026-07-29",
+    "Open": "96",
+    "High": "0",
+    "Low": "92",
+    "Close": "94",
+    "Volume": "8741600"
+  },
+  {
+    "Symbol": "ARCI",
+    "Date": "2026-07-29",
+    "Open": "1055",
+    "High": "0",
+    "Low": "1020",
+    "Close": "1040",
+    "Volume": "15645800"
+  },
+  {
+    "Symbol": "IPAC",
+    "Date": "2026-07-29",
+    "Open": "161",
+    "High": "0",
+    "Low": "161",
+    "Close": "172",
+    "Volume": "269500"
+  },
+  {
+    "Symbol": "MASB",
+    "Date": "2026-07-29",
+    "Open": "3380",
+    "High": "0",
+    "Low": "3380",
+    "Close": "3390",
+    "Volume": "10700"
+  },
+  {
+    "Symbol": "BMHS",
+    "Date": "2026-07-29",
+    "Open": "186",
+    "High": "0",
+    "Low": "180",
+    "Close": "184",
+    "Volume": "772200"
+  },
+  {
+    "Symbol": "FLMC",
+    "Date": "2026-07-29",
+    "Open": "86",
+    "High": "0",
+    "Low": "74",
+    "Close": "81",
+    "Volume": "8147400"
+  },
+  {
+    "Symbol": "NICL",
+    "Date": "2026-07-29",
+    "Open": "490",
+    "High": "0",
+    "Low": "468",
+    "Close": "474",
+    "Volume": "11915100"
+  },
+  {
+    "Symbol": "UVCR",
+    "Date": "2026-07-29",
+    "Open": "156",
+    "High": "0",
+    "Low": "148",
+    "Close": "151",
+    "Volume": "30369100"
+  },
+  {
+    "Symbol": "BUKA",
+    "Date": "2026-07-29",
+    "Open": "116",
+    "High": "0",
+    "Low": "113",
+    "Close": "114",
+    "Volume": "101216500"
+  },
+  {
+    "Symbol": "HAIS",
+    "Date": "2026-07-29",
+    "Open": "182",
+    "High": "0",
+    "Low": "177",
+    "Close": "180",
+    "Volume": "329100"
+  },
+  {
+    "Symbol": "OILS",
+    "Date": "2026-07-29",
+    "Open": "236",
+    "High": "0",
+    "Low": "226",
+    "Close": "230",
+    "Volume": "38920600"
+  },
+  {
+    "Symbol": "GPSO",
+    "Date": "2026-07-29",
+    "Open": "284",
+    "High": "0",
+    "Low": "274",
+    "Close": "278",
+    "Volume": "7594600"
+  },
+  {
+    "Symbol": "MCOL",
+    "Date": "2026-07-29",
+    "Open": "3750",
+    "High": "0",
+    "Low": "3500",
+    "Close": "3500",
+    "Volume": "91300"
+  },
+  {
+    "Symbol": "RSGK",
+    "Date": "2026-07-29",
+    "Open": "965",
+    "High": "0",
+    "Low": "940",
+    "Close": "980",
+    "Volume": "1800"
+  },
+  {
+    "Symbol": "RUNS",
+    "Date": "2026-07-29",
+    "Open": "66",
+    "High": "0",
+    "Low": "64",
+    "Close": "64",
+    "Volume": "428300"
+  },
+  {
+    "Symbol": "SBMA",
+    "Date": "2026-07-29",
+    "Open": "107",
+    "High": "0",
+    "Low": "105",
+    "Close": "105",
+    "Volume": "143400"
+  },
+  {
+    "Symbol": "CMNT",
+    "Date": "2026-07-29",
+    "Open": "830",
+    "High": "0",
+    "Low": "805",
+    "Close": "815",
+    "Volume": "21056400"
+  },
+  {
+    "Symbol": "GTSI",
+    "Date": "2026-07-29",
+    "Open": "143",
+    "High": "0",
+    "Low": "135",
+    "Close": "138",
+    "Volume": "20478800"
+  },
+  {
+    "Symbol": "IDEA",
+    "Date": "2026-07-29",
+    "Open": "61",
+    "High": "0",
+    "Low": "56",
+    "Close": "58",
+    "Volume": "1263800"
+  },
+  {
+    "Symbol": "KUAS",
+    "Date": "2026-07-29",
+    "Open": "93",
+    "High": "0",
+    "Low": "87",
+    "Close": "90",
+    "Volume": "7492600"
+  },
+  {
+    "Symbol": "BOBA",
+    "Date": "2026-07-29",
+    "Open": "230",
+    "High": "0",
+    "Low": "224",
+    "Close": "232",
+    "Volume": "1961200"
+  },
+  {
+    "Symbol": "MTEL",
+    "Date": "2026-07-29",
+    "Open": "448",
+    "High": "0",
+    "Low": "444",
+    "Close": "452",
+    "Volume": "19334700"
+  },
+  {
+    "Symbol": "DEPO",
+    "Date": "2026-07-29",
+    "Open": "242",
+    "High": "0",
+    "Low": "234",
+    "Close": "246",
+    "Volume": "490800"
+  },
+  {
+    "Symbol": "BINO",
+    "Date": "2026-07-29",
+    "Open": "109",
+    "High": "0",
+    "Low": "104",
+    "Close": "110",
+    "Volume": "2419500"
+  },
+  {
+    "Symbol": "CMRY",
+    "Date": "2026-07-29",
+    "Open": "4670",
+    "High": "0",
+    "Low": "4650",
+    "Close": "4670",
+    "Volume": "733500"
+  },
+  {
+    "Symbol": "WGSH",
+    "Date": "2026-07-29",
+    "Open": "147",
+    "High": "0",
+    "Low": "143",
+    "Close": "149",
+    "Volume": "24769600"
+  },
+  {
+    "Symbol": "TAYS",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "9600"
+  },
+  {
+    "Symbol": "ADMR",
+    "Date": "2026-07-29",
+    "Open": "1490",
+    "High": "0",
+    "Low": "1420",
+    "Close": "1425",
+    "Volume": "26147600"
+  },
+  {
+    "Symbol": "SEMA",
+    "Date": "2026-07-29",
+    "Open": "98",
+    "High": "0",
+    "Low": "94",
+    "Close": "95",
+    "Volume": "890400"
+  },
+  {
+    "Symbol": "ASLC",
+    "Date": "2026-07-29",
+    "Open": "67",
+    "High": "0",
+    "Low": "65",
+    "Close": "66",
+    "Volume": "8872900"
+  },
+  {
+    "Symbol": "NETV",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "50188000"
+  },
+  {
+    "Symbol": "BAUT",
+    "Date": "2026-07-29",
+    "Open": "29",
+    "High": "0",
+    "Low": "29",
+    "Close": "29",
+    "Volume": "5301900"
+  },
+  {
+    "Symbol": "ENAK",
+    "Date": "2026-07-29",
+    "Open": "248",
+    "High": "0",
+    "Low": "242",
+    "Close": "244",
+    "Volume": "360700"
+  },
+  {
+    "Symbol": "NTBK",
+    "Date": "2026-07-29",
+    "Open": "100",
+    "High": "0",
+    "Low": "93",
+    "Close": "95",
+    "Volume": "90426000"
+  },
+  {
+    "Symbol": "SMKM",
+    "Date": "2026-07-29",
+    "Open": "67",
+    "High": "0",
+    "Low": "66",
+    "Close": "70",
+    "Volume": "13374700"
+  },
+  {
+    "Symbol": "STAA",
+    "Date": "2026-07-29",
+    "Open": "1085",
+    "High": "0",
+    "Low": "1065",
+    "Close": "1070",
+    "Volume": "5598600"
+  },
+  {
+    "Symbol": "NANO",
+    "Date": "2026-07-29",
+    "Open": "34",
+    "High": "0",
+    "Low": "31",
+    "Close": "31",
+    "Volume": "45641500"
+  },
+  {
+    "Symbol": "BIKE",
+    "Date": "2026-07-29",
+    "Open": "530",
+    "High": "0",
+    "Low": "500",
+    "Close": "510",
+    "Volume": "546300"
+  },
+  {
+    "Symbol": "WIRG",
+    "Date": "2026-07-29",
+    "Open": "58",
+    "High": "0",
+    "Low": "54",
+    "Close": "55",
+    "Volume": "35155800"
+  },
+  {
+    "Symbol": "SICO",
+    "Date": "2026-07-29",
+    "Open": "113",
+    "High": "0",
+    "Low": "108",
+    "Close": "110",
+    "Volume": "749500"
+  },
+  {
+    "Symbol": "GOTO",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "97114300"
+  },
+  {
+    "Symbol": "TLDN",
+    "Date": "2026-07-29",
+    "Open": "525",
+    "High": "0",
+    "Low": "505",
+    "Close": "510",
+    "Volume": "1072500"
+  },
+  {
+    "Symbol": "MTMH",
+    "Date": "2026-07-29",
+    "Open": "915",
+    "High": "0",
+    "Low": "880",
+    "Close": "885",
+    "Volume": "60500"
+  },
+  {
+    "Symbol": "WINR",
+    "Date": "2026-07-29",
+    "Open": "20",
+    "High": "0",
+    "Low": "20",
+    "Close": "20",
+    "Volume": "11237800"
+  },
+  {
+    "Symbol": "IBOS",
+    "Date": "2026-07-29",
+    "Open": "71",
+    "High": "0",
+    "Low": "60",
+    "Close": "63",
+    "Volume": "11532200"
+  },
+  {
+    "Symbol": "OLIV",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "49",
+    "Close": "50",
+    "Volume": "3144400"
+  },
+  {
+    "Symbol": "ASHA",
+    "Date": "2026-07-29",
+    "Open": "57",
+    "High": "0",
+    "Low": "53",
+    "Close": "55",
+    "Volume": "17633900"
+  },
+  {
+    "Symbol": "SWID",
+    "Date": "2026-07-29",
+    "Open": "101",
+    "High": "0",
+    "Low": "97",
+    "Close": "98",
+    "Volume": "2552400"
+  },
+  {
+    "Symbol": "TRGU",
+    "Date": "2026-07-29",
+    "Open": "157",
+    "High": "0",
+    "Low": "157",
+    "Close": "164",
+    "Volume": "2644300"
+  },
+  {
+    "Symbol": "ARKO",
+    "Date": "2026-07-29",
+    "Open": "4600",
+    "High": "0",
+    "Low": "4300",
+    "Close": "4530",
+    "Volume": "3470400"
+  },
+  {
+    "Symbol": "CHEM",
+    "Date": "2026-07-29",
+    "Open": "65",
+    "High": "0",
+    "Low": "63",
+    "Close": "65",
+    "Volume": "5122300"
+  },
+  {
+    "Symbol": "DEWI",
+    "Date": "2026-07-29",
+    "Open": "118",
+    "High": "0",
+    "Low": "116",
+    "Close": "119",
+    "Volume": "64282100"
+  },
+  {
+    "Symbol": "AXIO",
+    "Date": "2026-07-29",
+    "Open": "111",
+    "High": "0",
+    "Low": "109",
+    "Close": "109",
+    "Volume": "387100"
+  },
+  {
+    "Symbol": "KRYA",
+    "Date": "2026-07-29",
+    "Open": "59",
+    "High": "0",
+    "Low": "59",
+    "Close": "60",
+    "Volume": "15100500"
+  },
+  {
+    "Symbol": "HATM",
+    "Date": "2026-07-29",
+    "Open": "484",
+    "High": "0",
+    "Low": "478",
+    "Close": "490",
+    "Volume": "39245000"
+  },
+  {
+    "Symbol": "RCCC",
+    "Date": "2026-07-29",
+    "Open": "95",
+    "High": "0",
+    "Low": "90",
+    "Close": "93",
+    "Volume": "1087000"
+  },
+  {
+    "Symbol": "GULA",
+    "Date": "2026-07-29",
+    "Open": "770",
+    "High": "0",
+    "Low": "765",
+    "Close": "800",
+    "Volume": "45177900"
+  },
+  {
+    "Symbol": "JARR",
+    "Date": "2026-07-29",
+    "Open": "1850",
+    "High": "0",
+    "Low": "1800",
+    "Close": "1820",
+    "Volume": "648800"
+  },
+  {
+    "Symbol": "AMMS",
+    "Date": "2026-07-29",
+    "Open": "290",
+    "High": "0",
+    "Low": "270",
+    "Close": "280",
+    "Volume": "764900"
+  },
+  {
+    "Symbol": "RAFI",
+    "Date": "2026-07-29",
+    "Open": "36",
+    "High": "0",
+    "Low": "35",
+    "Close": "36",
+    "Volume": "1825900"
+  },
+  {
+    "Symbol": "KKES",
+    "Date": "2026-07-29",
+    "Open": "66",
+    "High": "0",
+    "Low": "66",
+    "Close": "69",
+    "Volume": "3486500"
+  },
+  {
+    "Symbol": "ELPI",
+    "Date": "2026-07-29",
+    "Open": "880",
+    "High": "0",
+    "Low": "740",
+    "Close": "745",
+    "Volume": "10212700"
+  },
+  {
+    "Symbol": "EURO",
+    "Date": "2026-07-29",
+    "Open": "1975",
+    "High": "0",
+    "Low": "1960",
+    "Close": "1960",
+    "Volume": "208000"
+  },
+  {
+    "Symbol": "KLIN",
+    "Date": "2026-07-29",
+    "Open": "120",
+    "High": "0",
+    "Low": "116",
+    "Close": "116",
+    "Volume": "61400"
+  },
+  {
+    "Symbol": "TOOL",
+    "Date": "2026-07-29",
+    "Open": "66",
+    "High": "0",
+    "Low": "64",
+    "Close": "65",
+    "Volume": "12824800"
+  },
+  {
+    "Symbol": "BUAH",
+    "Date": "2026-07-29",
+    "Open": "505",
+    "High": "0",
+    "Low": "496",
+    "Close": "500",
+    "Volume": "57900"
+  },
+  {
+    "Symbol": "CRAB",
+    "Date": "2026-07-29",
+    "Open": "212",
+    "High": "0",
+    "Low": "208",
+    "Close": "208",
+    "Volume": "853500"
+  },
+  {
+    "Symbol": "MEDS",
+    "Date": "2026-07-29",
+    "Open": "76",
+    "High": "0",
+    "Low": "74",
+    "Close": "75",
+    "Volume": "18815500"
+  },
+  {
+    "Symbol": "COAL",
+    "Date": "2026-07-29",
+    "Open": "21",
+    "High": "0",
+    "Low": "21",
+    "Close": "21",
+    "Volume": "11212500"
+  },
+  {
+    "Symbol": "PRAY",
+    "Date": "2026-07-29",
+    "Open": "730",
+    "High": "0",
+    "Low": "730",
+    "Close": "755",
+    "Volume": "3000"
+  },
+  {
+    "Symbol": "CBUT",
+    "Date": "2026-07-29",
+    "Open": "835",
+    "High": "0",
+    "Low": "800",
+    "Close": "815",
+    "Volume": "37900"
+  },
+  {
+    "Symbol": "BELI",
+    "Date": "2026-07-29",
+    "Open": "256",
+    "High": "0",
+    "Low": "250",
+    "Close": "252",
+    "Volume": "607500"
+  },
+  {
+    "Symbol": "MKTR",
+    "Date": "2026-07-29",
+    "Open": "119",
+    "High": "0",
+    "Low": "115",
+    "Close": "117",
+    "Volume": "25500"
+  },
+  {
+    "Symbol": "OMED",
+    "Date": "2026-07-29",
+    "Open": "212",
+    "High": "0",
+    "Low": "206",
+    "Close": "208",
+    "Volume": "30930600"
+  },
+  {
+    "Symbol": "BSBK",
+    "Date": "2026-07-29",
+    "Open": "52",
+    "High": "0",
+    "Low": "51",
+    "Close": "52",
+    "Volume": "7495200"
+  },
+  {
+    "Symbol": "PDPP",
+    "Date": "2026-07-29",
+    "Open": "270",
+    "High": "0",
+    "Low": "260",
+    "Close": "270",
+    "Volume": "38600"
+  },
+  {
+    "Symbol": "KDTN",
+    "Date": "2026-07-29",
+    "Open": "280",
+    "High": "0",
+    "Low": "274",
+    "Close": "302",
+    "Volume": "19452300"
+  },
+  {
+    "Symbol": "ZATA",
+    "Date": "2026-07-29",
+    "Open": "67",
+    "High": "0",
+    "Low": "60",
+    "Close": "61",
+    "Volume": "127708200"
+  },
+  {
+    "Symbol": "NINE",
+    "Date": "2026-07-29",
+    "Open": "76",
+    "High": "0",
+    "Low": "72",
+    "Close": "73",
+    "Volume": "5410200"
+  },
+  {
+    "Symbol": "MMIX",
+    "Date": "2026-07-29",
+    "Open": "715",
+    "High": "0",
+    "Low": "695",
+    "Close": "700",
+    "Volume": "9346700"
+  },
+  {
+    "Symbol": "PADA",
+    "Date": "2026-07-29",
+    "Open": "121",
+    "High": "0",
+    "Low": "117",
+    "Close": "119",
+    "Volume": "29382200"
+  },
+  {
+    "Symbol": "ISAP",
+    "Date": "2026-07-29",
+    "Open": "25",
+    "High": "0",
+    "Low": "24",
+    "Close": "25",
+    "Volume": "6181800"
+  },
+  {
+    "Symbol": "VTNY",
+    "Date": "2026-07-29",
+    "Open": "64",
+    "High": "0",
+    "Low": "61",
+    "Close": "62",
+    "Volume": "13260400"
+  },
+  {
+    "Symbol": "SOUL",
+    "Date": "2026-07-29",
+    "Open": "39",
+    "High": "0",
+    "Low": "37",
+    "Close": "37",
+    "Volume": "383900"
+  },
+  {
+    "Symbol": "ELIT",
+    "Date": "2026-07-29",
+    "Open": "174",
+    "High": "0",
+    "Low": "172",
+    "Close": "172",
+    "Volume": "2124800"
+  },
+  {
+    "Symbol": "BEER",
+    "Date": "2026-07-29",
+    "Open": "77",
+    "High": "0",
+    "Low": "73",
+    "Close": "74",
+    "Volume": "5072300"
+  },
+  {
+    "Symbol": "CBPE",
+    "Date": "2026-07-29",
+    "Open": "288",
+    "High": "0",
+    "Low": "288",
+    "Close": "296",
+    "Volume": "1178100"
+  },
+  {
+    "Symbol": "SUNI",
+    "Date": "2026-07-29",
+    "Open": "685",
+    "High": "0",
+    "Low": "665",
+    "Close": "695",
+    "Volume": "1489500"
+  },
+  {
+    "Symbol": "CBRE",
+    "Date": "2026-07-29",
+    "Open": "695",
+    "High": "0",
+    "Low": "660",
+    "Close": "670",
+    "Volume": "6902800"
+  },
+  {
+    "Symbol": "WINE",
+    "Date": "2026-07-29",
+    "Open": "150",
+    "High": "0",
+    "Low": "144",
+    "Close": "150",
+    "Volume": "2109400"
+  },
+  {
+    "Symbol": "BMBL",
+    "Date": "2026-07-29",
+    "Open": "32",
+    "High": "0",
+    "Low": "30",
+    "Close": "31",
+    "Volume": "8314000"
+  },
+  {
+    "Symbol": "PEVE",
+    "Date": "2026-07-29",
+    "Open": "324",
+    "High": "0",
+    "Low": "316",
+    "Close": "318",
+    "Volume": "778200"
+  },
+  {
+    "Symbol": "LAJU",
+    "Date": "2026-07-29",
+    "Open": "65",
+    "High": "0",
+    "Low": "62",
+    "Close": "64",
+    "Volume": "15074000"
+  },
+  {
+    "Symbol": "FWCT",
+    "Date": "2026-07-29",
+    "Open": "88",
+    "High": "0",
+    "Low": "86",
+    "Close": "87",
+    "Volume": "2990600"
+  },
+  {
+    "Symbol": "NAYZ",
+    "Date": "2026-07-29",
+    "Open": "57",
+    "High": "0",
+    "Low": "54",
+    "Close": "56",
+    "Volume": "9989300"
+  },
+  {
+    "Symbol": "IRSX",
+    "Date": "2026-07-29",
+    "Open": "304",
+    "High": "0",
+    "Low": "272",
+    "Close": "294",
+    "Volume": "50850700"
+  },
+  {
+    "Symbol": "PACK",
+    "Date": "2026-07-29",
+    "Open": "226",
+    "High": "0",
+    "Low": "216",
+    "Close": "220",
+    "Volume": "57833000"
+  },
+  {
+    "Symbol": "VAST",
+    "Date": "2026-07-29",
+    "Open": "119",
+    "High": "0",
+    "Low": "113",
+    "Close": "114",
+    "Volume": "1422000"
+  },
+  {
+    "Symbol": "CHIP",
+    "Date": "2026-07-29",
+    "Open": "915",
+    "High": "0",
+    "Low": "860",
+    "Close": "895",
+    "Volume": "83500"
+  },
+  {
+    "Symbol": "HALO",
+    "Date": "2026-07-29",
+    "Open": "67",
+    "High": "0",
+    "Low": "67",
+    "Close": "68",
+    "Volume": "30942400"
+  },
+  {
+    "Symbol": "KING",
+    "Date": "2026-07-29",
+    "Open": "266",
+    "High": "0",
+    "Low": "264",
+    "Close": "266",
+    "Volume": "43900"
+  },
+  {
+    "Symbol": "PGEO",
+    "Date": "2026-07-29",
+    "Open": "1005",
+    "High": "0",
+    "Low": "975",
+    "Close": "990",
+    "Volume": "18294100"
+  },
+  {
+    "Symbol": "FUTR",
+    "Date": "2026-07-29",
+    "Open": "270",
+    "High": "0",
+    "Low": "250",
+    "Close": "264",
+    "Volume": "31801500"
+  },
+  {
+    "Symbol": "HILL",
+    "Date": "2026-07-29",
+    "Open": "16",
+    "High": "0",
+    "Low": "16",
+    "Close": "16",
+    "Volume": "9003600"
+  },
+  {
+    "Symbol": "BDKR",
+    "Date": "2026-07-29",
+    "Open": "150",
+    "High": "0",
+    "Low": "150",
+    "Close": "156",
+    "Volume": "28941900"
+  },
+  {
+    "Symbol": "PTMP",
+    "Date": "2026-07-29",
+    "Open": "62",
+    "High": "0",
+    "Low": "60",
+    "Close": "60",
+    "Volume": "15628600"
+  },
+  {
+    "Symbol": "SAGE",
+    "Date": "2026-07-29",
+    "Open": "33",
+    "High": "0",
+    "Low": "32",
+    "Close": "33",
+    "Volume": "580200"
+  },
+  {
+    "Symbol": "TRON",
+    "Date": "2026-07-29",
+    "Open": "111",
+    "High": "0",
+    "Low": "105",
+    "Close": "107",
+    "Volume": "10437300"
+  },
+  {
+    "Symbol": "CUAN",
+    "Date": "2026-07-29",
+    "Open": "675",
+    "High": "0",
+    "Low": "635",
+    "Close": "655",
+    "Volume": "279726800"
+  },
+  {
+    "Symbol": "NSSS",
+    "Date": "2026-07-29",
+    "Open": "910",
+    "High": "0",
+    "Low": "885",
+    "Close": "950",
+    "Volume": "16218700"
+  },
+  {
+    "Symbol": "GTRA",
+    "Date": "2026-07-29",
+    "Open": "234",
+    "High": "0",
+    "Low": "234",
+    "Close": "240",
+    "Volume": "555700"
+  },
+  {
+    "Symbol": "HAJJ",
+    "Date": "2026-07-29",
+    "Open": "105",
+    "High": "0",
+    "Low": "102",
+    "Close": "103",
+    "Volume": "5248200"
+  },
+  {
+    "Symbol": "JATI",
+    "Date": "2026-07-29",
+    "Open": "97",
+    "High": "0",
+    "Low": "93",
+    "Close": "95",
+    "Volume": "10785900"
+  },
+  {
+    "Symbol": "TYRE",
+    "Date": "2026-07-29",
+    "Open": "115",
+    "High": "0",
+    "Low": "106",
+    "Close": "112",
+    "Volume": "13747000"
+  },
+  {
+    "Symbol": "MPXL",
+    "Date": "2026-07-29",
+    "Open": "148",
+    "High": "0",
+    "Low": "146",
+    "Close": "154",
+    "Volume": "10501900"
+  },
+  {
+    "Symbol": "SMIL",
+    "Date": "2026-07-29",
+    "Open": "382",
+    "High": "0",
+    "Low": "340",
+    "Close": "380",
+    "Volume": "45473400"
+  },
+  {
+    "Symbol": "KLAS",
+    "Date": "2026-07-29",
+    "Open": "74",
+    "High": "0",
+    "Low": "72",
+    "Close": "73",
+    "Volume": "11640900"
+  },
+  {
+    "Symbol": "MAXI",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "269800"
+  },
+  {
+    "Symbol": "VKTR",
+    "Date": "2026-07-29",
+    "Open": "760",
+    "High": "0",
+    "Low": "700",
+    "Close": "710",
+    "Volume": "88666800"
+  },
+  {
+    "Symbol": "RELF",
+    "Date": "2026-07-29",
+    "Open": "35",
+    "High": "0",
+    "Low": "34",
+    "Close": "35",
+    "Volume": "2825500"
+  },
+  {
+    "Symbol": "AMMN",
+    "Date": "2026-07-29",
+    "Open": "4010",
+    "High": "0",
+    "Low": "3810",
+    "Close": "3950",
+    "Volume": "86147700"
+  },
+  {
+    "Symbol": "CRSN",
+    "Date": "2026-07-29",
+    "Open": "107",
+    "High": "0",
+    "Low": "105",
+    "Close": "107",
+    "Volume": "1738100"
+  },
+  {
+    "Symbol": "GRPM",
+    "Date": "2026-07-29",
+    "Open": "230",
+    "High": "0",
+    "Low": "212",
+    "Close": "218",
+    "Volume": "644900"
+  },
+  {
+    "Symbol": "WIDI",
+    "Date": "2026-07-29",
+    "Open": "26",
+    "High": "0",
+    "Low": "25",
+    "Close": "25",
+    "Volume": "9624900"
+  },
+  {
+    "Symbol": "TGUK",
+    "Date": "2026-07-29",
+    "Open": "102",
+    "High": "0",
+    "Low": "102",
+    "Close": "137",
+    "Volume": "155950800"
+  },
+  {
+    "Symbol": "INET",
+    "Date": "2026-07-29",
+    "Open": "222",
+    "High": "0",
+    "Low": "206",
+    "Close": "212",
+    "Volume": "127627100"
+  },
+  {
+    "Symbol": "MAHA",
+    "Date": "2026-07-29",
+    "Open": "146",
+    "High": "0",
+    "Low": "140",
+    "Close": "142",
+    "Volume": "6497600"
+  },
+  {
+    "Symbol": "RMKO",
+    "Date": "2026-07-29",
+    "Open": "290",
+    "High": "0",
+    "Low": "276",
+    "Close": "284",
+    "Volume": "2055200"
+  },
+  {
+    "Symbol": "CNMA",
+    "Date": "2026-07-29",
+    "Open": "91",
+    "High": "0",
+    "Low": "89",
+    "Close": "90",
+    "Volume": "7475300"
+  },
+  {
+    "Symbol": "FOLK",
+    "Date": "2026-07-29",
+    "Open": "210",
+    "High": "0",
+    "Low": "200",
+    "Close": "204",
+    "Volume": "4386200"
+  },
+  {
+    "Symbol": "HBAT",
+    "Date": "2026-07-29",
+    "Open": "220",
+    "High": "0",
+    "Low": "216",
+    "Close": "222",
+    "Volume": "263000"
+  },
+  {
+    "Symbol": "GRIA",
+    "Date": "2026-07-29",
+    "Open": "116",
+    "High": "0",
+    "Low": "112",
+    "Close": "118",
+    "Volume": "2952300"
+  },
+  {
+    "Symbol": "PPRI",
+    "Date": "2026-07-29",
+    "Open": "149",
+    "High": "0",
+    "Low": "146",
+    "Close": "147",
+    "Volume": "1391300"
+  },
+  {
+    "Symbol": "ERAL",
+    "Date": "2026-07-29",
+    "Open": "292",
+    "High": "0",
+    "Low": "292",
+    "Close": "298",
+    "Volume": "4986300"
+  },
+  {
+    "Symbol": "CYBR",
+    "Date": "2026-07-29",
+    "Open": "550",
+    "High": "0",
+    "Low": "540",
+    "Close": "540",
+    "Volume": "26388000"
+  },
+  {
+    "Symbol": "MUTU",
+    "Date": "2026-07-29",
+    "Open": "108",
+    "High": "0",
+    "Low": "105",
+    "Close": "108",
+    "Volume": "4512800"
+  },
+  {
+    "Symbol": "LMAX",
+    "Date": "2026-07-29",
+    "Open": "117",
+    "High": "0",
+    "Low": "110",
+    "Close": "112",
+    "Volume": "148900"
+  },
+  {
+    "Symbol": "HUMI",
+    "Date": "2026-07-29",
+    "Open": "131",
+    "High": "0",
+    "Low": "124",
+    "Close": "126",
+    "Volume": "23512700"
+  },
+  {
+    "Symbol": "MSIE",
+    "Date": "2026-07-29",
+    "Open": "86",
+    "High": "0",
+    "Low": "86",
+    "Close": "94",
+    "Volume": "20791300"
+  },
+  {
+    "Symbol": "RSCH",
+    "Date": "2026-07-29",
+    "Open": "294",
+    "High": "0",
+    "Low": "288",
+    "Close": "298",
+    "Volume": "29949100"
+  },
+  {
+    "Symbol": "BABY",
+    "Date": "2026-07-29",
+    "Open": "188",
+    "High": "0",
+    "Low": "181",
+    "Close": "186",
+    "Volume": "2633100"
+  },
+  {
+    "Symbol": "AEGS",
+    "Date": "2026-07-29",
+    "Open": "42",
+    "High": "0",
+    "Low": "40",
+    "Close": "41",
+    "Volume": "1379000"
+  },
+  {
+    "Symbol": "IOTF",
+    "Date": "2026-07-29",
+    "Open": "52",
+    "High": "0",
+    "Low": "51",
+    "Close": "52",
+    "Volume": "18016100"
+  },
+  {
+    "Symbol": "KOCI",
+    "Date": "2026-07-29",
+    "Open": "99",
+    "High": "0",
+    "Low": "96",
+    "Close": "97",
+    "Volume": "5309400"
+  },
+  {
+    "Symbol": "PTPS",
+    "Date": "2026-07-29",
+    "Open": "139",
+    "High": "0",
+    "Low": "130",
+    "Close": "133",
+    "Volume": "1912600"
+  },
+  {
+    "Symbol": "BREN",
+    "Date": "2026-07-29",
+    "Open": "3420",
+    "High": "0",
+    "Low": "3210",
+    "Close": "3270",
+    "Volume": "18557900"
+  },
+  {
+    "Symbol": "STRK",
+    "Date": "2026-07-29",
+    "Open": "67",
+    "High": "0",
+    "Low": "65",
+    "Close": "67",
+    "Volume": "1728200"
+  },
+  {
+    "Symbol": "KOKA",
+    "Date": "2026-07-29",
+    "Open": "199",
+    "High": "0",
+    "Low": "183",
+    "Close": "189",
+    "Volume": "12582700"
+  },
+  {
+    "Symbol": "LOPI",
+    "Date": "2026-07-29",
+    "Open": "62",
+    "High": "0",
+    "Low": "59",
+    "Close": "63",
+    "Volume": "2965600"
+  },
+  {
+    "Symbol": "UDNG",
+    "Date": "2026-07-29",
+    "Open": "1180",
+    "High": "0",
+    "Low": "1075",
+    "Close": "1100",
+    "Volume": "481800"
+  },
+  {
+    "Symbol": "RGAS",
+    "Date": "2026-07-29",
+    "Open": "224",
+    "High": "0",
+    "Low": "222",
+    "Close": "240",
+    "Volume": "40834700"
+  },
+  {
+    "Symbol": "MSTI",
+    "Date": "2026-07-29",
+    "Open": "1345",
+    "High": "0",
+    "Low": "1300",
+    "Close": "1315",
+    "Volume": "784000"
+  },
+  {
+    "Symbol": "IKPM",
+    "Date": "2026-07-29",
+    "Open": "185",
+    "High": "0",
+    "Low": "176",
+    "Close": "176",
+    "Volume": "1824300"
+  },
+  {
+    "Symbol": "AYAM",
+    "Date": "2026-07-29",
+    "Open": "398",
+    "High": "0",
+    "Low": "394",
+    "Close": "398",
+    "Volume": "25848900"
+  },
+  {
+    "Symbol": "SURI",
+    "Date": "2026-07-29",
+    "Open": "71",
+    "High": "0",
+    "Low": "69",
+    "Close": "70",
+    "Volume": "5125200"
+  },
+  {
+    "Symbol": "ASLI",
+    "Date": "2026-07-29",
+    "Open": "196",
+    "High": "0",
+    "Low": "185",
+    "Close": "190",
+    "Volume": "1478500"
+  },
+  {
+    "Symbol": "GRPH",
+    "Date": "2026-07-29",
+    "Open": "60",
+    "High": "0",
+    "Low": "59",
+    "Close": "60",
+    "Volume": "1533000"
+  },
+  {
+    "Symbol": "SMGA",
+    "Date": "2026-07-29",
+    "Open": "68",
+    "High": "0",
+    "Low": "65",
+    "Close": "68",
+    "Volume": "7200800"
+  },
+  {
+    "Symbol": "UNTD",
+    "Date": "2026-07-29",
+    "Open": "80",
+    "High": "0",
+    "Low": "77",
+    "Close": "78",
+    "Volume": "9354100"
+  },
+  {
+    "Symbol": "TOSK",
+    "Date": "2026-07-29",
+    "Open": "67",
+    "High": "0",
+    "Low": "66",
+    "Close": "66",
+    "Volume": "6594700"
+  },
+  {
+    "Symbol": "MPIX",
+    "Date": "2026-07-29",
+    "Open": "96",
+    "High": "0",
+    "Low": "93",
+    "Close": "93",
+    "Volume": "2396600"
+  },
+  {
+    "Symbol": "ALII",
+    "Date": "2026-07-29",
+    "Open": "735",
+    "High": "0",
+    "Low": "705",
+    "Close": "720",
+    "Volume": "1014200"
+  },
+  {
+    "Symbol": "MKAP",
+    "Date": "2026-07-29",
+    "Open": "1165",
+    "High": "0",
+    "Low": "1160",
+    "Close": "1160",
+    "Volume": "268100"
+  },
+  {
+    "Symbol": "MEJA",
+    "Date": "2026-07-29",
+    "Open": "95",
+    "High": "0",
+    "Low": "90",
+    "Close": "95",
+    "Volume": "21575400"
+  },
+  {
+    "Symbol": "LIVE",
+    "Date": "2026-07-29",
+    "Open": "204",
+    "High": "0",
+    "Low": "196",
+    "Close": "198",
+    "Volume": "899800"
+  },
+  {
+    "Symbol": "HYGN",
+    "Date": "2026-07-29",
+    "Open": "161",
+    "High": "0",
+    "Low": "161",
+    "Close": "166",
+    "Volume": "11932900"
+  },
+  {
+    "Symbol": "BAIK",
+    "Date": "2026-07-29",
+    "Open": "735",
+    "High": "0",
+    "Low": "720",
+    "Close": "745",
+    "Volume": "20908100"
+  },
+  {
+    "Symbol": "VISI",
+    "Date": "2026-07-29",
+    "Open": "860",
+    "High": "0",
+    "Low": "805",
+    "Close": "855",
+    "Volume": "783500"
+  },
+  {
+    "Symbol": "AREA",
+    "Date": "2026-07-29",
+    "Open": "286",
+    "High": "0",
+    "Low": "246",
+    "Close": "260",
+    "Volume": "1270400"
+  },
+  {
+    "Symbol": "MHKI",
+    "Date": "2026-07-29",
+    "Open": "135",
+    "High": "0",
+    "Low": "123",
+    "Close": "130",
+    "Volume": "3190200"
+  },
+  {
+    "Symbol": "ATLA",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "518900"
+  },
+  {
+    "Symbol": "DATA",
+    "Date": "2026-07-29",
+    "Open": "2020",
+    "High": "0",
+    "Low": "1900",
+    "Close": "1960",
+    "Volume": "2156700"
+  },
+  {
+    "Symbol": "SOLA",
+    "Date": "2026-07-29",
+    "Open": "108",
+    "High": "0",
+    "Low": "103",
+    "Close": "105",
+    "Volume": "1826600"
+  },
+  {
+    "Symbol": "BATR",
+    "Date": "2026-07-29",
+    "Open": "91",
+    "High": "0",
+    "Low": "91",
+    "Close": "92",
+    "Volume": "143600"
+  },
+  {
+    "Symbol": "SPRE",
+    "Date": "2026-07-29",
+    "Open": "80",
+    "High": "0",
+    "Low": "80",
+    "Close": "88",
+    "Volume": "1074500"
+  },
+  {
+    "Symbol": "PART",
+    "Date": "2026-07-29",
+    "Open": "102",
+    "High": "0",
+    "Low": "102",
+    "Close": "102",
+    "Volume": "638900"
+  },
+  {
+    "Symbol": "GOLF",
+    "Date": "2026-07-29",
+    "Open": "158",
+    "High": "0",
+    "Low": "154",
+    "Close": "155",
+    "Volume": "1160500"
+  },
+  {
+    "Symbol": "ISEA",
+    "Date": "2026-07-29",
+    "Open": "80",
+    "High": "0",
+    "Low": "77",
+    "Close": "78",
+    "Volume": "2011800"
+  },
+  {
+    "Symbol": "BLES",
+    "Date": "2026-07-29",
+    "Open": "185",
+    "High": "0",
+    "Low": "179",
+    "Close": "184",
+    "Volume": "22668700"
+  },
+  {
+    "Symbol": "GUNA",
+    "Date": "2026-07-29",
+    "Open": "202",
+    "High": "0",
+    "Low": "197",
+    "Close": "198",
+    "Volume": "139800"
+  },
+  {
+    "Symbol": "LABS",
+    "Date": "2026-07-29",
+    "Open": "151",
+    "High": "0",
+    "Low": "147",
+    "Close": "149",
+    "Volume": "699300"
+  },
+  {
+    "Symbol": "DOSS",
+    "Date": "2026-07-29",
+    "Open": "136",
+    "High": "0",
+    "Low": "133",
+    "Close": "135",
+    "Volume": "258600"
+  },
+  {
+    "Symbol": "NEST",
+    "Date": "2026-07-29",
+    "Open": "620",
+    "High": "0",
+    "Low": "620",
+    "Close": "675",
+    "Volume": "15194900"
+  },
+  {
+    "Symbol": "PTMR",
+    "Date": "2026-07-29",
+    "Open": "374",
+    "High": "0",
+    "Low": "344",
+    "Close": "374",
+    "Volume": "18583100"
+  },
+  {
+    "Symbol": "VERN",
+    "Date": "2026-07-29",
+    "Open": "198",
+    "High": "0",
+    "Low": "194",
+    "Close": "196",
+    "Volume": "2056400"
+  },
+  {
+    "Symbol": "DAAZ",
+    "Date": "2026-07-29",
+    "Open": "1550",
+    "High": "0",
+    "Low": "1525",
+    "Close": "1550",
+    "Volume": "134700"
+  },
+  {
+    "Symbol": "BOAT",
+    "Date": "2026-07-29",
+    "Open": "126",
+    "High": "0",
+    "Low": "120",
+    "Close": "131",
+    "Volume": "7384500"
+  },
+  {
+    "Symbol": "NAIK",
+    "Date": "2026-07-29",
+    "Open": "86",
+    "High": "0",
+    "Low": "85",
+    "Close": "86",
+    "Volume": "1855800"
+  },
+  {
+    "Symbol": "AADI",
+    "Date": "2026-07-29",
+    "Open": "8850",
+    "High": "0",
+    "Low": "8750",
+    "Close": "8800",
+    "Volume": "4711900"
+  },
+  {
+    "Symbol": "MDIY",
+    "Date": "2026-07-29",
+    "Open": "920",
+    "High": "0",
+    "Low": "910",
+    "Close": "920",
+    "Volume": "31700"
+  },
+  {
+    "Symbol": "KSIX",
+    "Date": "2026-07-29",
+    "Open": "290",
+    "High": "0",
+    "Low": "278",
+    "Close": "286",
+    "Volume": "54500"
+  },
+  {
+    "Symbol": "RATU",
+    "Date": "2026-07-29",
+    "Open": "5050",
+    "High": "0",
+    "Low": "4700",
+    "Close": "4760",
+    "Volume": "11937800"
+  },
+  {
+    "Symbol": "YOII",
+    "Date": "2026-07-29",
+    "Open": "85",
+    "High": "0",
+    "Low": "83",
+    "Close": "84",
+    "Volume": "2470400"
+  },
+  {
+    "Symbol": "HGII",
+    "Date": "2026-07-29",
+    "Open": "120",
+    "High": "0",
+    "Low": "119",
+    "Close": "120",
+    "Volume": "212300"
+  },
+  {
+    "Symbol": "BRRC",
+    "Date": "2026-07-29",
+    "Open": "56",
+    "High": "0",
+    "Low": "56",
+    "Close": "57",
+    "Volume": "2878000"
+  },
+  {
+    "Symbol": "DGWG",
+    "Date": "2026-07-29",
+    "Open": "280",
+    "High": "0",
+    "Low": "274",
+    "Close": "276",
+    "Volume": "6453200"
+  },
+  {
+    "Symbol": "CBDK",
+    "Date": "2026-07-29",
+    "Open": "3480",
+    "High": "0",
+    "Low": "3360",
+    "Close": "3400",
+    "Volume": "488800"
+  },
+  {
+    "Symbol": "OBAT",
+    "Date": "2026-07-29",
+    "Open": "246",
+    "High": "0",
+    "Low": "238",
+    "Close": "246",
+    "Volume": "628000"
+  },
+  {
+    "Symbol": "MINE",
+    "Date": "2026-07-29",
+    "Open": "220",
+    "High": "0",
+    "Low": "214",
+    "Close": "218",
+    "Volume": "518300"
+  },
+  {
+    "Symbol": "ASPR",
+    "Date": "2026-07-29",
+    "Open": "150",
+    "High": "0",
+    "Low": "145",
+    "Close": "148",
+    "Volume": "27462900"
+  },
+  {
+    "Symbol": "PSAT",
+    "Date": "2026-07-29",
+    "Open": "840",
+    "High": "0",
+    "Low": "815",
+    "Close": "830",
+    "Volume": "60700"
+  },
+  {
+    "Symbol": "COIN",
+    "Date": "2026-07-29",
+    "Open": "685",
+    "High": "0",
+    "Low": "655",
+    "Close": "675",
+    "Volume": "4814500"
+  },
+  {
+    "Symbol": "CDIA",
+    "Date": "2026-07-29",
+    "Open": "670",
+    "High": "0",
+    "Low": "630",
+    "Close": "640",
+    "Volume": "64032900"
+  },
+  {
+    "Symbol": "BLOG",
+    "Date": "2026-07-29",
+    "Open": "360",
+    "High": "0",
+    "Low": "346",
+    "Close": "348",
+    "Volume": "271200"
+  },
+  {
+    "Symbol": "MERI",
+    "Date": "2026-07-29",
+    "Open": "102",
+    "High": "0",
+    "Low": "99",
+    "Close": "101",
+    "Volume": "821300"
+  },
+  {
+    "Symbol": "KAQI",
+    "Date": "2026-07-29",
+    "Open": "92",
+    "High": "0",
+    "Low": "89",
+    "Close": "90",
+    "Volume": "59672900"
+  },
+  {
+    "Symbol": "YUPI",
+    "Date": "2026-07-29",
+    "Open": "1305",
+    "High": "0",
+    "Low": "1300",
+    "Close": "1300",
+    "Volume": "33900"
+  },
+  {
+    "Symbol": "FORE",
+    "Date": "2026-07-29",
+    "Open": "625",
+    "High": "0",
+    "Low": "610",
+    "Close": "625",
+    "Volume": "3277200"
+  },
+  {
+    "Symbol": "MDLA",
+    "Date": "2026-07-29",
+    "Open": "208",
+    "High": "0",
+    "Low": "206",
+    "Close": "206",
+    "Volume": "91100"
+  },
+  {
+    "Symbol": "DKHH",
+    "Date": "2026-07-29",
+    "Open": "64",
+    "High": "0",
+    "Low": "61",
+    "Close": "63",
+    "Volume": "8327600"
+  },
+  {
+    "Symbol": "AYLS",
+    "Date": "2026-07-29",
+    "Open": "150",
+    "High": "0",
+    "Low": "145",
+    "Close": "148",
+    "Volume": "637400"
+  },
+  {
+    "Symbol": "DADA",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "3174800"
+  },
+  {
+    "Symbol": "ASPI",
+    "Date": "2026-07-29",
+    "Open": "408",
+    "High": "0",
+    "Low": "394",
+    "Close": "398",
+    "Volume": "179000"
+  },
+  {
+    "Symbol": "ESTA",
+    "Date": "2026-07-29",
+    "Open": "185",
+    "High": "0",
+    "Low": "170",
+    "Close": "177",
+    "Volume": "725100"
+  },
+  {
+    "Symbol": "BESS",
+    "Date": "2026-07-29",
+    "Open": "870",
+    "High": "0",
+    "Low": "855",
+    "Close": "875",
+    "Volume": "11900"
+  },
+  {
+    "Symbol": "AMAN",
+    "Date": "2026-07-29",
+    "Open": "258",
+    "High": "0",
+    "Low": "254",
+    "Close": "254",
+    "Volume": "58200"
+  },
+  {
+    "Symbol": "CARE",
+    "Date": "2026-07-29",
+    "Open": "418",
+    "High": "0",
+    "Low": "412",
+    "Close": "418",
+    "Volume": "163800"
+  },
+  {
+    "Symbol": "PIPA",
+    "Date": "2026-07-29",
+    "Open": "118",
+    "High": "0",
+    "Low": "114",
+    "Close": "114",
+    "Volume": "11145700"
+  },
+  {
+    "Symbol": "NCKL",
+    "Date": "2026-07-29",
+    "Open": "840",
+    "High": "0",
+    "Low": "830",
+    "Close": "850",
+    "Volume": "19188600"
+  },
+  {
+    "Symbol": "MENN",
+    "Date": "2026-07-29",
+    "Open": "53",
+    "High": "0",
+    "Low": "52",
+    "Close": "53",
+    "Volume": "5178500"
+  },
+  {
+    "Symbol": "AWAN",
+    "Date": "2026-07-29",
+    "Open": "152",
+    "High": "0",
+    "Low": "145",
+    "Close": "155",
+    "Volume": "2008100"
+  },
+  {
+    "Symbol": "MBMA",
+    "Date": "2026-07-29",
+    "Open": "496",
+    "High": "0",
+    "Low": "474",
+    "Close": "480",
+    "Volume": "84191100"
+  },
+  {
+    "Symbol": "RAAM",
+    "Date": "2026-07-29",
+    "Open": "214",
+    "High": "0",
+    "Low": "204",
+    "Close": "206",
+    "Volume": "308400"
+  },
+  {
+    "Symbol": "DOOH",
+    "Date": "2026-07-29",
+    "Open": "204",
+    "High": "0",
+    "Low": "199",
+    "Close": "212",
+    "Volume": "201274500"
+  },
+  {
+    "Symbol": "CGAS",
+    "Date": "2026-07-29",
+    "Open": "153",
+    "High": "0",
+    "Low": "147",
+    "Close": "149",
+    "Volume": "11011400"
+  },
+  {
+    "Symbol": "NICE",
+    "Date": "2026-07-29",
+    "Open": "250",
+    "High": "0",
+    "Low": "240",
+    "Close": "248",
+    "Volume": "1604200"
+  },
+  {
+    "Symbol": "MSJA",
+    "Date": "2026-07-29",
+    "Open": "408",
+    "High": "0",
+    "Low": "392",
+    "Close": "396",
+    "Volume": "9480800"
+  },
+  {
+    "Symbol": "SMLE",
+    "Date": "2026-07-29",
+    "Open": "158",
+    "High": "0",
+    "Low": "151",
+    "Close": "152",
+    "Volume": "691700"
+  },
+  {
+    "Symbol": "ACRO",
+    "Date": "2026-07-29",
+    "Open": "61",
+    "High": "0",
+    "Low": "59",
+    "Close": "60",
+    "Volume": "3419400"
+  },
+  {
+    "Symbol": "MANG",
+    "Date": "2026-07-29",
+    "Open": "41",
+    "High": "0",
+    "Low": "39",
+    "Close": "40",
+    "Volume": "4654500"
+  },
+  {
+    "Symbol": "WIFI",
+    "Date": "2026-07-29",
+    "Open": "2020",
+    "High": "0",
+    "Low": "1885",
+    "Close": "1955",
+    "Volume": "17966800"
+  },
+  {
+    "Symbol": "FAPA",
+    "Date": "2026-07-29",
+    "Open": "7325",
+    "High": "0",
+    "Low": "7325",
+    "Close": "7350",
+    "Volume": "800"
+  },
+  {
+    "Symbol": "DCII",
+    "Date": "2026-07-29",
+    "Open": "191375",
+    "High": "0",
+    "Low": "191375",
+    "Close": "191375",
+    "Volume": "100"
+  },
+  {
+    "Symbol": "KETR",
+    "Date": "2026-07-29",
+    "Open": "555",
+    "High": "0",
+    "Low": "530",
+    "Close": "545",
+    "Volume": "13501500"
+  },
+  {
+    "Symbol": "DGNS",
+    "Date": "2026-07-29",
+    "Open": "236",
+    "High": "0",
+    "Low": "230",
+    "Close": "234",
+    "Volume": "74400"
+  },
+  {
+    "Symbol": "UFOE",
+    "Date": "2026-07-29",
+    "Open": "136",
+    "High": "0",
+    "Low": "133",
+    "Close": "136",
+    "Volume": "73900"
+  },
+  {
+    "Symbol": "CHEK",
+    "Date": "2026-07-29",
+    "Open": "132",
+    "High": "0",
+    "Low": "128",
+    "Close": "128",
+    "Volume": "457900"
+  },
+  {
+    "Symbol": "PMUI",
+    "Date": "2026-07-29",
+    "Open": "87",
+    "High": "0",
+    "Low": "83",
+    "Close": "85",
+    "Volume": "1820900"
+  },
+  {
+    "Symbol": "EMAS",
+    "Date": "2026-07-29",
+    "Open": "6150",
+    "High": "0",
+    "Low": "6100",
+    "Close": "6200",
+    "Volume": "16408100"
+  },
+  {
+    "Symbol": "PJHB",
+    "Date": "2026-07-29",
+    "Open": "165",
+    "High": "0",
+    "Low": "161",
+    "Close": "161",
+    "Volume": "6087000"
+  },
+  {
+    "Symbol": "RLCO",
+    "Date": "2026-07-29",
+    "Open": "5050",
+    "High": "0",
+    "Low": "4750",
+    "Close": "5300",
+    "Volume": "2419800"
+  },
+  {
+    "Symbol": "SUPA",
+    "Date": "2026-07-29",
+    "Open": "605",
+    "High": "0",
+    "Low": "570",
+    "Close": "595",
+    "Volume": "16521100"
+  },
+  {
+    "Symbol": "WBSA",
+    "Date": "2026-07-29",
+    "Open": "595",
+    "High": "0",
+    "Low": "580",
+    "Close": "600",
+    "Volume": "11869400"
+  },
+  {
+    "Symbol": "JECX",
+    "Date": "2026-07-29",
+    "Open": "1315",
+    "High": "0",
+    "Low": "1200",
+    "Close": "1245",
+    "Volume": "6739500"
+  },
+  {
+    "Symbol": "JELI",
+    "Date": "2026-07-29",
+    "Open": "680",
+    "High": "0",
+    "Low": "600",
+    "Close": "615",
+    "Volume": "18602900"
+  },
+  {
+    "Symbol": "EMMI",
+    "Date": "2026-07-29",
+    "Open": "428",
+    "High": "0",
+    "Low": "406",
+    "Close": "412",
+    "Volume": "18063900"
+  },
+  {
+    "Symbol": "BACH",
+    "Date": "2026-07-29",
+    "Open": "595",
+    "High": "0",
+    "Low": "590",
+    "Close": "660",
+    "Volume": "270524500"
+  },
+  {
+    "Symbol": "PRDL",
+    "Date": "2026-07-29",
+    "Open": "278",
+    "High": "0",
+    "Low": "244",
+    "Close": "244",
+    "Volume": "52555200"
+  },
+  {
+    "Symbol": "RANS",
+    "Date": "2026-07-29",
+    "Open": "224",
+    "High": "0",
+    "Low": "204",
+    "Close": "208",
+    "Volume": "172492100"
+  },
+  {
+    "Symbol": "WMPP",
+    "Date": "2026-07-29",
+    "Open": "22",
+    "High": "0",
+    "Low": "22",
+    "Close": "22",
+    "Volume": "103227900"
+  },
+  {
+    "Symbol": "RMKE",
+    "Date": "2026-07-29",
+    "Open": "410",
+    "High": "0",
+    "Low": "390",
+    "Close": "402",
+    "Volume": "79295700"
+  },
+  {
+    "Symbol": "OBMD",
+    "Date": "2026-07-29",
+    "Open": "200",
+    "High": "0",
+    "Low": "186",
+    "Close": "199",
+    "Volume": "927900"
+  },
+  {
+    "Symbol": "AVIA",
+    "Date": "2026-07-29",
+    "Open": "318",
+    "High": "0",
+    "Low": "310",
+    "Close": "316",
+    "Volume": "18956200"
+  },
+  {
+    "Symbol": "IPPE",
+    "Date": "2026-07-29",
+    "Open": "13",
+    "High": "0",
+    "Low": "13",
+    "Close": "14",
+    "Volume": "2621200"
+  },
+  {
+    "Symbol": "NASI",
+    "Date": "2026-07-29",
+    "Open": "129",
+    "High": "0",
+    "Low": "126",
+    "Close": "128",
+    "Volume": "6060200"
+  },
+  {
+    "Symbol": "BSML",
+    "Date": "2026-07-29",
+    "Open": "515",
+    "High": "0",
+    "Low": "505",
+    "Close": "510",
+    "Volume": "9952700"
+  },
+  {
+    "Symbol": "DRMA",
+    "Date": "2026-07-29",
+    "Open": "940",
+    "High": "0",
+    "Low": "920",
+    "Close": "925",
+    "Volume": "372500"
+  },
+  {
+    "Symbol": "ADMF",
+    "Date": "2026-07-29",
+    "Open": "8300",
+    "High": "0",
+    "Low": "8175",
+    "Close": "8200",
+    "Volume": "20400"
+  },
+  {
+    "Symbol": "ADMG",
+    "Date": "2026-07-29",
+    "Open": "220",
+    "High": "0",
+    "Low": "214",
+    "Close": "218",
+    "Volume": "219300"
+  },
+  {
+    "Symbol": "ADRO",
+    "Date": "2026-07-29",
+    "Open": "2450",
+    "High": "0",
+    "Low": "2390",
+    "Close": "2420",
+    "Volume": "28416300"
+  },
+  {
+    "Symbol": "AGII",
+    "Date": "2026-07-29",
+    "Open": "2980",
+    "High": "0",
+    "Low": "2760",
+    "Close": "2860",
+    "Volume": "149100"
+  },
+  {
+    "Symbol": "AGRO",
+    "Date": "2026-07-29",
+    "Open": "144",
+    "High": "0",
+    "Low": "142",
+    "Close": "143",
+    "Volume": "1527700"
+  },
+  {
+    "Symbol": "AGRS",
+    "Date": "2026-07-29",
+    "Open": "62",
+    "High": "0",
+    "Low": "61",
+    "Close": "62",
+    "Volume": "1038500"
+  },
+  {
+    "Symbol": "AHAP",
+    "Date": "2026-07-29",
+    "Open": "93",
+    "High": "0",
+    "Low": "88",
+    "Close": "90",
+    "Volume": "10150000"
+  },
+  {
+    "Symbol": "AIMS",
+    "Date": "2026-07-29",
+    "Open": "382",
+    "High": "0",
+    "Low": "380",
+    "Close": "388",
+    "Volume": "1526500"
+  },
+  {
+    "Symbol": "PNSE",
+    "Date": "2026-07-29",
+    "Open": "505",
+    "High": "0",
+    "Low": "480",
+    "Close": "480",
+    "Volume": "7100"
+  },
+  {
+    "Symbol": "POLY",
+    "Date": "2026-07-29",
+    "Open": "32",
+    "High": "0",
+    "Low": "32",
+    "Close": "32",
+    "Volume": "450900"
+  },
+  {
+    "Symbol": "POOL",
+    "Date": "2026-07-29",
+    "Open": "50",
+    "High": "0",
+    "Low": "50",
+    "Close": "50",
+    "Volume": "15400"
+  },
+  {
+    "Symbol": "PPRO",
+    "Date": "2026-07-29",
+    "Open": "16",
+    "High": "0",
+    "Low": "15",
+    "Close": "16",
+    "Volume": "9250600"
+  }
+]
