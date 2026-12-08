@@ -1,0 +1,9212 @@
+[
+  {
+    "Symbol": "AALI",
+    "Date": "2026-10-01 09:30:40",
+    "Open": "8025",
+    "High": "8100",
+    "Low": "7825",
+    "Close": "7875",
+    "PersentaseUbah": -1.5625,
+    "Volume": "483600"
+  },
+  {
+    "Symbol": "ABBA",
+    "Date": "2026-06-30 16:12:15",
+    "Open": "30",
+    "High": "30",
+    "Low": "30",
+    "Close": "30",
+    "PersentaseUbah": 0,
+    "Volume": "153000"
+  },
+  {
+    "Symbol": "ABDA",
+    "Date": "2026-09-30 14:16:43",
+    "Open": "4920",
+    "High": "4990",
+    "Low": "4910",
+    "Close": "4910",
+    "PersentaseUbah": 0,
+    "Volume": "6700"
+  },
+  {
+    "Symbol": "ABMM",
+    "Date": "2026-10-01 09:26:23",
+    "Open": "2600",
+    "High": "2600",
+    "Low": "2580",
+    "Close": "2600",
+    "PersentaseUbah": 0,
+    "Volume": "125100"
+  },
+  {
+    "Symbol": "ACES",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "332",
+    "High": "334",
+    "Low": "328",
+    "Close": "330",
+    "PersentaseUbah": -1.1976048,
+    "Volume": "5001000"
+  },
+  {
+    "Symbol": "ACST",
+    "Date": "2026-09-30 16:06:21",
+    "Open": "87",
+    "High": "89",
+    "Low": "87",
+    "Close": "89",
+    "PersentaseUbah": 0,
+    "Volume": "219600"
+  },
+  {
+    "Symbol": "ADES",
+    "Date": "2026-10-01 09:16:34",
+    "Open": "36000",
+    "High": "36000",
+    "Low": "35975",
+    "Close": "35975",
+    "PersentaseUbah": 0,
+    "Volume": "1600"
+  },
+  {
+    "Symbol": "ADHI",
+    "Date": "2026-08-21 16:14:45",
+    "Open": "137",
+    "High": "138",
+    "Low": "132",
+    "Close": "133",
+    "PersentaseUbah": 0,
+    "Volume": "35346200"
+  },
+  {
+    "Symbol": "AISA",
+    "Date": "2026-10-01 09:28:10",
+    "Open": "115",
+    "High": "116",
+    "Low": "114",
+    "Close": "115",
+    "PersentaseUbah": 0,
+    "Volume": "537400"
+  },
+  {
+    "Symbol": "AKKU",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "34",
+    "High": "44",
+    "Low": "32",
+    "Close": "42",
+    "PersentaseUbah": 22.857143,
+    "Volume": "5736700"
+  },
+  {
+    "Symbol": "AKPI",
+    "Date": "2026-09-30 16:00:06",
+    "Open": "510",
+    "High": "515",
+    "Low": "500",
+    "Close": "505",
+    "PersentaseUbah": 0,
+    "Volume": "997000"
+  },
+  {
+    "Symbol": "AKRA",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "1450",
+    "High": "1450",
+    "Low": "1410",
+    "Close": "1420",
+    "PersentaseUbah": -2.0689654,
+    "Volume": "478100"
+  },
+  {
+    "Symbol": "AKSI",
+    "Date": "2026-10-01 09:28:24",
+    "Open": "336",
+    "High": "352",
+    "Low": "320",
+    "Close": "324",
+    "PersentaseUbah": -3.5714285,
+    "Volume": "221400"
+  },
+  {
+    "Symbol": "ALDO",
+    "Date": "2026-10-01 09:28:10",
+    "Open": "1125",
+    "High": "1195",
+    "Low": "1125",
+    "Close": "1195",
+    "PersentaseUbah": 5.7522125,
+    "Volume": "44400"
+  },
+  {
+    "Symbol": "ALKA",
+    "Date": "2026-10-01 09:20:22",
+    "Open": "6250",
+    "High": "6250",
+    "Low": "5375",
+    "Close": "5375",
+    "PersentaseUbah": -14.68254,
+    "Volume": "39500"
+  },
+  {
+    "Symbol": "ALMI",
+    "Date": "2024-10-29 16:12:03",
+    "Open": "76",
+    "High": "76",
+    "Low": "74",
+    "Close": "74",
+    "PersentaseUbah": 0,
+    "Volume": "67100"
+  },
+  {
+    "Symbol": "ALTO",
+    "Date": "2025-06-26 11:55:01",
+    "Open": "18",
+    "High": "18",
+    "Low": "18",
+    "Close": "18",
+    "PersentaseUbah": 0,
+    "Volume": "44800"
+  },
+  {
+    "Symbol": "AMAG",
+    "Date": "2026-09-30 15:47:07",
+    "Open": "384",
+    "High": "386",
+    "Low": "382",
+    "Close": "382",
+    "PersentaseUbah": 0,
+    "Volume": "358200"
+  },
+  {
+    "Symbol": "AMFG",
+    "Date": "2026-09-30 14:43:41",
+    "Open": "3200",
+    "High": "3200",
+    "Low": "3100",
+    "Close": "3200",
+    "PersentaseUbah": 0,
+    "Volume": "12300"
+  },
+  {
+    "Symbol": "AMIN",
+    "Date": "2026-10-01 09:30:15",
+    "Open": "262",
+    "High": "262",
+    "Low": "258",
+    "Close": "260",
+    "PersentaseUbah": 0.78125,
+    "Volume": "400"
+  },
+  {
+    "Symbol": "AMRT",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "1345",
+    "High": "1345",
+    "Low": "1315",
+    "Close": "1325",
+    "PersentaseUbah": 0.37878788,
+    "Volume": "2744700"
+  },
+  {
+    "Symbol": "ANJT",
+    "Date": "2026-10-01 09:13:15",
+    "Open": "1580",
+    "High": "1590",
+    "Low": "1540",
+    "Close": "1590",
+    "PersentaseUbah": 0.6329114,
+    "Volume": "500"
+  },
+  {
+    "Symbol": "ANTM",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "3200",
+    "High": "3240",
+    "Low": "3200",
+    "Close": "3230",
+    "PersentaseUbah": 0.94043887,
+    "Volume": "7612400"
+  },
+  {
+    "Symbol": "APEX",
+    "Date": "2026-10-01 09:30:23",
+    "Open": "173",
+    "High": "173",
+    "Low": "170",
+    "Close": "171",
+    "PersentaseUbah": -1.1627907,
+    "Volume": "907800"
+  },
+  {
+    "Symbol": "APIC",
+    "Date": "2026-10-01 09:29:01",
+    "Open": "400",
+    "High": "400",
+    "Low": "390",
+    "Close": "398",
+    "PersentaseUbah": -0.99502486,
+    "Volume": "514900"
+  },
+  {
+    "Symbol": "APII",
+    "Date": "2026-10-01 09:24:32",
+    "Open": "190",
+    "High": "190",
+    "Low": "190",
+    "Close": "190",
+    "PersentaseUbah": 0,
+    "Volume": "600"
+  },
+  {
+    "Symbol": "APLI",
+    "Date": "2026-10-01 09:26:47",
+    "Open": "284",
+    "High": "284",
+    "Low": "280",
+    "Close": "282",
+    "PersentaseUbah": -0.7092199,
+    "Volume": "10500"
+  },
+  {
+    "Symbol": "APLN",
+    "Date": "2026-10-01 09:30:47",
+    "Open": "106",
+    "High": "108",
+    "Low": "106",
+    "Close": "107",
+    "PersentaseUbah": 0.9433962,
+    "Volume": "2591200"
+  },
+  {
+    "Symbol": "ARGO",
+    "Date": "2026-10-01 09:29:13",
+    "Open": "1195",
+    "High": "1200",
+    "Low": "1180",
+    "Close": "1180",
+    "PersentaseUbah": -0.84033614,
+    "Volume": "200400"
+  },
+  {
+    "Symbol": "ARII",
+    "Date": "2026-10-01 09:27:25",
+    "Open": "328",
+    "High": "336",
+    "Low": "328",
+    "Close": "334",
+    "PersentaseUbah": 0.60240966,
+    "Volume": "87000"
+  },
+  {
+    "Symbol": "ARNA",
+    "Date": "2026-10-01 09:26:55",
+    "Open": "520",
+    "High": "525",
+    "Low": "515",
+    "Close": "525",
+    "PersentaseUbah": 0,
+    "Volume": "190100"
+  },
+  {
+    "Symbol": "ARTA",
+    "Date": "2026-09-30 16:00:06",
+    "Open": "1965",
+    "High": "1965",
+    "Low": "1900",
+    "Close": "1940",
+    "PersentaseUbah": 0,
+    "Volume": "7700"
+  },
+  {
+    "Symbol": "ARTI",
+    "Date": "2024-07-01 16:01:58",
+    "Open": "0",
+    "High": "2",
+    "Low": "2",
+    "Close": "2",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "ARTO",
+    "Date": "2026-10-01 09:30:29",
+    "Open": "795",
+    "High": "805",
+    "Low": "790",
+    "Close": "795",
+    "PersentaseUbah": 0,
+    "Volume": "768700"
+  },
+  {
+    "Symbol": "ASBI",
+    "Date": "2026-09-30 16:00:06",
+    "Open": "396",
+    "High": "396",
+    "Low": "392",
+    "Close": "392",
+    "PersentaseUbah": 0,
+    "Volume": "5400"
+  },
+  {
+    "Symbol": "ASDM",
+    "Date": "2026-09-30 15:44:47",
+    "Open": "505",
+    "High": "505",
+    "Low": "505",
+    "Close": "505",
+    "PersentaseUbah": 0,
+    "Volume": "4800"
+  },
+  {
+    "Symbol": "ASGR",
+    "Date": "2026-10-01 09:30:36",
+    "Open": "2520",
+    "High": "2540",
+    "Low": "2430",
+    "Close": "2510",
+    "PersentaseUbah": -0.3952569,
+    "Volume": "1929900"
+  },
+  {
+    "Symbol": "ASII",
+    "Date": "2026-10-01 09:30:52",
+    "Open": "4610",
+    "High": "4640",
+    "Low": "4570",
+    "Close": "4590",
+    "PersentaseUbah": -0.21786493,
+    "Volume": "11455400"
+  },
+  {
+    "Symbol": "ASJT",
+    "Date": "2026-10-01 09:29:55",
+    "Open": "162",
+    "High": "164",
+    "Low": "162",
+    "Close": "162",
+    "PersentaseUbah": 1.25,
+    "Volume": "63100"
+  },
+  {
+    "Symbol": "ASMI",
+    "Date": "2026-10-01 09:30:49",
+    "Open": "18",
+    "High": "19",
+    "Low": "17",
+    "Close": "18",
+    "PersentaseUbah": 0,
+    "Volume": "2048500"
+  },
+  {
+    "Symbol": "ASRI",
+    "Date": "2026-10-01 09:26:08",
+    "Open": "120",
+    "High": "121",
+    "Low": "118",
+    "Close": "119",
+    "PersentaseUbah": -0.8333333,
+    "Volume": "119700"
+  },
+  {
+    "Symbol": "ASRM",
+    "Date": "2026-10-01 09:01:29",
+    "Open": "274",
+    "High": "274",
+    "Low": "274",
+    "Close": "274",
+    "PersentaseUbah": 1.4814814,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "ASSA",
+    "Date": "2026-10-01 09:28:11",
+    "Open": "585",
+    "High": "585",
+    "Low": "575",
+    "Close": "580",
+    "PersentaseUbah": 0.8695652,
+    "Volume": "91900"
+  },
+  {
+    "Symbol": "ATIC",
+    "Date": "2026-10-01 09:29:01",
+    "Open": "442",
+    "High": "442",
+    "Low": "442",
+    "Close": "442",
+    "PersentaseUbah": -0.44843048,
+    "Volume": "400"
+  },
+  {
+    "Symbol": "AUTO",
+    "Date": "2026-10-01 09:29:23",
+    "Open": "3310",
+    "High": "3340",
+    "Low": "3300",
+    "Close": "3310",
+    "PersentaseUbah": -0.8982036,
+    "Volume": "505200"
+  },
+  {
+    "Symbol": "BABP",
+    "Date": "2026-10-01 09:30:32",
+    "Open": "31",
+    "High": "32",
+    "Low": "29",
+    "Close": "31",
+    "PersentaseUbah": -3.125,
+    "Volume": "21387700"
+  },
+  {
+    "Symbol": "BACA",
+    "Date": "2026-10-01 09:26:10",
+    "Open": "111",
+    "High": "111",
+    "Low": "110",
+    "Close": "110",
+    "PersentaseUbah": 0.9174312,
+    "Volume": "33800"
+  },
+  {
+    "Symbol": "BAJA",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "312",
+    "High": "340",
+    "Low": "304",
+    "Close": "326",
+    "PersentaseUbah": 4.4871793,
+    "Volume": "6052500"
+  },
+  {
+    "Symbol": "BALI",
+    "Date": "2026-09-30 15:45:47",
+    "Open": "1360",
+    "High": "1360",
+    "Low": "1275",
+    "Close": "1320",
+    "PersentaseUbah": 0,
+    "Volume": "11100"
+  },
+  {
+    "Symbol": "BAPA",
+    "Date": "2026-10-01 09:26:11",
+    "Open": "107",
+    "High": "108",
+    "Low": "106",
+    "Close": "108",
+    "PersentaseUbah": 2.8846154,
+    "Volume": "257500"
+  },
+  {
+    "Symbol": "BATA",
+    "Date": "2026-06-30 16:00:06",
+    "Open": "59",
+    "High": "59",
+    "Low": "59",
+    "Close": "59",
+    "PersentaseUbah": 0,
+    "Volume": "53500"
+  },
+  {
+    "Symbol": "BAYU",
+    "Date": "2026-10-01 09:09:13",
+    "Open": "1300",
+    "High": "1300",
+    "Low": "1295",
+    "Close": "1295",
+    "PersentaseUbah": -0.3846154,
+    "Volume": "7300"
+  },
+  {
+    "Symbol": "BBCA",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "6050",
+    "High": "6150",
+    "Low": "6025",
+    "Close": "6100",
+    "PersentaseUbah": 0.41152263,
+    "Volume": "22951100"
+  },
+  {
+    "Symbol": "BBHI",
+    "Date": "2026-10-01 09:15:05",
+    "Open": "835",
+    "High": "835",
+    "Low": "790",
+    "Close": "795",
+    "PersentaseUbah": -4.790419,
+    "Volume": "48600"
+  },
+  {
+    "Symbol": "BBKP",
+    "Date": "2026-10-01 09:30:46",
+    "Open": "39",
+    "High": "40",
+    "Low": "39",
+    "Close": "40",
+    "PersentaseUbah": 2.5641026,
+    "Volume": "8773000"
+  },
+  {
+    "Symbol": "BBLD",
+    "Date": "2026-10-01 09:19:21",
+    "Open": "660",
+    "High": "685",
+    "Low": "660",
+    "Close": "670",
+    "PersentaseUbah": 1.5151515,
+    "Volume": "89700"
+  },
+  {
+    "Symbol": "BBMD",
+    "Date": "2026-10-01 09:26:24",
+    "Open": "2030",
+    "High": "2030",
+    "Low": "2030",
+    "Close": "2030",
+    "PersentaseUbah": -1.4354067,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "BBNI",
+    "Date": "2026-10-01 09:30:52",
+    "Open": "3400",
+    "High": "3430",
+    "Low": "3390",
+    "Close": "3400",
+    "PersentaseUbah": 0.29498526,
+    "Volume": "4395700"
+  },
+  {
+    "Symbol": "BBRI",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "3140",
+    "High": "3160",
+    "Low": "3120",
+    "Close": "3130",
+    "PersentaseUbah": -0.31746033,
+    "Volume": "14856600"
+  },
+  {
+    "Symbol": "BBRM",
+    "Date": "2026-10-01 09:28:57",
+    "Open": "112",
+    "High": "119",
+    "Low": "112",
+    "Close": "114",
+    "PersentaseUbah": 2.7027028,
+    "Volume": "2599400"
+  },
+  {
+    "Symbol": "BBTN",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "1070",
+    "High": "1075",
+    "Low": "1060",
+    "Close": "1060",
+    "PersentaseUbah": -0.9302326,
+    "Volume": "3022900"
+  },
+  {
+    "Symbol": "BBYB",
+    "Date": "2026-10-01 09:30:52",
+    "Open": "196",
+    "High": "199",
+    "Low": "194",
+    "Close": "197",
+    "PersentaseUbah": 0.5102041,
+    "Volume": "4028500"
+  },
+  {
+    "Symbol": "BCAP",
+    "Date": "2026-10-01 09:30:31",
+    "Open": "31",
+    "High": "33",
+    "Low": "29",
+    "Close": "31",
+    "PersentaseUbah": -3.125,
+    "Volume": "28843700"
+  },
+  {
+    "Symbol": "BCIC",
+    "Date": "2026-10-01 09:22:55",
+    "Open": "134",
+    "High": "134",
+    "Low": "127",
+    "Close": "127",
+    "PersentaseUbah": -3.7878788,
+    "Volume": "56700"
+  },
+  {
+    "Symbol": "BCIP",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "52",
+    "High": "54",
+    "Low": "52",
+    "Close": "53",
+    "PersentaseUbah": 1.9230769,
+    "Volume": "156600"
+  },
+  {
+    "Symbol": "BDMN",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "4450",
+    "High": "4620",
+    "Low": "4440",
+    "Close": "4560",
+    "PersentaseUbah": 2.47191,
+    "Volume": "1017200"
+  },
+  {
+    "Symbol": "BEKS",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "25",
+    "High": "26",
+    "Low": "24",
+    "Close": "24",
+    "PersentaseUbah": -3.8461537,
+    "Volume": "13687200"
+  },
+  {
+    "Symbol": "BEST",
+    "Date": "2026-10-01 09:29:26",
+    "Open": "122",
+    "High": "123",
+    "Low": "120",
+    "Close": "121",
+    "PersentaseUbah": -0.8196721,
+    "Volume": "1427400"
+  },
+  {
+    "Symbol": "BFIN",
+    "Date": "2026-10-01 09:28:56",
+    "Open": "900",
+    "High": "925",
+    "Low": "900",
+    "Close": "915",
+    "PersentaseUbah": -0.54347825,
+    "Volume": "1291100"
+  },
+  {
+    "Symbol": "BGTG",
+    "Date": "2026-10-01 09:30:21",
+    "Open": "110",
+    "High": "110",
+    "Low": "109",
+    "Close": "110",
+    "PersentaseUbah": 0.9174312,
+    "Volume": "368400"
+  },
+  {
+    "Symbol": "BHIT",
+    "Date": "2026-10-01 09:29:48",
+    "Open": "21",
+    "High": "22",
+    "Low": "20",
+    "Close": "22",
+    "PersentaseUbah": 5,
+    "Volume": "7097600"
+  },
+  {
+    "Symbol": "BIKA",
+    "Date": "2024-07-01 09:55:01",
+    "Open": "0",
+    "High": "55",
+    "Low": "55",
+    "Close": "55",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "BIMA",
+    "Date": "2025-11-18 16:14:27",
+    "Open": "81",
+    "High": "82",
+    "Low": "81",
+    "Close": "82",
+    "PersentaseUbah": 0,
+    "Volume": "50700"
+  },
+  {
+    "Symbol": "BINA",
+    "Date": "2026-10-01 09:30:53",
+    "Open": "4340",
+    "High": "4340",
+    "Low": "4050",
+    "Close": "4080",
+    "PersentaseUbah": -6.206897,
+    "Volume": "121500"
+  },
+  {
+    "Symbol": "BIPI",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "133",
+    "High": "133",
+    "Low": "129",
+    "Close": "132",
+    "PersentaseUbah": -0.7518797,
+    "Volume": "64304900"
+  },
+  {
+    "Symbol": "BIPP",
+    "Date": "2026-10-01 09:30:47",
+    "Open": "64",
+    "High": "66",
+    "Low": "60",
+    "Close": "63",
+    "PersentaseUbah": -4.5454545,
+    "Volume": "12146100"
+  },
+  {
+    "Symbol": "BIRD",
+    "Date": "2026-10-01 09:29:01",
+    "Open": "1555",
+    "High": "1555",
+    "Low": "1550",
+    "Close": "1555",
+    "PersentaseUbah": 0.32362458,
+    "Volume": "116800"
+  },
+  {
+    "Symbol": "BISI",
+    "Date": "2026-10-01 09:21:39",
+    "Open": "695",
+    "High": "695",
+    "Low": "685",
+    "Close": "685",
+    "PersentaseUbah": -1.438849,
+    "Volume": "28000"
+  },
+  {
+    "Symbol": "BJBR",
+    "Date": "2026-10-01 09:30:21",
+    "Open": "760",
+    "High": "765",
+    "Low": "755",
+    "Close": "760",
+    "PersentaseUbah": 0,
+    "Volume": "200500"
+  },
+  {
+    "Symbol": "BJTM",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "510",
+    "High": "515",
+    "Low": "505",
+    "Close": "505",
+    "PersentaseUbah": -0.98039216,
+    "Volume": "1773200"
+  },
+  {
+    "Symbol": "BKDP",
+    "Date": "2026-10-01 09:30:35",
+    "Open": "186",
+    "High": "186",
+    "Low": "182",
+    "Close": "183",
+    "PersentaseUbah": 1.1049724,
+    "Volume": "480700"
+  },
+  {
+    "Symbol": "BKSL",
+    "Date": "2026-10-01 09:30:49",
+    "Open": "57",
+    "High": "58",
+    "Low": "57",
+    "Close": "57",
+    "PersentaseUbah": 0,
+    "Volume": "6327500"
+  },
+  {
+    "Symbol": "BKSW",
+    "Date": "2026-10-01 09:28:54",
+    "Open": "50",
+    "High": "50",
+    "Low": "49",
+    "Close": "49",
+    "PersentaseUbah": 0,
+    "Volume": "350700"
+  },
+  {
+    "Symbol": "BLTA",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "39",
+    "High": "40",
+    "Low": "36",
+    "Close": "36",
+    "PersentaseUbah": -7.6923075,
+    "Volume": "43077300"
+  },
+  {
+    "Symbol": "BLTZ",
+    "Date": "2026-10-01 09:01:30",
+    "Open": "2330",
+    "High": "2330",
+    "Low": "2330",
+    "Close": "2330",
+    "PersentaseUbah": 0.86580086,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "BMAS",
+    "Date": "2026-10-01 09:30:37",
+    "Open": "484",
+    "High": "488",
+    "Low": "484",
+    "Close": "488",
+    "PersentaseUbah": 1.2448133,
+    "Volume": "3400"
+  },
+  {
+    "Symbol": "BMRI",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "4010",
+    "High": "4030",
+    "Low": "4000",
+    "Close": "4010",
+    "PersentaseUbah": 0,
+    "Volume": "15978100"
+  },
+  {
+    "Symbol": "BMSR",
+    "Date": "2026-10-01 09:27:54",
+    "Open": "330",
+    "High": "330",
+    "Low": "308",
+    "Close": "324",
+    "PersentaseUbah": -2.4096386,
+    "Volume": "32600"
+  },
+  {
+    "Symbol": "BMTR",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "77",
+    "High": "79",
+    "Low": "76",
+    "Close": "78",
+    "PersentaseUbah": 1.2987013,
+    "Volume": "19746000"
+  },
+  {
+    "Symbol": "BNBA",
+    "Date": "2026-09-30 16:00:05",
+    "Open": "840",
+    "High": "860",
+    "Low": "820",
+    "Close": "845",
+    "PersentaseUbah": 0,
+    "Volume": "440800"
+  },
+  {
+    "Symbol": "BNBR",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "74",
+    "High": "75",
+    "Low": "72",
+    "Close": "74",
+    "PersentaseUbah": 1.3888888,
+    "Volume": "101879200"
+  },
+  {
+    "Symbol": "BNGA",
+    "Date": "2026-10-01 09:30:04",
+    "Open": "1720",
+    "High": "1720",
+    "Low": "1705",
+    "Close": "1705",
+    "PersentaseUbah": -0.872093,
+    "Volume": "573600"
+  },
+  {
+    "Symbol": "BNII",
+    "Date": "2026-10-01 09:30:25",
+    "Open": "189",
+    "High": "189",
+    "Low": "187",
+    "Close": "187",
+    "PersentaseUbah": -1.0582011,
+    "Volume": "65800"
+  },
+  {
+    "Symbol": "BNLI",
+    "Date": "2026-10-01 09:27:09",
+    "Open": "1915",
+    "High": "2000",
+    "Low": "1875",
+    "Close": "1980",
+    "PersentaseUbah": 5.6,
+    "Volume": "2700"
+  },
+  {
+    "Symbol": "BOLT",
+    "Date": "2026-10-01 09:16:04",
+    "Open": "770",
+    "High": "770",
+    "Low": "770",
+    "Close": "770",
+    "PersentaseUbah": 0.6535948,
+    "Volume": "300"
+  },
+  {
+    "Symbol": "BPFI",
+    "Date": "2026-10-01 09:20:09",
+    "Open": "240",
+    "High": "240",
+    "Low": "238",
+    "Close": "238",
+    "PersentaseUbah": 0,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "BPII",
+    "Date": "2026-10-01 09:29:18",
+    "Open": "460",
+    "High": "498",
+    "Low": "458",
+    "Close": "458",
+    "PersentaseUbah": 0.4385965,
+    "Volume": "11800"
+  },
+  {
+    "Symbol": "BRAM",
+    "Date": "2026-10-01 09:03:48",
+    "Open": "4640",
+    "High": "4700",
+    "Low": "4640",
+    "Close": "4700",
+    "PersentaseUbah": 3.524229,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "BRMS",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "585",
+    "High": "600",
+    "Low": "580",
+    "Close": "590",
+    "PersentaseUbah": 0,
+    "Volume": "26570400"
+  },
+  {
+    "Symbol": "BRNA",
+    "Date": "2026-10-01 09:29:04",
+    "Open": "615",
+    "High": "620",
+    "Low": "600",
+    "Close": "600",
+    "PersentaseUbah": -2.4390244,
+    "Volume": "72300"
+  },
+  {
+    "Symbol": "BRPT",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "1410",
+    "High": "1425",
+    "Low": "1405",
+    "Close": "1415",
+    "PersentaseUbah": 0.7117438,
+    "Volume": "6390600"
+  },
+  {
+    "Symbol": "BSDE",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "550",
+    "High": "555",
+    "Low": "545",
+    "Close": "550",
+    "PersentaseUbah": 0,
+    "Volume": "1642800"
+  },
+  {
+    "Symbol": "BSIM",
+    "Date": "2026-10-01 08:58:04",
+    "Open": "930",
+    "High": "930",
+    "Low": "930",
+    "Close": "930",
+    "PersentaseUbah": 0,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "BSSR",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "5050",
+    "High": "5050",
+    "Low": "4970",
+    "Close": "4990",
+    "PersentaseUbah": -1.1881188,
+    "Volume": "489300"
+  },
+  {
+    "Symbol": "BSWD",
+    "Date": "2026-09-30 13:46:40",
+    "Open": "2450",
+    "High": "2880",
+    "Low": "2450",
+    "Close": "2880",
+    "PersentaseUbah": 0,
+    "Volume": "46000"
+  },
+  {
+    "Symbol": "BTEK",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "12",
+    "High": "13",
+    "Low": "12",
+    "Close": "12",
+    "PersentaseUbah": 0,
+    "Volume": "48912700"
+  },
+  {
+    "Symbol": "BTON",
+    "Date": "2026-10-01 09:05:26",
+    "Open": "398",
+    "High": "398",
+    "Low": "372",
+    "Close": "390",
+    "PersentaseUbah": 3.1746032,
+    "Volume": "11400"
+  },
+  {
+    "Symbol": "BTPN",
+    "Date": "2026-10-01 09:27:41",
+    "Open": "2410",
+    "High": "2440",
+    "Low": "2400",
+    "Close": "2400",
+    "PersentaseUbah": 0,
+    "Volume": "14400"
+  },
+  {
+    "Symbol": "BUDI",
+    "Date": "2026-10-01 09:21:08",
+    "Open": "224",
+    "High": "224",
+    "Low": "224",
+    "Close": "224",
+    "PersentaseUbah": 0,
+    "Volume": "12600"
+  },
+  {
+    "Symbol": "BUKK",
+    "Date": "2026-10-01 09:27:51",
+    "Open": "985",
+    "High": "985",
+    "Low": "975",
+    "Close": "975",
+    "PersentaseUbah": -1.5151515,
+    "Volume": "20800"
+  },
+  {
+    "Symbol": "BULL",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "340",
+    "High": "344",
+    "Low": "336",
+    "Close": "338",
+    "PersentaseUbah": -0.5882353,
+    "Volume": "21808200"
+  },
+  {
+    "Symbol": "BUMI",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "175",
+    "High": "177",
+    "Low": "173",
+    "Close": "174",
+    "PersentaseUbah": -0.5681818,
+    "Volume": "259202000"
+  },
+  {
+    "Symbol": "BUVA",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "610",
+    "High": "620",
+    "Low": "600",
+    "Close": "605",
+    "PersentaseUbah": 0.84033614,
+    "Volume": "9316200"
+  },
+  {
+    "Symbol": "BVIC",
+    "Date": "2026-10-01 09:28:36",
+    "Open": "88",
+    "High": "88",
+    "Low": "87",
+    "Close": "87",
+    "PersentaseUbah": -1.1363636,
+    "Volume": "90200"
+  },
+  {
+    "Symbol": "BWPT",
+    "Date": "2026-10-01 09:30:38",
+    "Open": "103",
+    "High": "105",
+    "Low": "102",
+    "Close": "103",
+    "PersentaseUbah": 0,
+    "Volume": "11868400"
+  },
+  {
+    "Symbol": "BYAN",
+    "Date": "2026-10-01 09:28:40",
+    "Open": "11800",
+    "High": "11900",
+    "Low": "11800",
+    "Close": "11875",
+    "PersentaseUbah": 0.6369427,
+    "Volume": "74100"
+  },
+  {
+    "Symbol": "CANI",
+    "Date": "2026-06-30 16:00:06",
+    "Open": "122",
+    "High": "135",
+    "Low": "122",
+    "Close": "135",
+    "PersentaseUbah": 0,
+    "Volume": "78500"
+  },
+  {
+    "Symbol": "CASS",
+    "Date": "2026-09-30 16:00:05",
+    "Open": "1840",
+    "High": "1865",
+    "Low": "1800",
+    "Close": "1800",
+    "PersentaseUbah": 0,
+    "Volume": "428200"
+  },
+  {
+    "Symbol": "CEKA",
+    "Date": "2026-10-01 09:16:38",
+    "Open": "2170",
+    "High": "2170",
+    "Low": "2170",
+    "Close": "2170",
+    "PersentaseUbah": 0,
+    "Volume": "2200"
+  },
+  {
+    "Symbol": "CENT",
+    "Date": "2026-10-01 09:28:27",
+    "Open": "93",
+    "High": "96",
+    "Low": "93",
+    "Close": "94",
+    "PersentaseUbah": 2.173913,
+    "Volume": "830500"
+  },
+  {
+    "Symbol": "CFIN",
+    "Date": "2026-10-01 09:28:24",
+    "Open": "356",
+    "High": "358",
+    "Low": "352",
+    "Close": "352",
+    "PersentaseUbah": -0.56497175,
+    "Volume": "67800"
+  },
+  {
+    "Symbol": "CINT",
+    "Date": "2026-10-01 09:28:03",
+    "Open": "188",
+    "High": "191",
+    "Low": "188",
+    "Close": "188",
+    "PersentaseUbah": 0,
+    "Volume": "69000"
+  },
+  {
+    "Symbol": "CITA",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "3320",
+    "High": "3350",
+    "Low": "3320",
+    "Close": "3350",
+    "PersentaseUbah": 0.90909094,
+    "Volume": "7100"
+  },
+  {
+    "Symbol": "CLPI",
+    "Date": "2026-10-01 09:18:48",
+    "Open": "1590",
+    "High": "1590",
+    "Low": "1590",
+    "Close": "1590",
+    "PersentaseUbah": 0,
+    "Volume": "1500"
+  },
+  {
+    "Symbol": "CMNP",
+    "Date": "2026-10-01 09:26:10",
+    "Open": "1400",
+    "High": "1420",
+    "Low": "1395",
+    "Close": "1395",
+    "PersentaseUbah": -0.35714287,
+    "Volume": "31400"
+  },
+  {
+    "Symbol": "CMPP",
+    "Date": "2026-06-30 14:55:01",
+    "Open": "70",
+    "High": "70",
+    "Low": "69",
+    "Close": "69",
+    "PersentaseUbah": 0,
+    "Volume": "2500"
+  },
+  {
+    "Symbol": "CNKO",
+    "Date": "2026-06-30 16:11:39",
+    "Open": "37",
+    "High": "37",
+    "Low": "37",
+    "Close": "37",
+    "PersentaseUbah": 0,
+    "Volume": "2295200"
+  },
+  {
+    "Symbol": "CPIN",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "2990",
+    "High": "3000",
+    "Low": "2950",
+    "Close": "2960",
+    "PersentaseUbah": 0,
+    "Volume": "1476100"
+  },
+  {
+    "Symbol": "CPRO",
+    "Date": "2026-10-01 09:30:33",
+    "Open": "37",
+    "High": "38",
+    "Low": "36",
+    "Close": "38",
+    "PersentaseUbah": 2.7027028,
+    "Volume": "20832000"
+  },
+  {
+    "Symbol": "CSAP",
+    "Date": "2026-09-30 16:08:25",
+    "Open": "282",
+    "High": "286",
+    "Low": "282",
+    "Close": "284",
+    "PersentaseUbah": 0,
+    "Volume": "94600"
+  },
+  {
+    "Symbol": "CTBN",
+    "Date": "2026-10-01 09:15:23",
+    "Open": "2940",
+    "High": "2940",
+    "Low": "2940",
+    "Close": "2940",
+    "PersentaseUbah": 0,
+    "Volume": "700"
+  },
+  {
+    "Symbol": "CTRA",
+    "Date": "2026-10-01 09:30:52",
+    "Open": "535",
+    "High": "535",
+    "Low": "525",
+    "Close": "530",
+    "PersentaseUbah": 0,
+    "Volume": "1254500"
+  },
+  {
+    "Symbol": "CTTH",
+    "Date": "2026-10-01 09:29:42",
+    "Open": "96",
+    "High": "106",
+    "Low": "96",
+    "Close": "96",
+    "PersentaseUbah": 1.0416666,
+    "Volume": "7634000"
+  },
+  {
+    "Symbol": "DART",
+    "Date": "2026-10-01 09:25:09",
+    "Open": "155",
+    "High": "157",
+    "Low": "154",
+    "Close": "154",
+    "PersentaseUbah": 1.3157895,
+    "Volume": "17100"
+  },
+  {
+    "Symbol": "DEFI",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "90",
+    "High": "93",
+    "Low": "88",
+    "Close": "89",
+    "PersentaseUbah": 1.1363636,
+    "Volume": "3105200"
+  },
+  {
+    "Symbol": "DEWA",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "342",
+    "High": "348",
+    "Low": "338",
+    "Close": "342",
+    "PersentaseUbah": 0,
+    "Volume": "48508400"
+  },
+  {
+    "Symbol": "DGIK",
+    "Date": "2026-10-01 09:30:41",
+    "Open": "138",
+    "High": "139",
+    "Low": "137",
+    "Close": "139",
+    "PersentaseUbah": 0.7246377,
+    "Volume": "293400"
+  },
+  {
+    "Symbol": "DILD",
+    "Date": "2026-10-01 09:28:59",
+    "Open": "110",
+    "High": "110",
+    "Low": "108",
+    "Close": "109",
+    "PersentaseUbah": 0,
+    "Volume": "750500"
+  },
+  {
+    "Symbol": "DKFT",
+    "Date": "2026-10-01 09:27:49",
+    "Open": "650",
+    "High": "670",
+    "Low": "650",
+    "Close": "660",
+    "PersentaseUbah": 2.3255813,
+    "Volume": "136000"
+  },
+  {
+    "Symbol": "DLTA",
+    "Date": "2026-10-01 09:23:21",
+    "Open": "1780",
+    "High": "1780",
+    "Low": "1770",
+    "Close": "1770",
+    "PersentaseUbah": -0.28169015,
+    "Volume": "5000"
+  },
+  {
+    "Symbol": "DMAS",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "186",
+    "High": "186",
+    "Low": "183",
+    "Close": "185",
+    "PersentaseUbah": -0.53763443,
+    "Volume": "14017300"
+  },
+  {
+    "Symbol": "DNAR",
+    "Date": "2026-10-01 09:29:06",
+    "Open": "121",
+    "High": "123",
+    "Low": "121",
+    "Close": "121",
+    "PersentaseUbah": -0.8196721,
+    "Volume": "29000"
+  },
+  {
+    "Symbol": "DNET",
+    "Date": "2026-10-01 09:13:15",
+    "Open": "9600",
+    "High": "9650",
+    "Low": "9600",
+    "Close": "9650",
+    "PersentaseUbah": -0.5154639,
+    "Volume": "1500"
+  },
+  {
+    "Symbol": "DOID",
+    "Date": "2026-10-01 09:30:35",
+    "Open": "218",
+    "High": "220",
+    "Low": "210",
+    "Close": "220",
+    "PersentaseUbah": 1.8518518,
+    "Volume": "447500"
+  },
+  {
+    "Symbol": "DPNS",
+    "Date": "2025-10-30 16:09:42",
+    "Open": "306",
+    "High": "320",
+    "Low": "306",
+    "Close": "310",
+    "PersentaseUbah": 0,
+    "Volume": "272500"
+  },
+  {
+    "Symbol": "DSFI",
+    "Date": "2026-10-01 09:30:42",
+    "Open": "84",
+    "High": "84",
+    "Low": "82",
+    "Close": "84",
+    "PersentaseUbah": 0,
+    "Volume": "522100"
+  },
+  {
+    "Symbol": "DSNG",
+    "Date": "2026-10-01 09:30:23",
+    "Open": "1550",
+    "High": "1565",
+    "Low": "1550",
+    "Close": "1560",
+    "PersentaseUbah": 0.6430868,
+    "Volume": "65200"
+  },
+  {
+    "Symbol": "DSSA",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "1095",
+    "High": "1115",
+    "Low": "1085",
+    "Close": "1100",
+    "PersentaseUbah": 2.8037384,
+    "Volume": "83304700"
+  },
+  {
+    "Symbol": "DUTI",
+    "Date": "2026-09-29 15:46:34",
+    "Open": "4500",
+    "High": "4700",
+    "Low": "4500",
+    "Close": "4700",
+    "PersentaseUbah": 0,
+    "Volume": "400"
+  },
+  {
+    "Symbol": "DVLA",
+    "Date": "2026-10-01 08:58:04",
+    "Open": "1585",
+    "High": "1585",
+    "Low": "1585",
+    "Close": "1585",
+    "PersentaseUbah": 0,
+    "Volume": "1600"
+  },
+  {
+    "Symbol": "DYAN",
+    "Date": "2026-10-01 09:29:19",
+    "Open": "80",
+    "High": "81",
+    "Low": "79",
+    "Close": "80",
+    "PersentaseUbah": 0,
+    "Volume": "1247900"
+  },
+  {
+    "Symbol": "ECII",
+    "Date": "2026-10-01 09:24:29",
+    "Open": "155",
+    "High": "157",
+    "Low": "150",
+    "Close": "153",
+    "PersentaseUbah": 1.3245033,
+    "Volume": "175800"
+  },
+  {
+    "Symbol": "EKAD",
+    "Date": "2026-10-01 09:28:45",
+    "Open": "374",
+    "High": "380",
+    "Low": "372",
+    "Close": "374",
+    "PersentaseUbah": 0,
+    "Volume": "114200"
+  },
+  {
+    "Symbol": "ELSA",
+    "Date": "2026-10-01 09:28:59",
+    "Open": "650",
+    "High": "650",
+    "Low": "640",
+    "Close": "640",
+    "PersentaseUbah": -0.7751938,
+    "Volume": "1132300"
+  },
+  {
+    "Symbol": "ELTY",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "32",
+    "High": "32",
+    "Low": "30",
+    "Close": "30",
+    "PersentaseUbah": -6.25,
+    "Volume": "69990600"
+  },
+  {
+    "Symbol": "EMDE",
+    "Date": "2026-10-01 09:29:12",
+    "Open": "68",
+    "High": "68",
+    "Low": "66",
+    "Close": "66",
+    "PersentaseUbah": -2.8985507,
+    "Volume": "133100"
+  },
+  {
+    "Symbol": "EMTK",
+    "Date": "2026-10-01 09:30:51",
+    "Open": "390",
+    "High": "398",
+    "Low": "390",
+    "Close": "394",
+    "PersentaseUbah": 1.5463917,
+    "Volume": "9543100"
+  },
+  {
+    "Symbol": "ENRG",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "1335",
+    "High": "1405",
+    "Low": "1335",
+    "Close": "1390",
+    "PersentaseUbah": 2.9629629,
+    "Volume": "42555100"
+  },
+  {
+    "Symbol": "EPMT",
+    "Date": "2026-10-01 09:12:10",
+    "Open": "2630",
+    "High": "2650",
+    "Low": "2630",
+    "Close": "2630",
+    "PersentaseUbah": 0,
+    "Volume": "100300"
+  },
+  {
+    "Symbol": "ERAA",
+    "Date": "2026-10-01 09:30:44",
+    "Open": "590",
+    "High": "595",
+    "Low": "575",
+    "Close": "580",
+    "PersentaseUbah": -2.5210085,
+    "Volume": "26084300"
+  },
+  {
+    "Symbol": "ERTX",
+    "Date": "2026-10-01 09:27:37",
+    "Open": "155",
+    "High": "155",
+    "Low": "155",
+    "Close": "155",
+    "PersentaseUbah": 0,
+    "Volume": "2600"
+  },
+  {
+    "Symbol": "ESSA",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "570",
+    "High": "570",
+    "Low": "565",
+    "Close": "570",
+    "PersentaseUbah": 0,
+    "Volume": "1271400"
+  },
+  {
+    "Symbol": "ESTI",
+    "Date": "2026-10-01 09:29:14",
+    "Open": "143",
+    "High": "144",
+    "Low": "142",
+    "Close": "143",
+    "PersentaseUbah": 0,
+    "Volume": "121000"
+  },
+  {
+    "Symbol": "ETWA",
+    "Date": "2024-07-24 03:00:00",
+    "Open": "0",
+    "High": "70",
+    "Low": "70",
+    "Close": "70",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "EXCL",
+    "Date": "2026-10-01 09:30:44",
+    "Open": "2420",
+    "High": "2450",
+    "Low": "2390",
+    "Close": "2420",
+    "PersentaseUbah": 0.41493776,
+    "Volume": "2191200"
+  },
+  {
+    "Symbol": "FAST",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "414",
+    "High": "418",
+    "Low": "408",
+    "Close": "408",
+    "PersentaseUbah": -1.4492754,
+    "Volume": "1063400"
+  },
+  {
+    "Symbol": "FASW",
+    "Date": "2025-01-30 09:55:01",
+    "Open": "5450",
+    "High": "5450",
+    "Low": "5450",
+    "Close": "5450",
+    "PersentaseUbah": 0,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "FISH",
+    "Date": "2026-10-01 09:28:32",
+    "Open": "600",
+    "High": "600",
+    "Low": "570",
+    "Close": "580",
+    "PersentaseUbah": -3.3333333,
+    "Volume": "25400"
+  },
+  {
+    "Symbol": "FMII",
+    "Date": "2026-10-01 09:18:16",
+    "Open": "242",
+    "High": "248",
+    "Low": "238",
+    "Close": "246",
+    "PersentaseUbah": 2.5,
+    "Volume": "2300"
+  },
+  {
+    "Symbol": "FORU",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "191",
+    "High": "191",
+    "Low": "191",
+    "Close": "191",
+    "PersentaseUbah": -14.732142,
+    "Volume": "1290800"
+  },
+  {
+    "Symbol": "FPNI",
+    "Date": "2026-10-01 09:30:10",
+    "Open": "492",
+    "High": "500",
+    "Low": "484",
+    "Close": "490",
+    "PersentaseUbah": -0.40650406,
+    "Volume": "148500"
+  },
+  {
+    "Symbol": "GDST",
+    "Date": "2026-10-01 09:28:53",
+    "Open": "106",
+    "High": "108",
+    "Low": "106",
+    "Close": "107",
+    "PersentaseUbah": 2.8846154,
+    "Volume": "705100"
+  },
+  {
+    "Symbol": "GDYR",
+    "Date": "2026-10-01 09:20:53",
+    "Open": "1120",
+    "High": "1150",
+    "Low": "1120",
+    "Close": "1130",
+    "PersentaseUbah": 1.8018018,
+    "Volume": "159900"
+  },
+  {
+    "Symbol": "GEMA",
+    "Date": "2026-10-01 09:25:11",
+    "Open": "79",
+    "High": "80",
+    "Low": "79",
+    "Close": "79",
+    "PersentaseUbah": -1.25,
+    "Volume": "8400"
+  },
+  {
+    "Symbol": "GEMS",
+    "Date": "2026-10-01 09:30:29",
+    "Open": "7800",
+    "High": "8050",
+    "Low": "7625",
+    "Close": "7950",
+    "PersentaseUbah": 9.655172,
+    "Volume": "406400"
+  },
+  {
+    "Symbol": "GGRM",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "17000",
+    "High": "17000",
+    "Low": "16700",
+    "Close": "16700",
+    "PersentaseUbah": -0.73964494,
+    "Volume": "220300"
+  },
+  {
+    "Symbol": "GIAA",
+    "Date": "2026-10-01 09:30:53",
+    "Open": "55",
+    "High": "56",
+    "Low": "53",
+    "Close": "54",
+    "PersentaseUbah": -5.263158,
+    "Volume": "43696300"
+  },
+  {
+    "Symbol": "GJTL",
+    "Date": "2026-10-01 09:30:42",
+    "Open": "1240",
+    "High": "1240",
+    "Low": "1220",
+    "Close": "1230",
+    "PersentaseUbah": -0.4048583,
+    "Volume": "424300"
+  },
+  {
+    "Symbol": "GLOB",
+    "Date": "2025-10-24 16:00:06",
+    "Open": "155",
+    "High": "155",
+    "Low": "155",
+    "Close": "155",
+    "PersentaseUbah": 0,
+    "Volume": "124000"
+  },
+  {
+    "Symbol": "GMTD",
+    "Date": "2026-10-01 09:29:56",
+    "Open": "980",
+    "High": "1000",
+    "Low": "980",
+    "Close": "985",
+    "PersentaseUbah": 0.5102041,
+    "Volume": "1100"
+  },
+  {
+    "Symbol": "GOLD",
+    "Date": "2026-10-01 09:15:16",
+    "Open": "272",
+    "High": "278",
+    "Low": "272",
+    "Close": "272",
+    "PersentaseUbah": 0.7407407,
+    "Volume": "800"
+  },
+  {
+    "Symbol": "GPRA",
+    "Date": "2026-10-01 09:30:09",
+    "Open": "98",
+    "High": "99",
+    "Low": "97",
+    "Close": "98",
+    "PersentaseUbah": 0,
+    "Volume": "1142100"
+  },
+  {
+    "Symbol": "GSMF",
+    "Date": "2026-10-01 09:27:31",
+    "Open": "87",
+    "High": "87",
+    "Low": "85",
+    "Close": "85",
+    "PersentaseUbah": -1.1627907,
+    "Volume": "21800"
+  },
+  {
+    "Symbol": "GTBO",
+    "Date": "2026-09-30 16:03:15",
+    "Open": "132",
+    "High": "132",
+    "Low": "132",
+    "Close": "132",
+    "PersentaseUbah": 0,
+    "Volume": "83100"
+  },
+  {
+    "Symbol": "GWSA",
+    "Date": "2026-10-01 09:22:47",
+    "Open": "148",
+    "High": "148",
+    "Low": "146",
+    "Close": "146",
+    "PersentaseUbah": -1.3513514,
+    "Volume": "71400"
+  },
+  {
+    "Symbol": "GZCO",
+    "Date": "2026-10-01 09:30:08",
+    "Open": "166",
+    "High": "169",
+    "Low": "164",
+    "Close": "165",
+    "PersentaseUbah": -0.60240966,
+    "Volume": "666500"
+  },
+  {
+    "Symbol": "HADE",
+    "Date": "2026-10-01 09:30:21",
+    "Open": "28",
+    "High": "28",
+    "Low": "26",
+    "Close": "27",
+    "PersentaseUbah": -3.5714285,
+    "Volume": "2844200"
+  },
+  {
+    "Symbol": "HDFA",
+    "Date": "2026-10-01 09:22:31",
+    "Open": "93",
+    "High": "95",
+    "Low": "90",
+    "Close": "95",
+    "PersentaseUbah": 2.1505377,
+    "Volume": "12700"
+  },
+  {
+    "Symbol": "HERO",
+    "Date": "2026-10-01 09:00:58",
+    "Open": "324",
+    "High": "326",
+    "Low": "324",
+    "Close": "326",
+    "PersentaseUbah": 1.242236,
+    "Volume": "2200"
+  },
+  {
+    "Symbol": "HEXA",
+    "Date": "2026-10-01 09:29:24",
+    "Open": "3510",
+    "High": "3510",
+    "Low": "3420",
+    "Close": "3450",
+    "PersentaseUbah": -1.7094017,
+    "Volume": "182000"
+  },
+  {
+    "Symbol": "HITS",
+    "Date": "2025-03-25 16:13:00",
+    "Open": "191",
+    "High": "236",
+    "Low": "116",
+    "Close": "116",
+    "PersentaseUbah": 0,
+    "Volume": "16009800"
+  },
+  {
+    "Symbol": "HMSP",
+    "Date": "2026-10-01 09:30:28",
+    "Open": "625",
+    "High": "630",
+    "Low": "620",
+    "Close": "625",
+    "PersentaseUbah": 0,
+    "Volume": "1351400"
+  },
+  {
+    "Symbol": "HRUM",
+    "Date": "2026-10-01 09:30:46",
+    "Open": "850",
+    "High": "850",
+    "Low": "840",
+    "Close": "845",
+    "PersentaseUbah": -0.5882353,
+    "Volume": "1162700"
+  },
+  {
+    "Symbol": "IATA",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "92",
+    "High": "93",
+    "Low": "90",
+    "Close": "91",
+    "PersentaseUbah": -1.0869565,
+    "Volume": "35051600"
+  },
+  {
+    "Symbol": "IBFN",
+    "Date": "2026-06-30 16:00:06",
+    "Open": "74",
+    "High": "74",
+    "Low": "62",
+    "Close": "63",
+    "PersentaseUbah": 0,
+    "Volume": "799400"
+  },
+  {
+    "Symbol": "IBST",
+    "Date": "2026-04-20 14:55:01",
+    "Open": "8450",
+    "High": "8475",
+    "Low": "8450",
+    "Close": "8475",
+    "PersentaseUbah": 0,
+    "Volume": "900"
+  },
+  {
+    "Symbol": "ICBP",
+    "Date": "2026-10-01 09:30:40",
+    "Open": "6700",
+    "High": "6725",
+    "Low": "6650",
+    "Close": "6675",
+    "PersentaseUbah": 0,
+    "Volume": "278900"
+  },
+  {
+    "Symbol": "ICON",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "129",
+    "High": "129",
+    "Low": "123",
+    "Close": "125",
+    "PersentaseUbah": -3.1007752,
+    "Volume": "1592900"
+  },
+  {
+    "Symbol": "IGAR",
+    "Date": "2026-09-30 15:48:46",
+    "Open": "480",
+    "High": "480",
+    "Low": "460",
+    "Close": "466",
+    "PersentaseUbah": 0,
+    "Volume": "62300"
+  },
+  {
+    "Symbol": "IKAI",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "20",
+    "High": "20",
+    "Low": "19",
+    "Close": "19",
+    "PersentaseUbah": -4.7619047,
+    "Volume": "11794700"
+  },
+  {
+    "Symbol": "IKBI",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "560",
+    "High": "560",
+    "Low": "550",
+    "Close": "550",
+    "PersentaseUbah": -0.9009009,
+    "Volume": "95700"
+  },
+  {
+    "Symbol": "IMAS",
+    "Date": "2026-10-01 09:07:20",
+    "Open": "860",
+    "High": "860",
+    "Low": "860",
+    "Close": "860",
+    "PersentaseUbah": 0,
+    "Volume": "700"
+  },
+  {
+    "Symbol": "IMJS",
+    "Date": "2026-10-01 09:30:07",
+    "Open": "169",
+    "High": "169",
+    "Low": "168",
+    "Close": "169",
+    "PersentaseUbah": 0,
+    "Volume": "100400"
+  },
+  {
+    "Symbol": "IMPC",
+    "Date": "2026-10-01 09:30:15",
+    "Open": "1435",
+    "High": "1445",
+    "Low": "1375",
+    "Close": "1410",
+    "PersentaseUbah": -1.0526316,
+    "Volume": "9232200"
+  },
+  {
+    "Symbol": "INAF",
+    "Date": "2024-07-01 14:55:02",
+    "Open": "0",
+    "High": "126",
+    "Low": "126",
+    "Close": "126",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "INAI",
+    "Date": "2026-10-01 09:22:43",
+    "Open": "155",
+    "High": "155",
+    "Low": "151",
+    "Close": "155",
+    "PersentaseUbah": 1.9736842,
+    "Volume": "64200"
+  },
+  {
+    "Symbol": "INCI",
+    "Date": "2026-10-01 09:22:00",
+    "Open": "795",
+    "High": "810",
+    "Low": "795",
+    "Close": "810",
+    "PersentaseUbah": 1.8867924,
+    "Volume": "500"
+  },
+  {
+    "Symbol": "INCO",
+    "Date": "2026-10-01 09:30:56",
+    "Open": "4220",
+    "High": "4270",
+    "Low": "4220",
+    "Close": "4240",
+    "PersentaseUbah": 0.47393364,
+    "Volume": "1135300"
+  },
+  {
+    "Symbol": "INDF",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "6700",
+    "High": "6750",
+    "Low": "6700",
+    "Close": "6700",
+    "PersentaseUbah": -0.37174723,
+    "Volume": "189600"
+  },
+  {
+    "Symbol": "INDR",
+    "Date": "2026-09-30 16:02:00",
+    "Open": "2930",
+    "High": "2930",
+    "Low": "2900",
+    "Close": "2900",
+    "PersentaseUbah": 0,
+    "Volume": "5100"
+  },
+  {
+    "Symbol": "INDS",
+    "Date": "2026-10-01 09:28:44",
+    "Open": "238",
+    "High": "242",
+    "Low": "236",
+    "Close": "236",
+    "PersentaseUbah": 0,
+    "Volume": "20600"
+  },
+  {
+    "Symbol": "INDX",
+    "Date": "2026-06-29 16:00:04",
+    "Open": "60",
+    "High": "60",
+    "Low": "58",
+    "Close": "60",
+    "PersentaseUbah": 0,
+    "Volume": "1636400"
+  },
+  {
+    "Symbol": "INDY",
+    "Date": "2026-10-01 09:30:27",
+    "Open": "2640",
+    "High": "2650",
+    "Low": "2590",
+    "Close": "2610",
+    "PersentaseUbah": -0.3816794,
+    "Volume": "1892800"
+  },
+  {
+    "Symbol": "INKP",
+    "Date": "2026-10-01 09:29:59",
+    "Open": "8300",
+    "High": "8325",
+    "Low": "8200",
+    "Close": "8225",
+    "PersentaseUbah": 0,
+    "Volume": "147700"
+  },
+  {
+    "Symbol": "INPC",
+    "Date": "2026-10-01 09:28:42",
+    "Open": "138",
+    "High": "141",
+    "Low": "138",
+    "Close": "141",
+    "PersentaseUbah": 2.173913,
+    "Volume": "40600"
+  },
+  {
+    "Symbol": "INPP",
+    "Date": "2026-10-01 09:20:10",
+    "Open": "680",
+    "High": "680",
+    "Low": "675",
+    "Close": "675",
+    "PersentaseUbah": -2.173913,
+    "Volume": "3200"
+  },
+  {
+    "Symbol": "INRU",
+    "Date": "2025-12-17 11:53:21",
+    "Open": "605",
+    "High": "620",
+    "Low": "590",
+    "Close": "590",
+    "PersentaseUbah": 0,
+    "Volume": "34500"
+  },
+  {
+    "Symbol": "INTA",
+    "Date": "2026-06-30 16:00:06",
+    "Open": "65",
+    "High": "65",
+    "Low": "61",
+    "Close": "61",
+    "PersentaseUbah": 0,
+    "Volume": "124400"
+  },
+  {
+    "Symbol": "INTD",
+    "Date": "2026-10-01 09:27:34",
+    "Open": "398",
+    "High": "416",
+    "Low": "398",
+    "Close": "410",
+    "PersentaseUbah": 3.0150754,
+    "Volume": "102300"
+  },
+  {
+    "Symbol": "INTP",
+    "Date": "2026-10-01 09:27:58",
+    "Open": "4850",
+    "High": "4870",
+    "Low": "4820",
+    "Close": "4850",
+    "PersentaseUbah": -0.20576131,
+    "Volume": "47700"
+  },
+  {
+    "Symbol": "IPOL",
+    "Date": "2026-10-01 09:27:26",
+    "Open": "115",
+    "High": "115",
+    "Low": "113",
+    "Close": "113",
+    "PersentaseUbah": 0.89285713,
+    "Volume": "42300"
+  },
+  {
+    "Symbol": "ISAT",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "2200",
+    "High": "2270",
+    "Low": "2190",
+    "Close": "2240",
+    "PersentaseUbah": -0.88495576,
+    "Volume": "8106400"
+  },
+  {
+    "Symbol": "ISSP",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "402",
+    "High": "402",
+    "Low": "390",
+    "Close": "398",
+    "PersentaseUbah": -1,
+    "Volume": "288800"
+  },
+  {
+    "Symbol": "ITMA",
+    "Date": "2026-10-01 09:29:08",
+    "Open": "1355",
+    "High": "1465",
+    "Low": "1355",
+    "Close": "1425",
+    "PersentaseUbah": 2.8985507,
+    "Volume": "5100"
+  },
+  {
+    "Symbol": "ITMG",
+    "Date": "2026-10-01 09:29:57",
+    "Open": "25225",
+    "High": "25225",
+    "Low": "25100",
+    "Close": "25150",
+    "PersentaseUbah": -0.1984127,
+    "Volume": "100700"
+  },
+  {
+    "Symbol": "JAWA",
+    "Date": "2026-10-01 09:30:13",
+    "Open": "171",
+    "High": "173",
+    "Low": "170",
+    "Close": "172",
+    "PersentaseUbah": 0.5847953,
+    "Volume": "892700"
+  },
+  {
+    "Symbol": "JECC",
+    "Date": "2026-10-01 09:29:04",
+    "Open": "770",
+    "High": "770",
+    "Low": "720",
+    "Close": "725",
+    "PersentaseUbah": -2.6845639,
+    "Volume": "18100"
+  },
+  {
+    "Symbol": "JIHD",
+    "Date": "2026-10-01 09:28:52",
+    "Open": "406",
+    "High": "410",
+    "Low": "400",
+    "Close": "404",
+    "PersentaseUbah": 1,
+    "Volume": "849600"
+  },
+  {
+    "Symbol": "JKON",
+    "Date": "2026-10-01 09:26:04",
+    "Open": "80",
+    "High": "80",
+    "Low": "79",
+    "Close": "80",
+    "PersentaseUbah": 0,
+    "Volume": "287200"
+  },
+  {
+    "Symbol": "JPFA",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "2040",
+    "High": "2050",
+    "Low": "2010",
+    "Close": "2020",
+    "PersentaseUbah": -0.49261084,
+    "Volume": "1213000"
+  },
+  {
+    "Symbol": "JRPT",
+    "Date": "2026-10-01 09:26:57",
+    "Open": "1150",
+    "High": "1155",
+    "Low": "1140",
+    "Close": "1155",
+    "PersentaseUbah": 0.4347826,
+    "Volume": "2500"
+  },
+  {
+    "Symbol": "JSMR",
+    "Date": "2026-10-01 09:27:50",
+    "Open": "2630",
+    "High": "2640",
+    "Low": "2580",
+    "Close": "2620",
+    "PersentaseUbah": 0.38314176,
+    "Volume": "308400"
+  },
+  {
+    "Symbol": "JSPT",
+    "Date": "2026-10-01 09:07:17",
+    "Open": "1370",
+    "High": "1370",
+    "Low": "1370",
+    "Close": "1370",
+    "PersentaseUbah": 0,
+    "Volume": "500"
+  },
+  {
+    "Symbol": "JTPE",
+    "Date": "2026-10-01 09:27:42",
+    "Open": "575",
+    "High": "580",
+    "Low": "575",
+    "Close": "575",
+    "PersentaseUbah": 0,
+    "Volume": "243200"
+  },
+  {
+    "Symbol": "KAEF",
+    "Date": "2026-10-01 09:30:09",
+    "Open": "414",
+    "High": "414",
+    "Low": "410",
+    "Close": "410",
+    "PersentaseUbah": 0,
+    "Volume": "65300"
+  },
+  {
+    "Symbol": "KARW",
+    "Date": "2026-06-30 16:00:06",
+    "Open": "214",
+    "High": "214",
+    "Low": "212",
+    "Close": "212",
+    "PersentaseUbah": 0,
+    "Volume": "76100"
+  },
+  {
+    "Symbol": "KBLI",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "350",
+    "High": "350",
+    "Low": "342",
+    "Close": "348",
+    "PersentaseUbah": 0,
+    "Volume": "35800"
+  },
+  {
+    "Symbol": "KBLM",
+    "Date": "2026-10-01 09:28:22",
+    "Open": "356",
+    "High": "356",
+    "Low": "348",
+    "Close": "354",
+    "PersentaseUbah": 1.7241379,
+    "Volume": "19800"
+  },
+  {
+    "Symbol": "KBLV",
+    "Date": "2026-10-01 09:29:39",
+    "Open": "106",
+    "High": "106",
+    "Low": "99",
+    "Close": "101",
+    "PersentaseUbah": -2.8846154,
+    "Volume": "3955100"
+  },
+  {
+    "Symbol": "KDSI",
+    "Date": "2026-10-01 09:08:12",
+    "Open": "468",
+    "High": "468",
+    "Low": "468",
+    "Close": "468",
+    "PersentaseUbah": 0,
+    "Volume": "9300"
+  },
+  {
+    "Symbol": "KIAS",
+    "Date": "2025-07-30 14:55:01",
+    "Open": "20",
+    "High": "21",
+    "Low": "20",
+    "Close": "21",
+    "PersentaseUbah": 0,
+    "Volume": "41100"
+  },
+  {
+    "Symbol": "KICI",
+    "Date": "2026-10-01 09:30:51",
+    "Open": "294",
+    "High": "294",
+    "Low": "276",
+    "Close": "284",
+    "PersentaseUbah": -1.3793104,
+    "Volume": "575500"
+  },
+  {
+    "Symbol": "KIJA",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "160",
+    "High": "161",
+    "Low": "157",
+    "Close": "158",
+    "PersentaseUbah": -0.625,
+    "Volume": "20043600"
+  },
+  {
+    "Symbol": "KKGI",
+    "Date": "2026-10-01 09:29:58",
+    "Open": "294",
+    "High": "294",
+    "Low": "290",
+    "Close": "294",
+    "PersentaseUbah": 0,
+    "Volume": "379500"
+  },
+  {
+    "Symbol": "KLBF",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "720",
+    "High": "730",
+    "Low": "720",
+    "Close": "725",
+    "PersentaseUbah": -0.6802721,
+    "Volume": "2744400"
+  },
+  {
+    "Symbol": "KOBX",
+    "Date": "2026-10-01 09:29:16",
+    "Open": "171",
+    "High": "175",
+    "Low": "171",
+    "Close": "174",
+    "PersentaseUbah": 1.754386,
+    "Volume": "6900"
+  },
+  {
+    "Symbol": "KOIN",
+    "Date": "2026-06-30 16:00:06",
+    "Open": "79",
+    "High": "79",
+    "Low": "78",
+    "Close": "78",
+    "PersentaseUbah": 0,
+    "Volume": "61500"
+  },
+  {
+    "Symbol": "KONI",
+    "Date": "2026-10-01 09:17:56",
+    "Open": "1930",
+    "High": "1930",
+    "Low": "1930",
+    "Close": "1930",
+    "PersentaseUbah": 0.5208333,
+    "Volume": "1700"
+  },
+  {
+    "Symbol": "KOPI",
+    "Date": "2026-10-01 09:30:53",
+    "Open": "197",
+    "High": "199",
+    "Low": "196",
+    "Close": "196",
+    "PersentaseUbah": -0.5076142,
+    "Volume": "17300"
+  },
+  {
+    "Symbol": "KPIG",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "43",
+    "High": "48",
+    "Low": "43",
+    "Close": "47",
+    "PersentaseUbah": 9.302325,
+    "Volume": "72585700"
+  },
+  {
+    "Symbol": "KRAS",
+    "Date": "2026-10-01 09:30:45",
+    "Open": "218",
+    "High": "220",
+    "Low": "216",
+    "Close": "218",
+    "PersentaseUbah": 0.9259259,
+    "Volume": "64900"
+  },
+  {
+    "Symbol": "KREN",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "15",
+    "High": "15",
+    "Low": "14",
+    "Close": "14",
+    "PersentaseUbah": -6.25,
+    "Volume": "16084700"
+  },
+  {
+    "Symbol": "LAPD",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "73",
+    "High": "75",
+    "Low": "70",
+    "Close": "72",
+    "PersentaseUbah": -1.3513514,
+    "Volume": "8648000"
+  },
+  {
+    "Symbol": "LEAD",
+    "Date": "2026-10-01 09:30:30",
+    "Open": "95",
+    "High": "98",
+    "Low": "95",
+    "Close": "97",
+    "PersentaseUbah": 2.1052632,
+    "Volume": "684900"
+  },
+  {
+    "Symbol": "LINK",
+    "Date": "2026-10-01 09:17:50",
+    "Open": "1660",
+    "High": "1660",
+    "Low": "1645",
+    "Close": "1645",
+    "PersentaseUbah": -0.90361446,
+    "Volume": "14600"
+  },
+  {
+    "Symbol": "LION",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "306",
+    "High": "340",
+    "Low": "306",
+    "Close": "322",
+    "PersentaseUbah": 6.6225166,
+    "Volume": "517500"
+  },
+  {
+    "Symbol": "LMPI",
+    "Date": "2026-09-30 16:00:05",
+    "Open": "159",
+    "High": "165",
+    "Low": "158",
+    "Close": "158",
+    "PersentaseUbah": 0,
+    "Volume": "41200"
+  },
+  {
+    "Symbol": "LMSH",
+    "Date": "2025-01-30 09:55:01",
+    "Open": "256",
+    "High": "256",
+    "Low": "256",
+    "Close": "256",
+    "PersentaseUbah": 0,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "LPCK",
+    "Date": "2026-10-01 09:23:28",
+    "Open": "515",
+    "High": "515",
+    "Low": "510",
+    "Close": "515",
+    "PersentaseUbah": 0,
+    "Volume": "11500"
+  },
+  {
+    "Symbol": "LPGI",
+    "Date": "2026-10-01 09:23:17",
+    "Open": "640",
+    "High": "660",
+    "Low": "640",
+    "Close": "645",
+    "PersentaseUbah": 0.78125,
+    "Volume": "6100"
+  },
+  {
+    "Symbol": "LPIN",
+    "Date": "2026-10-01 09:23:46",
+    "Open": "430",
+    "High": "434",
+    "Low": "430",
+    "Close": "434",
+    "PersentaseUbah": 0.9302326,
+    "Volume": "4300"
+  },
+  {
+    "Symbol": "LPKR",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "46",
+    "High": "47",
+    "Low": "44",
+    "Close": "44",
+    "PersentaseUbah": -2.2222223,
+    "Volume": "30505800"
+  },
+  {
+    "Symbol": "LPLI",
+    "Date": "2026-10-01 09:20:15",
+    "Open": "208",
+    "High": "208",
+    "Low": "208",
+    "Close": "208",
+    "PersentaseUbah": -1.8867924,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "LPPF",
+    "Date": "2026-10-01 09:30:21",
+    "Open": "1575",
+    "High": "1575",
+    "Low": "1565",
+    "Close": "1565",
+    "PersentaseUbah": -0.63492066,
+    "Volume": "179800"
+  },
+  {
+    "Symbol": "LPPS",
+    "Date": "2026-10-01 09:18:47",
+    "Open": "65",
+    "High": "67",
+    "Low": "60",
+    "Close": "63",
+    "PersentaseUbah": -1.5625,
+    "Volume": "53100"
+  },
+  {
+    "Symbol": "LRNA",
+    "Date": "2026-10-01 09:21:41",
+    "Open": "218",
+    "High": "220",
+    "Low": "212",
+    "Close": "216",
+    "PersentaseUbah": 1.8867924,
+    "Volume": "75100"
+  },
+  {
+    "Symbol": "LSIP",
+    "Date": "2026-10-01 09:30:40",
+    "Open": "1460",
+    "High": "1475",
+    "Low": "1455",
+    "Close": "1455",
+    "PersentaseUbah": -0.34013605,
+    "Volume": "886300"
+  },
+  {
+    "Symbol": "LTLS",
+    "Date": "2026-10-01 09:00:01",
+    "Open": "935",
+    "High": "935",
+    "Low": "935",
+    "Close": "935",
+    "PersentaseUbah": 0.53763443,
+    "Volume": "400"
+  },
+  {
+    "Symbol": "MAIN",
+    "Date": "2026-10-01 09:26:01",
+    "Open": "645",
+    "High": "645",
+    "Low": "625",
+    "Close": "635",
+    "PersentaseUbah": 0.7936508,
+    "Volume": "16900"
+  },
+  {
+    "Symbol": "MAPI",
+    "Date": "2026-10-01 09:28:02",
+    "Open": "1550",
+    "High": "1550",
+    "Low": "1530",
+    "Close": "1535",
+    "PersentaseUbah": -0.9677419,
+    "Volume": "152000"
+  },
+  {
+    "Symbol": "MAYA",
+    "Date": "2026-10-01 09:29:09",
+    "Open": "200",
+    "High": "200",
+    "Low": "199",
+    "Close": "199",
+    "PersentaseUbah": -0.5,
+    "Volume": "134800"
+  },
+  {
+    "Symbol": "MBAP",
+    "Date": "2026-10-01 09:29:41",
+    "Open": "1700",
+    "High": "1700",
+    "Low": "1660",
+    "Close": "1680",
+    "PersentaseUbah": 0.5988024,
+    "Volume": "5200"
+  },
+  {
+    "Symbol": "MBSS",
+    "Date": "2026-10-01 09:25:56",
+    "Open": "2890",
+    "High": "2900",
+    "Low": "2890",
+    "Close": "2890",
+    "PersentaseUbah": 0,
+    "Volume": "10700"
+  },
+  {
+    "Symbol": "MBTO",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "143",
+    "High": "164",
+    "Low": "143",
+    "Close": "154",
+    "PersentaseUbah": 7.6923075,
+    "Volume": "28790800"
+  },
+  {
+    "Symbol": "MCOR",
+    "Date": "2026-10-01 09:30:42",
+    "Open": "67",
+    "High": "67",
+    "Low": "66",
+    "Close": "66",
+    "PersentaseUbah": -1.4925373,
+    "Volume": "1487600"
+  },
+  {
+    "Symbol": "MDIA",
+    "Date": "2026-10-01 09:30:53",
+    "Open": "156",
+    "High": "161",
+    "Low": "155",
+    "Close": "156",
+    "PersentaseUbah": 0,
+    "Volume": "18477700"
+  },
+  {
+    "Symbol": "MDKA",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "2880",
+    "High": "2930",
+    "Low": "2860",
+    "Close": "2880",
+    "PersentaseUbah": 0,
+    "Volume": "2674400"
+  },
+  {
+    "Symbol": "MDLN",
+    "Date": "2026-10-01 09:30:43",
+    "Open": "37",
+    "High": "38",
+    "Low": "36",
+    "Close": "38",
+    "PersentaseUbah": 2.7027028,
+    "Volume": "1378600"
+  },
+  {
+    "Symbol": "MDRN",
+    "Date": "2026-06-30 16:04:34",
+    "Open": "28",
+    "High": "28",
+    "Low": "26",
+    "Close": "26",
+    "PersentaseUbah": 0,
+    "Volume": "3269700"
+  },
+  {
+    "Symbol": "MEDC",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "1405",
+    "High": "1405",
+    "Low": "1380",
+    "Close": "1385",
+    "PersentaseUbah": -0.35971224,
+    "Volume": "4438500"
+  },
+  {
+    "Symbol": "MEGA",
+    "Date": "2026-10-01 09:04:38",
+    "Open": "1935",
+    "High": "1940",
+    "Low": "1935",
+    "Close": "1940",
+    "PersentaseUbah": 0.25839794,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "MERK",
+    "Date": "2026-10-01 09:28:46",
+    "Open": "3690",
+    "High": "3690",
+    "Low": "3690",
+    "Close": "3690",
+    "PersentaseUbah": 0,
+    "Volume": "1200"
+  },
+  {
+    "Symbol": "MFMI",
+    "Date": "2025-01-30 16:00:03",
+    "Open": "1300",
+    "High": "1300",
+    "Low": "1300",
+    "Close": "1300",
+    "PersentaseUbah": 0,
+    "Volume": "3700"
+  },
+  {
+    "Symbol": "MGNA",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "142",
+    "High": "186",
+    "Low": "142",
+    "Close": "185",
+    "PersentaseUbah": 32.3741,
+    "Volume": "31886100"
+  },
+  {
+    "Symbol": "MICE",
+    "Date": "2026-10-01 09:23:23",
+    "Open": "494",
+    "High": "496",
+    "Low": "494",
+    "Close": "496",
+    "PersentaseUbah": -0.40160644,
+    "Volume": "13300"
+  },
+  {
+    "Symbol": "MIDI",
+    "Date": "2026-10-01 09:28:54",
+    "Open": "258",
+    "High": "258",
+    "Low": "254",
+    "Close": "258",
+    "PersentaseUbah": 0,
+    "Volume": "246100"
+  },
+  {
+    "Symbol": "MIKA",
+    "Date": "2026-10-01 09:30:28",
+    "Open": "1730",
+    "High": "1730",
+    "Low": "1665",
+    "Close": "1685",
+    "PersentaseUbah": -0.88235295,
+    "Volume": "203200"
+  },
+  {
+    "Symbol": "MIRA",
+    "Date": "2026-10-01 09:30:47",
+    "Open": "25",
+    "High": "26",
+    "Low": "25",
+    "Close": "25",
+    "PersentaseUbah": -3.8461537,
+    "Volume": "4324200"
+  },
+  {
+    "Symbol": "MITI",
+    "Date": "2026-10-01 09:30:27",
+    "Open": "292",
+    "High": "292",
+    "Low": "282",
+    "Close": "286",
+    "PersentaseUbah": -2.0547945,
+    "Volume": "1916200"
+  },
+  {
+    "Symbol": "MKPI",
+    "Date": "2026-10-01 09:10:19",
+    "Open": "21500",
+    "High": "21775",
+    "Low": "21500",
+    "Close": "21775",
+    "PersentaseUbah": 1.3969733,
+    "Volume": "40000"
+  },
+  {
+    "Symbol": "MLBI",
+    "Date": "2026-10-01 09:00:01",
+    "Open": "6750",
+    "High": "6750",
+    "Low": "6750",
+    "Close": "6750",
+    "PersentaseUbah": 0,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "MLIA",
+    "Date": "2026-10-01 09:28:00",
+    "Open": "214",
+    "High": "214",
+    "Low": "212",
+    "Close": "214",
+    "PersentaseUbah": 0,
+    "Volume": "13700"
+  },
+  {
+    "Symbol": "MLPL",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "73",
+    "High": "76",
+    "Low": "73",
+    "Close": "75",
+    "PersentaseUbah": 0,
+    "Volume": "2557600"
+  },
+  {
+    "Symbol": "MLPT",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "1005",
+    "High": "1005",
+    "Low": "935",
+    "Close": "945",
+    "PersentaseUbah": -3.5714285,
+    "Volume": "238100"
+  },
+  {
+    "Symbol": "MMLP",
+    "Date": "2026-10-01 09:28:21",
+    "Open": "300",
+    "High": "304",
+    "Low": "300",
+    "Close": "300",
+    "PersentaseUbah": 0.67114097,
+    "Volume": "211600"
+  },
+  {
+    "Symbol": "MNCN",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "115",
+    "High": "124",
+    "Low": "113",
+    "Close": "121",
+    "PersentaseUbah": 4.3103447,
+    "Volume": "31903300"
+  },
+  {
+    "Symbol": "MPMX",
+    "Date": "2026-10-01 09:30:18",
+    "Open": "1020",
+    "High": "1025",
+    "Low": "1015",
+    "Close": "1015",
+    "PersentaseUbah": -0.49019608,
+    "Volume": "105600"
+  },
+  {
+    "Symbol": "MPPA",
+    "Date": "2026-09-30 16:14:08",
+    "Open": "35",
+    "High": "36",
+    "Low": "35",
+    "Close": "36",
+    "PersentaseUbah": 0,
+    "Volume": "5820600"
+  },
+  {
+    "Symbol": "MRAT",
+    "Date": "2026-10-01 09:07:58",
+    "Open": "372",
+    "High": "372",
+    "Low": "366",
+    "Close": "366",
+    "PersentaseUbah": -1.6129032,
+    "Volume": "7800"
+  },
+  {
+    "Symbol": "MREI",
+    "Date": "2026-06-29 16:00:04",
+    "Open": "965",
+    "High": "975",
+    "Low": "920",
+    "Close": "920",
+    "PersentaseUbah": 0,
+    "Volume": "700"
+  },
+  {
+    "Symbol": "MSKY",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "45",
+    "High": "49",
+    "Low": "44",
+    "Close": "47",
+    "PersentaseUbah": 6.818182,
+    "Volume": "6011700"
+  },
+  {
+    "Symbol": "MTDL",
+    "Date": "2026-10-01 09:28:23",
+    "Open": "496",
+    "High": "500",
+    "Low": "496",
+    "Close": "498",
+    "PersentaseUbah": 0.4032258,
+    "Volume": "77600"
+  },
+  {
+    "Symbol": "MTFN",
+    "Date": "2026-06-30 16:14:56",
+    "Open": "12",
+    "High": "13",
+    "Low": "12",
+    "Close": "13",
+    "PersentaseUbah": 0,
+    "Volume": "21343300"
+  },
+  {
+    "Symbol": "MTLA",
+    "Date": "2026-10-01 09:29:10",
+    "Open": "740",
+    "High": "745",
+    "Low": "695",
+    "Close": "710",
+    "PersentaseUbah": -4.0540543,
+    "Volume": "1023500"
+  },
+  {
+    "Symbol": "MTSM",
+    "Date": "2025-01-30 16:14:29",
+    "Open": "460",
+    "High": "500",
+    "Low": "460",
+    "Close": "500",
+    "PersentaseUbah": 0,
+    "Volume": "8700"
+  },
+  {
+    "Symbol": "MYOH",
+    "Date": "2026-10-01 09:26:50",
+    "Open": "1010",
+    "High": "1010",
+    "Low": "1000",
+    "Close": "1000",
+    "PersentaseUbah": 0,
+    "Volume": "4400"
+  },
+  {
+    "Symbol": "MYOR",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "1390",
+    "High": "1395",
+    "Low": "1380",
+    "Close": "1390",
+    "PersentaseUbah": 0,
+    "Volume": "509800"
+  },
+  {
+    "Symbol": "MYTX",
+    "Date": "2026-06-30 11:55:01",
+    "Open": "41",
+    "High": "41",
+    "Low": "41",
+    "Close": "41",
+    "PersentaseUbah": 0,
+    "Volume": "48300"
+  },
+  {
+    "Symbol": "NELY",
+    "Date": "2026-10-01 09:27:47",
+    "Open": "192",
+    "High": "192",
+    "Low": "190",
+    "Close": "190",
+    "PersentaseUbah": -1.0362694,
+    "Volume": "146800"
+  },
+  {
+    "Symbol": "NIKL",
+    "Date": "2026-10-01 09:28:49",
+    "Open": "189",
+    "High": "190",
+    "Low": "186",
+    "Close": "189",
+    "PersentaseUbah": 0.53475934,
+    "Volume": "245700"
+  },
+  {
+    "Symbol": "NIRO",
+    "Date": "2026-10-01 09:30:11",
+    "Open": "174",
+    "High": "176",
+    "Low": "170",
+    "Close": "171",
+    "PersentaseUbah": 1.7857143,
+    "Volume": "155600"
+  },
+  {
+    "Symbol": "NISP",
+    "Date": "2026-10-01 09:29:14",
+    "Open": "1250",
+    "High": "1255",
+    "Low": "1240",
+    "Close": "1240",
+    "PersentaseUbah": -0.8,
+    "Volume": "733300"
+  },
+  {
+    "Symbol": "NOBU",
+    "Date": "2026-10-01 09:30:33",
+    "Open": "500",
+    "High": "505",
+    "Low": "498",
+    "Close": "500",
+    "PersentaseUbah": 0,
+    "Volume": "1548500"
+  },
+  {
+    "Symbol": "NRCA",
+    "Date": "2026-10-01 09:30:01",
+    "Open": "535",
+    "High": "540",
+    "Low": "530",
+    "Close": "540",
+    "PersentaseUbah": 0.95238096,
+    "Volume": "170100"
+  },
+  {
+    "Symbol": "OKAS",
+    "Date": "2026-10-01 09:24:47",
+    "Open": "99",
+    "High": "101",
+    "Low": "99",
+    "Close": "100",
+    "PersentaseUbah": 0,
+    "Volume": "1425700"
+  },
+  {
+    "Symbol": "OMRE",
+    "Date": "2026-10-01 08:58:03",
+    "Open": "870",
+    "High": "870",
+    "Low": "870",
+    "Close": "870",
+    "PersentaseUbah": -4.3956046,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "PADI",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "40",
+    "High": "43",
+    "Low": "40",
+    "Close": "41",
+    "PersentaseUbah": 0,
+    "Volume": "41359500"
+  },
+  {
+    "Symbol": "PALM",
+    "Date": "2026-10-01 09:29:02",
+    "Open": "278",
+    "High": "278",
+    "Low": "270",
+    "Close": "272",
+    "PersentaseUbah": -2.1582735,
+    "Volume": "28900"
+  },
+  {
+    "Symbol": "PANR",
+    "Date": "2026-10-01 09:08:57",
+    "Open": "394",
+    "High": "394",
+    "Low": "394",
+    "Close": "394",
+    "PersentaseUbah": -1.0050251,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "PANS",
+    "Date": "2026-10-01 09:27:58",
+    "Open": "1655",
+    "High": "1655",
+    "Low": "1645",
+    "Close": "1650",
+    "PersentaseUbah": 0.3030303,
+    "Volume": "6700"
+  },
+  {
+    "Symbol": "PBRX",
+    "Date": "2026-10-01 09:30:18",
+    "Open": "27",
+    "High": "27",
+    "Low": "26",
+    "Close": "26",
+    "PersentaseUbah": -3.7037036,
+    "Volume": "8241400"
+  },
+  {
+    "Symbol": "PDES",
+    "Date": "2026-10-01 08:58:03",
+    "Open": "382",
+    "High": "382",
+    "Low": "382",
+    "Close": "382",
+    "PersentaseUbah": 0,
+    "Volume": "1000"
+  },
+  {
+    "Symbol": "PEGE",
+    "Date": "2026-10-01 09:28:46",
+    "Open": "141",
+    "High": "141",
+    "Low": "137",
+    "Close": "138",
+    "PersentaseUbah": -1.4184397,
+    "Volume": "569400"
+  },
+  {
+    "Symbol": "PGAS",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "1395",
+    "High": "1405",
+    "Low": "1390",
+    "Close": "1400",
+    "PersentaseUbah": 0.35842294,
+    "Volume": "2477900"
+  },
+  {
+    "Symbol": "PGLI",
+    "Date": "2026-10-01 09:21:07",
+    "Open": "212",
+    "High": "218",
+    "Low": "212",
+    "Close": "216",
+    "PersentaseUbah": 1.8867924,
+    "Volume": "2500"
+  },
+  {
+    "Symbol": "PICO",
+    "Date": "2026-10-01 09:30:24",
+    "Open": "152",
+    "High": "158",
+    "Low": "152",
+    "Close": "152",
+    "PersentaseUbah": 0,
+    "Volume": "29700"
+  },
+  {
+    "Symbol": "PJAA",
+    "Date": "2026-10-01 09:16:58",
+    "Open": "456",
+    "High": "456",
+    "Low": "456",
+    "Close": "456",
+    "PersentaseUbah": 1.3333334,
+    "Volume": "500"
+  },
+  {
+    "Symbol": "PKPK",
+    "Date": "2026-10-01 09:29:21",
+    "Open": "6100",
+    "High": "6250",
+    "Low": "6100",
+    "Close": "6150",
+    "PersentaseUbah": 2.074689,
+    "Volume": "455000"
+  },
+  {
+    "Symbol": "PLIN",
+    "Date": "2025-01-30 09:55:01",
+    "Open": "2510",
+    "High": "2510",
+    "Low": "2510",
+    "Close": "2510",
+    "PersentaseUbah": 0,
+    "Volume": "700"
+  },
+  {
+    "Symbol": "PNBN",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "840",
+    "High": "840",
+    "Low": "830",
+    "Close": "835",
+    "PersentaseUbah": -1.183432,
+    "Volume": "88900"
+  },
+  {
+    "Symbol": "PNBS",
+    "Date": "2026-10-01 09:29:48",
+    "Open": "41",
+    "High": "42",
+    "Low": "40",
+    "Close": "41",
+    "PersentaseUbah": 0,
+    "Volume": "1123900"
+  },
+  {
+    "Symbol": "PNIN",
+    "Date": "2026-10-01 09:30:02",
+    "Open": "700",
+    "High": "700",
+    "Low": "695",
+    "Close": "695",
+    "PersentaseUbah": 2.2058823,
+    "Volume": "1200"
+  },
+  {
+    "Symbol": "PNLF",
+    "Date": "2026-10-01 09:30:43",
+    "Open": "192",
+    "High": "196",
+    "Low": "192",
+    "Close": "193",
+    "PersentaseUbah": -0.5154639,
+    "Volume": "4531200"
+  },
+  {
+    "Symbol": "PSAB",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "535",
+    "High": "540",
+    "Low": "525",
+    "Close": "530",
+    "PersentaseUbah": -1.8348624,
+    "Volume": "8193900"
+  },
+  {
+    "Symbol": "PSDN",
+    "Date": "2026-10-01 09:30:30",
+    "Open": "115",
+    "High": "119",
+    "Low": "113",
+    "Close": "118",
+    "PersentaseUbah": 1.7241379,
+    "Volume": "2329000"
+  },
+  {
+    "Symbol": "PSKT",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "230",
+    "High": "230",
+    "Low": "228",
+    "Close": "230",
+    "PersentaseUbah": 0,
+    "Volume": "762600"
+  },
+  {
+    "Symbol": "PTBA",
+    "Date": "2026-10-01 09:30:45",
+    "Open": "3130",
+    "High": "3150",
+    "Low": "3100",
+    "Close": "3130",
+    "PersentaseUbah": 0.32051283,
+    "Volume": "2067100"
+  },
+  {
+    "Symbol": "PTIS",
+    "Date": "2026-10-01 09:30:25",
+    "Open": "220",
+    "High": "224",
+    "Low": "210",
+    "Close": "218",
+    "PersentaseUbah": 0.9259259,
+    "Volume": "55800"
+  },
+  {
+    "Symbol": "PTPP",
+    "Date": "2026-10-01 09:30:21",
+    "Open": "170",
+    "High": "170",
+    "Low": "163",
+    "Close": "165",
+    "PersentaseUbah": -2.366864,
+    "Volume": "1925200"
+  },
+  {
+    "Symbol": "PTRO",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "5125",
+    "High": "5275",
+    "Low": "5100",
+    "Close": "5175",
+    "PersentaseUbah": 0.9708738,
+    "Volume": "8797900"
+  },
+  {
+    "Symbol": "PTSN",
+    "Date": "2026-10-01 09:28:25",
+    "Open": "408",
+    "High": "408",
+    "Low": "394",
+    "Close": "402",
+    "PersentaseUbah": 0.5,
+    "Volume": "280200"
+  },
+  {
+    "Symbol": "PTSP",
+    "Date": "2026-09-30 16:00:04",
+    "Open": "1185",
+    "High": "1185",
+    "Low": "1120",
+    "Close": "1160",
+    "PersentaseUbah": 0,
+    "Volume": "18000"
+  },
+  {
+    "Symbol": "PUDP",
+    "Date": "2026-09-30 15:25:51",
+    "Open": "262",
+    "High": "264",
+    "Low": "260",
+    "Close": "260",
+    "PersentaseUbah": 0,
+    "Volume": "3400"
+  },
+  {
+    "Symbol": "PWON",
+    "Date": "2026-10-01 09:30:13",
+    "Open": "258",
+    "High": "262",
+    "Low": "258",
+    "Close": "260",
+    "PersentaseUbah": 0.7751938,
+    "Volume": "2287600"
+  },
+  {
+    "Symbol": "PYFA",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "208",
+    "High": "212",
+    "Low": "200",
+    "Close": "206",
+    "PersentaseUbah": -0.9708738,
+    "Volume": "6352500"
+  },
+  {
+    "Symbol": "RAJA",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "670",
+    "High": "680",
+    "Low": "655",
+    "Close": "665",
+    "PersentaseUbah": 0,
+    "Volume": "8127800"
+  },
+  {
+    "Symbol": "RALS",
+    "Date": "2026-10-01 09:28:19",
+    "Open": "376",
+    "High": "380",
+    "Low": "372",
+    "Close": "376",
+    "PersentaseUbah": 0,
+    "Volume": "497900"
+  },
+  {
+    "Symbol": "RANC",
+    "Date": "2026-10-01 08:58:03",
+    "Open": "540",
+    "High": "540",
+    "Low": "540",
+    "Close": "540",
+    "PersentaseUbah": 0.93457943,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "RBMS",
+    "Date": "2026-10-01 09:30:32",
+    "Open": "46",
+    "High": "46",
+    "Low": "45",
+    "Close": "45",
+    "PersentaseUbah": 0,
+    "Volume": "565600"
+  },
+  {
+    "Symbol": "RDTX",
+    "Date": "2026-10-01 09:26:30",
+    "Open": "13300",
+    "High": "13350",
+    "Low": "13300",
+    "Close": "13350",
+    "PersentaseUbah": 4.3137255,
+    "Volume": "1000"
+  },
+  {
+    "Symbol": "RELI",
+    "Date": "2026-09-30 15:48:43",
+    "Open": "510",
+    "High": "520",
+    "Low": "510",
+    "Close": "515",
+    "PersentaseUbah": 0,
+    "Volume": "19000"
+  },
+  {
+    "Symbol": "RICY",
+    "Date": "2026-10-01 09:17:31",
+    "Open": "63",
+    "High": "64",
+    "Low": "63",
+    "Close": "63",
+    "PersentaseUbah": 1.6129032,
+    "Volume": "16200"
+  },
+  {
+    "Symbol": "RIGS",
+    "Date": "2026-10-01 09:18:20",
+    "Open": "630",
+    "High": "650",
+    "Low": "630",
+    "Close": "650",
+    "PersentaseUbah": 3.1746032,
+    "Volume": "11400"
+  },
+  {
+    "Symbol": "RODA",
+    "Date": "2026-10-01 09:30:37",
+    "Open": "36",
+    "High": "40",
+    "Low": "36",
+    "Close": "39",
+    "PersentaseUbah": 5.5555553,
+    "Volume": "11030300"
+  },
+  {
+    "Symbol": "ROTI",
+    "Date": "2026-10-01 09:23:59",
+    "Open": "560",
+    "High": "565",
+    "Low": "560",
+    "Close": "565",
+    "PersentaseUbah": 0.89285713,
+    "Volume": "17100"
+  },
+  {
+    "Symbol": "RUIS",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "188",
+    "High": "202",
+    "Low": "188",
+    "Close": "196",
+    "PersentaseUbah": 3.7037036,
+    "Volume": "707700"
+  },
+  {
+    "Symbol": "SAFE",
+    "Date": "2026-10-01 09:30:05",
+    "Open": "700",
+    "High": "710",
+    "Low": "635",
+    "Close": "710",
+    "PersentaseUbah": 24.561403,
+    "Volume": "1152700"
+  },
+  {
+    "Symbol": "SAME",
+    "Date": "2026-10-01 09:24:02",
+    "Open": "292",
+    "High": "298",
+    "Low": "290",
+    "Close": "292",
+    "PersentaseUbah": 2.1126761,
+    "Volume": "59000"
+  },
+  {
+    "Symbol": "SCCO",
+    "Date": "2026-10-01 09:30:31",
+    "Open": "2630",
+    "High": "2740",
+    "Low": "2620",
+    "Close": "2690",
+    "PersentaseUbah": 0.7490637,
+    "Volume": "27600"
+  },
+  {
+    "Symbol": "SCMA",
+    "Date": "2026-10-01 09:30:19",
+    "Open": "173",
+    "High": "173",
+    "Low": "169",
+    "Close": "172",
+    "PersentaseUbah": 0.5813953,
+    "Volume": "3021000"
+  },
+  {
+    "Symbol": "SDMU",
+    "Date": "2026-10-01 09:30:49",
+    "Open": "66",
+    "High": "66",
+    "Low": "63",
+    "Close": "65",
+    "PersentaseUbah": 0,
+    "Volume": "3202800"
+  },
+  {
+    "Symbol": "SDPC",
+    "Date": "2026-10-01 09:09:21",
+    "Open": "192",
+    "High": "192",
+    "Low": "192",
+    "Close": "192",
+    "PersentaseUbah": 0,
+    "Volume": "10000"
+  },
+  {
+    "Symbol": "SDRA",
+    "Date": "2026-10-01 09:02:16",
+    "Open": "204",
+    "High": "204",
+    "Low": "202",
+    "Close": "202",
+    "PersentaseUbah": -1.9417475,
+    "Volume": "11700"
+  },
+  {
+    "Symbol": "SGRO",
+    "Date": "2026-10-01 09:09:43",
+    "Open": "4470",
+    "High": "4470",
+    "Low": "4450",
+    "Close": "4450",
+    "PersentaseUbah": -0.4474273,
+    "Volume": "1200"
+  },
+  {
+    "Symbol": "SHID",
+    "Date": "2026-10-01 09:25:00",
+    "Open": "710",
+    "High": "720",
+    "Low": "680",
+    "Close": "690",
+    "PersentaseUbah": 0.729927,
+    "Volume": "13400"
+  },
+  {
+    "Symbol": "SIDO",
+    "Date": "2026-10-01 09:30:42",
+    "Open": "348",
+    "High": "350",
+    "Low": "346",
+    "Close": "348",
+    "PersentaseUbah": 0,
+    "Volume": "1464000"
+  },
+  {
+    "Symbol": "SILO",
+    "Date": "2026-10-01 09:30:20",
+    "Open": "2060",
+    "High": "2080",
+    "Low": "2000",
+    "Close": "2000",
+    "PersentaseUbah": -2.4390244,
+    "Volume": "251400"
+  },
+  {
+    "Symbol": "SIMP",
+    "Date": "2026-10-01 09:30:43",
+    "Open": "565",
+    "High": "565",
+    "Low": "555",
+    "Close": "560",
+    "PersentaseUbah": -0.88495576,
+    "Volume": "1005100"
+  },
+  {
+    "Symbol": "SIPD",
+    "Date": "2026-10-01 09:06:04",
+    "Open": "815",
+    "High": "815",
+    "Low": "815",
+    "Close": "815",
+    "PersentaseUbah": 1.242236,
+    "Volume": "500"
+  },
+  {
+    "Symbol": "SKBM",
+    "Date": "2026-10-01 09:29:40",
+    "Open": "490",
+    "High": "490",
+    "Low": "490",
+    "Close": "490",
+    "PersentaseUbah": -0.40650406,
+    "Volume": "2000"
+  },
+  {
+    "Symbol": "SKLT",
+    "Date": "2026-10-01 09:29:54",
+    "Open": "202",
+    "High": "204",
+    "Low": "202",
+    "Close": "204",
+    "PersentaseUbah": 0.990099,
+    "Volume": "700"
+  },
+  {
+    "Symbol": "SMAR",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "7600",
+    "High": "7700",
+    "Low": "7475",
+    "Close": "7600",
+    "PersentaseUbah": -1.320132,
+    "Volume": "79600"
+  },
+  {
+    "Symbol": "SMBR",
+    "Date": "2026-10-01 09:30:37",
+    "Open": "152",
+    "High": "153",
+    "Low": "147",
+    "Close": "147",
+    "PersentaseUbah": -3.7974684,
+    "Volume": "710500"
+  },
+  {
+    "Symbol": "SMCB",
+    "Date": "2025-01-30 16:00:03",
+    "Open": "750",
+    "High": "775",
+    "Low": "750",
+    "Close": "775",
+    "PersentaseUbah": 0,
+    "Volume": "10800"
+  },
+  {
+    "Symbol": "SMDM",
+    "Date": "2026-10-01 09:30:37",
+    "Open": "520",
+    "High": "555",
+    "Low": "474",
+    "Close": "476",
+    "PersentaseUbah": -0.42016807,
+    "Volume": "322300"
+  },
+  {
+    "Symbol": "SMDR",
+    "Date": "2026-10-01 09:30:16",
+    "Open": "390",
+    "High": "394",
+    "Low": "386",
+    "Close": "386",
+    "PersentaseUbah": -1.0204082,
+    "Volume": "3808600"
+  },
+  {
+    "Symbol": "SMGR",
+    "Date": "2026-10-01 09:30:24",
+    "Open": "1450",
+    "High": "1485",
+    "Low": "1445",
+    "Close": "1460",
+    "PersentaseUbah": 0.6896552,
+    "Volume": "3218000"
+  },
+  {
+    "Symbol": "SMMA",
+    "Date": "2026-09-29 16:00:05",
+    "Open": "20000",
+    "High": "20025",
+    "Low": "20000",
+    "Close": "20025",
+    "PersentaseUbah": 0,
+    "Volume": "400"
+  },
+  {
+    "Symbol": "SMMT",
+    "Date": "2026-09-30 16:00:04",
+    "Open": "3490",
+    "High": "3570",
+    "Low": "3390",
+    "Close": "3520",
+    "PersentaseUbah": 0,
+    "Volume": "711500"
+  },
+  {
+    "Symbol": "SMRA",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "244",
+    "High": "244",
+    "Low": "238",
+    "Close": "242",
+    "PersentaseUbah": -0.8264463,
+    "Volume": "2519600"
+  },
+  {
+    "Symbol": "SMSM",
+    "Date": "2026-10-01 09:30:52",
+    "Open": "1685",
+    "High": "1685",
+    "Low": "1665",
+    "Close": "1670",
+    "PersentaseUbah": -0.89285713,
+    "Volume": "291600"
+  },
+  {
+    "Symbol": "SOCI",
+    "Date": "2026-10-01 09:29:30",
+    "Open": "625",
+    "High": "625",
+    "Low": "610",
+    "Close": "615",
+    "PersentaseUbah": -0.8064516,
+    "Volume": "1064000"
+  },
+  {
+    "Symbol": "SONA",
+    "Date": "2026-09-30 16:04:36",
+    "Open": "3610",
+    "High": "4320",
+    "Low": "3400",
+    "Close": "4230",
+    "PersentaseUbah": 0,
+    "Volume": "359800"
+  },
+  {
+    "Symbol": "SPMA",
+    "Date": "2026-10-01 09:24:41",
+    "Open": "162",
+    "High": "162",
+    "Low": "162",
+    "Close": "162",
+    "PersentaseUbah": 0,
+    "Volume": "2800"
+  },
+  {
+    "Symbol": "SQMI",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "92",
+    "High": "95",
+    "Low": "91",
+    "Close": "93",
+    "PersentaseUbah": 4.494382,
+    "Volume": "63096400"
+  },
+  {
+    "Symbol": "SRAJ",
+    "Date": "2026-09-29 13:30:04",
+    "Open": "13000",
+    "High": "13000",
+    "Low": "13000",
+    "Close": "13000",
+    "PersentaseUbah": 0,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "SRSN",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "133",
+    "High": "133",
+    "Low": "126",
+    "Close": "128",
+    "PersentaseUbah": -4.477612,
+    "Volume": "113993700"
+  },
+  {
+    "Symbol": "SRTG",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "1775",
+    "High": "1800",
+    "Low": "1765",
+    "Close": "1765",
+    "PersentaseUbah": -0.84033614,
+    "Volume": "194100"
+  },
+  {
+    "Symbol": "SSIA",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "1670",
+    "High": "1685",
+    "Low": "1660",
+    "Close": "1675",
+    "PersentaseUbah": -0.29761904,
+    "Volume": "521000"
+  },
+  {
+    "Symbol": "SSMS",
+    "Date": "2026-10-01 09:30:27",
+    "Open": "1050",
+    "High": "1060",
+    "Low": "1030",
+    "Close": "1040",
+    "PersentaseUbah": -0.47619048,
+    "Volume": "5314900"
+  },
+  {
+    "Symbol": "SSTM",
+    "Date": "2026-10-01 09:25:08",
+    "Open": "418",
+    "High": "420",
+    "Low": "406",
+    "Close": "418",
+    "PersentaseUbah": -0.47619048,
+    "Volume": "21600"
+  },
+  {
+    "Symbol": "STAR",
+    "Date": "2026-10-01 09:26:18",
+    "Open": "308",
+    "High": "316",
+    "Low": "300",
+    "Close": "304",
+    "PersentaseUbah": -0.6535948,
+    "Volume": "9700"
+  },
+  {
+    "Symbol": "STTP",
+    "Date": "2026-10-01 09:27:42",
+    "Open": "8900",
+    "High": "8900",
+    "Low": "8900",
+    "Close": "8900",
+    "PersentaseUbah": -1.3661202,
+    "Volume": "3000"
+  },
+  {
+    "Symbol": "SULI",
+    "Date": "2026-10-01 09:30:51",
+    "Open": "74",
+    "High": "75",
+    "Low": "73",
+    "Close": "73",
+    "PersentaseUbah": -1.3513514,
+    "Volume": "396200"
+  },
+  {
+    "Symbol": "SUPR",
+    "Date": "2025-04-14 10:55:01",
+    "Open": "43850",
+    "High": "43850",
+    "Low": "43850",
+    "Close": "43850",
+    "PersentaseUbah": 0,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "TALF",
+    "Date": "2026-10-01 09:30:22",
+    "Open": "670",
+    "High": "670",
+    "Low": "670",
+    "Close": "670",
+    "PersentaseUbah": 2.2900763,
+    "Volume": "2000"
+  },
+  {
+    "Symbol": "TARA",
+    "Date": "2026-10-01 09:30:18",
+    "Open": "33",
+    "High": "33",
+    "Low": "31",
+    "Close": "32",
+    "PersentaseUbah": -3.030303,
+    "Volume": "1195300"
+  },
+  {
+    "Symbol": "TAXI",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "15",
+    "High": "16",
+    "Low": "14",
+    "Close": "16",
+    "PersentaseUbah": 0,
+    "Volume": "63164500"
+  },
+  {
+    "Symbol": "TBIG",
+    "Date": "2026-10-01 09:30:19",
+    "Open": "1475",
+    "High": "1475",
+    "Low": "1455",
+    "Close": "1455",
+    "PersentaseUbah": -1.3559322,
+    "Volume": "13800"
+  },
+  {
+    "Symbol": "TBLA",
+    "Date": "2026-10-01 09:30:37",
+    "Open": "595",
+    "High": "600",
+    "Low": "590",
+    "Close": "595",
+    "PersentaseUbah": 0,
+    "Volume": "67600"
+  },
+  {
+    "Symbol": "TBMS",
+    "Date": "2026-10-01 09:30:20",
+    "Open": "1185",
+    "High": "1235",
+    "Low": "1185",
+    "Close": "1235",
+    "PersentaseUbah": 4.2194095,
+    "Volume": "1100"
+  },
+  {
+    "Symbol": "TCID",
+    "Date": "2026-09-30 10:51:56",
+    "Open": "2510",
+    "High": "2610",
+    "Low": "2410",
+    "Close": "2450",
+    "PersentaseUbah": 0,
+    "Volume": "1300"
+  },
+  {
+    "Symbol": "TELE",
+    "Date": "2024-12-24 16:13:29",
+    "Open": "10",
+    "High": "10",
+    "Low": "9",
+    "Close": "9",
+    "PersentaseUbah": 0,
+    "Volume": "779300"
+  },
+  {
+    "Symbol": "TFCO",
+    "Date": "2026-10-01 09:11:56",
+    "Open": "810",
+    "High": "810",
+    "Low": "750",
+    "Close": "765",
+    "PersentaseUbah": -5.5555553,
+    "Volume": "2300"
+  },
+  {
+    "Symbol": "TGKA",
+    "Date": "2026-10-01 09:04:39",
+    "Open": "4900",
+    "High": "4900",
+    "Low": "4900",
+    "Close": "4900",
+    "PersentaseUbah": 0.20449898,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "TIFA",
+    "Date": "2026-10-01 09:12:13",
+    "Open": "288",
+    "High": "288",
+    "Low": "280",
+    "Close": "284",
+    "PersentaseUbah": -2.739726,
+    "Volume": "7300"
+  },
+  {
+    "Symbol": "TINS",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "4650",
+    "High": "4670",
+    "Low": "4620",
+    "Close": "4620",
+    "PersentaseUbah": -0.6451613,
+    "Volume": "3308000"
+  },
+  {
+    "Symbol": "TIRA",
+    "Date": "2026-10-01 09:28:26",
+    "Open": "354",
+    "High": "354",
+    "Low": "340",
+    "Close": "352",
+    "PersentaseUbah": -0.56497175,
+    "Volume": "4100"
+  },
+  {
+    "Symbol": "TIRT",
+    "Date": "2026-06-30 16:02:00",
+    "Open": "650",
+    "High": "650",
+    "Low": "590",
+    "Close": "590",
+    "PersentaseUbah": 0,
+    "Volume": "520000"
+  },
+  {
+    "Symbol": "TKIM",
+    "Date": "2026-10-01 09:29:02",
+    "Open": "7175",
+    "High": "7175",
+    "Low": "7075",
+    "Close": "7125",
+    "PersentaseUbah": -0.6968641,
+    "Volume": "68000"
+  },
+  {
+    "Symbol": "TLKM",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "2250",
+    "High": "2300",
+    "Low": "2240",
+    "Close": "2280",
+    "PersentaseUbah": -0.4385965,
+    "Volume": "47958500"
+  },
+  {
+    "Symbol": "TMAS",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "119",
+    "High": "120",
+    "Low": "119",
+    "Close": "119",
+    "PersentaseUbah": 0,
+    "Volume": "336900"
+  },
+  {
+    "Symbol": "TMPO",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "177",
+    "High": "178",
+    "Low": "171",
+    "Close": "173",
+    "PersentaseUbah": -4.4198895,
+    "Volume": "14066200"
+  },
+  {
+    "Symbol": "TOBA",
+    "Date": "2026-10-01 09:30:18",
+    "Open": "472",
+    "High": "476",
+    "Low": "468",
+    "Close": "472",
+    "PersentaseUbah": 0,
+    "Volume": "543000"
+  },
+  {
+    "Symbol": "TOTL",
+    "Date": "2026-10-01 09:30:23",
+    "Open": "1500",
+    "High": "1510",
+    "Low": "1495",
+    "Close": "1495",
+    "PersentaseUbah": -0.66445184,
+    "Volume": "281900"
+  },
+  {
+    "Symbol": "TOTO",
+    "Date": "2026-10-01 09:26:51",
+    "Open": "240",
+    "High": "242",
+    "Low": "238",
+    "Close": "242",
+    "PersentaseUbah": 0,
+    "Volume": "11000"
+  },
+  {
+    "Symbol": "TOWR",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "404",
+    "High": "406",
+    "Low": "398",
+    "Close": "400",
+    "PersentaseUbah": 0,
+    "Volume": "7892200"
+  },
+  {
+    "Symbol": "TPIA",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "1735",
+    "High": "1770",
+    "Low": "1725",
+    "Close": "1735",
+    "PersentaseUbah": 0,
+    "Volume": "15803200"
+  },
+  {
+    "Symbol": "TPMA",
+    "Date": "2026-10-01 09:30:11",
+    "Open": "450",
+    "High": "452",
+    "Low": "446",
+    "Close": "448",
+    "PersentaseUbah": 0,
+    "Volume": "62800"
+  },
+  {
+    "Symbol": "TRIM",
+    "Date": "2026-10-01 09:24:45",
+    "Open": "795",
+    "High": "800",
+    "Low": "795",
+    "Close": "795",
+    "PersentaseUbah": 0,
+    "Volume": "63400"
+  },
+  {
+    "Symbol": "TRIS",
+    "Date": "2026-10-01 09:30:43",
+    "Open": "170",
+    "High": "172",
+    "Low": "170",
+    "Close": "171",
+    "PersentaseUbah": 0.5847953,
+    "Volume": "1034600"
+  },
+  {
+    "Symbol": "TRST",
+    "Date": "2026-10-01 09:26:19",
+    "Open": "472",
+    "High": "472",
+    "Low": "472",
+    "Close": "472",
+    "PersentaseUbah": -0.42194092,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "TRUS",
+    "Date": "2026-10-01 09:14:29",
+    "Open": "440",
+    "High": "444",
+    "Low": "440",
+    "Close": "444",
+    "PersentaseUbah": 0,
+    "Volume": "300"
+  },
+  {
+    "Symbol": "TSPC",
+    "Date": "2026-10-01 09:28:57",
+    "Open": "2630",
+    "High": "2630",
+    "Low": "2610",
+    "Close": "2610",
+    "PersentaseUbah": 0,
+    "Volume": "18600"
+  },
+  {
+    "Symbol": "ULTJ",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "2050",
+    "High": "2060",
+    "Low": "2040",
+    "Close": "2040",
+    "PersentaseUbah": -0.4878049,
+    "Volume": "1529200"
+  },
+  {
+    "Symbol": "UNIC",
+    "Date": "2026-10-01 09:21:18",
+    "Open": "15000",
+    "High": "15025",
+    "Low": "14975",
+    "Close": "14975",
+    "PersentaseUbah": -0.3327787,
+    "Volume": "800"
+  },
+  {
+    "Symbol": "UNSP",
+    "Date": "2026-10-01 09:30:41",
+    "Open": "324",
+    "High": "328",
+    "Low": "316",
+    "Close": "324",
+    "PersentaseUbah": 0,
+    "Volume": "812400"
+  },
+  {
+    "Symbol": "UNTR",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "27000",
+    "High": "27000",
+    "Low": "26050",
+    "Close": "26050",
+    "PersentaseUbah": -3.7857802,
+    "Volume": "674600"
+  },
+  {
+    "Symbol": "UNVR",
+    "Date": "2026-10-01 09:30:46",
+    "Open": "1620",
+    "High": "1625",
+    "Low": "1615",
+    "Close": "1625",
+    "PersentaseUbah": 0.30864197,
+    "Volume": "5524700"
+  },
+  {
+    "Symbol": "VICO",
+    "Date": "2026-10-01 09:23:22",
+    "Open": "150",
+    "High": "154",
+    "Low": "146",
+    "Close": "146",
+    "PersentaseUbah": -3.3112583,
+    "Volume": "8200"
+  },
+  {
+    "Symbol": "VINS",
+    "Date": "2026-10-01 09:02:23",
+    "Open": "141",
+    "High": "141",
+    "Low": "141",
+    "Close": "141",
+    "PersentaseUbah": 0.71428573,
+    "Volume": "400"
+  },
+  {
+    "Symbol": "VIVA",
+    "Date": "2026-10-01 09:30:15",
+    "Open": "44",
+    "High": "45",
+    "Low": "42",
+    "Close": "45",
+    "PersentaseUbah": 2.2727273,
+    "Volume": "8172300"
+  },
+  {
+    "Symbol": "VOKS",
+    "Date": "2026-10-01 09:30:32",
+    "Open": "272",
+    "High": "282",
+    "Low": "264",
+    "Close": "278",
+    "PersentaseUbah": 3.7313433,
+    "Volume": "642200"
+  },
+  {
+    "Symbol": "VRNA",
+    "Date": "2026-10-01 09:28:34",
+    "Open": "74",
+    "High": "77",
+    "Low": "74",
+    "Close": "75",
+    "PersentaseUbah": 1.3333334,
+    "Volume": "16800"
+  },
+  {
+    "Symbol": "WAPO",
+    "Date": "2026-09-24 16:05:14",
+    "Open": "290",
+    "High": "352",
+    "Low": "278",
+    "Close": "352",
+    "PersentaseUbah": 0,
+    "Volume": "25540400"
+  },
+  {
+    "Symbol": "WEHA",
+    "Date": "2026-10-01 09:30:16",
+    "Open": "108",
+    "High": "112",
+    "Low": "107",
+    "Close": "109",
+    "PersentaseUbah": 1.8867924,
+    "Volume": "1313200"
+  },
+  {
+    "Symbol": "WICO",
+    "Date": "2025-01-23 16:02:32",
+    "Open": "123",
+    "High": "123",
+    "Low": "123",
+    "Close": "123",
+    "PersentaseUbah": 0,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "WIIM",
+    "Date": "2026-10-01 09:30:44",
+    "Open": "1485",
+    "High": "1485",
+    "Low": "1410",
+    "Close": "1440",
+    "PersentaseUbah": -3.030303,
+    "Volume": "909900"
+  },
+  {
+    "Symbol": "WIKA",
+    "Date": "2025-02-17 16:14:58",
+    "Open": "199",
+    "High": "208",
+    "Low": "199",
+    "Close": "204",
+    "PersentaseUbah": 0,
+    "Volume": "19976800"
+  },
+  {
+    "Symbol": "WINS",
+    "Date": "2026-10-01 09:30:51",
+    "Open": "575",
+    "High": "575",
+    "Low": "565",
+    "Close": "570",
+    "PersentaseUbah": 0,
+    "Volume": "72600"
+  },
+  {
+    "Symbol": "WOMF",
+    "Date": "2026-10-01 09:28:03",
+    "Open": "270",
+    "High": "270",
+    "Low": "264",
+    "Close": "266",
+    "PersentaseUbah": -1.4814814,
+    "Volume": "3400"
+  },
+  {
+    "Symbol": "WTON",
+    "Date": "2026-10-01 09:30:39",
+    "Open": "68",
+    "High": "68",
+    "Low": "65",
+    "Close": "66",
+    "PersentaseUbah": -1.4705882,
+    "Volume": "439800"
+  },
+  {
+    "Symbol": "YPAS",
+    "Date": "2026-10-01 09:30:41",
+    "Open": "1270",
+    "High": "1330",
+    "Low": "1250",
+    "Close": "1330",
+    "PersentaseUbah": 6.827309,
+    "Volume": "28800"
+  },
+  {
+    "Symbol": "YULE",
+    "Date": "2026-09-30 16:00:04",
+    "Open": "3700",
+    "High": "3750",
+    "Low": "3480",
+    "Close": "3560",
+    "PersentaseUbah": 0,
+    "Volume": "86500"
+  },
+  {
+    "Symbol": "ZBRA",
+    "Date": "2025-06-26 13:30:03",
+    "Open": "50",
+    "High": "50",
+    "Low": "50",
+    "Close": "50",
+    "PersentaseUbah": 0,
+    "Volume": "3100"
+  },
+  {
+    "Symbol": "SHIP",
+    "Date": "2026-10-01 09:00:56",
+    "Open": "2450",
+    "High": "2660",
+    "Low": "2450",
+    "Close": "2660",
+    "PersentaseUbah": 1.1406844,
+    "Volume": "800"
+  },
+  {
+    "Symbol": "CASA",
+    "Date": "2026-09-29 10:51:10",
+    "Open": "1800",
+    "High": "1800",
+    "Low": "1800",
+    "Close": "1800",
+    "PersentaseUbah": 0,
+    "Volume": "1900"
+  },
+  {
+    "Symbol": "DAYA",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "1045",
+    "High": "1200",
+    "Low": "1045",
+    "Close": "1155",
+    "PersentaseUbah": 10.232558,
+    "Volume": "3100"
+  },
+  {
+    "Symbol": "DPUM",
+    "Date": "2026-10-01 09:30:43",
+    "Open": "102",
+    "High": "105",
+    "Low": "99",
+    "Close": "102",
+    "PersentaseUbah": -0.9708738,
+    "Volume": "4312200"
+  },
+  {
+    "Symbol": "IDPR",
+    "Date": "2026-10-01 09:05:57",
+    "Open": "240",
+    "High": "240",
+    "Low": "230",
+    "Close": "234",
+    "PersentaseUbah": -2.5,
+    "Volume": "10800"
+  },
+  {
+    "Symbol": "JGLE",
+    "Date": "2026-10-01 09:30:43",
+    "Open": "49",
+    "High": "50",
+    "Low": "48",
+    "Close": "49",
+    "PersentaseUbah": -2,
+    "Volume": "20341200"
+  },
+  {
+    "Symbol": "KINO",
+    "Date": "2026-10-01 09:29:50",
+    "Open": "1365",
+    "High": "1365",
+    "Low": "1365",
+    "Close": "1365",
+    "PersentaseUbah": 0.73800737,
+    "Volume": "10300"
+  },
+  {
+    "Symbol": "MARI",
+    "Date": "2026-06-30 16:11:25",
+    "Open": "23",
+    "High": "24",
+    "Low": "23",
+    "Close": "23",
+    "PersentaseUbah": 0,
+    "Volume": "565900"
+  },
+  {
+    "Symbol": "MKNT",
+    "Date": "2024-07-01 16:00:03",
+    "Open": "0",
+    "High": "1",
+    "Low": "1",
+    "Close": "1",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "OASA",
+    "Date": "2026-10-01 09:30:29",
+    "Open": "248",
+    "High": "248",
+    "Low": "242",
+    "Close": "246",
+    "PersentaseUbah": 0.8196721,
+    "Volume": "641200"
+  },
+  {
+    "Symbol": "POWR",
+    "Date": "2026-10-01 09:30:49",
+    "Open": "950",
+    "High": "950",
+    "Low": "935",
+    "Close": "940",
+    "PersentaseUbah": -1.0526316,
+    "Volume": "839000"
+  },
+  {
+    "Symbol": "INCF",
+    "Date": "2026-06-29 16:09:01",
+    "Open": "50",
+    "High": "50",
+    "Low": "50",
+    "Close": "50",
+    "PersentaseUbah": 0,
+    "Volume": "66300"
+  },
+  {
+    "Symbol": "WSBP",
+    "Date": "2026-06-30 16:10:47",
+    "Open": "13",
+    "High": "14",
+    "Low": "13",
+    "Close": "14",
+    "PersentaseUbah": 0,
+    "Volume": "20352300"
+  },
+  {
+    "Symbol": "PBSA",
+    "Date": "2026-10-01 09:30:46",
+    "Open": "765",
+    "High": "780",
+    "Low": "745",
+    "Close": "780",
+    "PersentaseUbah": 3.3112583,
+    "Volume": "90500"
+  },
+  {
+    "Symbol": "PRDA",
+    "Date": "2026-10-01 09:25:30",
+    "Open": "2800",
+    "High": "2860",
+    "Low": "2800",
+    "Close": "2850",
+    "PersentaseUbah": 1.4234875,
+    "Volume": "188100"
+  },
+  {
+    "Symbol": "BOGA",
+    "Date": "2026-10-01 08:58:04",
+    "Open": "1550",
+    "High": "1550",
+    "Low": "1550",
+    "Close": "1550",
+    "PersentaseUbah": 0,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "BRIS",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "1415",
+    "High": "1445",
+    "Low": "1405",
+    "Close": "1405",
+    "PersentaseUbah": -1.0526316,
+    "Volume": "10107000"
+  },
+  {
+    "Symbol": "PORT",
+    "Date": "2026-10-01 09:00:34",
+    "Open": "955",
+    "High": "955",
+    "Low": "955",
+    "Close": "955",
+    "PersentaseUbah": 1.0582011,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "CARS",
+    "Date": "2026-10-01 09:25:29",
+    "Open": "109",
+    "High": "112",
+    "Low": "109",
+    "Close": "110",
+    "PersentaseUbah": 0.9174312,
+    "Volume": "1098900"
+  },
+  {
+    "Symbol": "MINA",
+    "Date": "2026-10-01 09:30:47",
+    "Open": "204",
+    "High": "204",
+    "Low": "199",
+    "Close": "202",
+    "PersentaseUbah": 0,
+    "Volume": "3670700"
+  },
+  {
+    "Symbol": "CLEO",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "410",
+    "High": "412",
+    "Low": "408",
+    "Close": "410",
+    "PersentaseUbah": 0,
+    "Volume": "1021400"
+  },
+  {
+    "Symbol": "TAMU",
+    "Date": "2026-10-01 09:30:52",
+    "Open": "27",
+    "High": "27",
+    "Low": "26",
+    "Close": "27",
+    "PersentaseUbah": 0,
+    "Volume": "4025600"
+  },
+  {
+    "Symbol": "CSIS",
+    "Date": "2026-10-01 09:30:17",
+    "Open": "190",
+    "High": "190",
+    "Low": "188",
+    "Close": "188",
+    "PersentaseUbah": -2.0833333,
+    "Volume": "357000"
+  },
+  {
+    "Symbol": "TGRA",
+    "Date": "2025-06-20 16:00:04",
+    "Open": "31",
+    "High": "31",
+    "Low": "27",
+    "Close": "27",
+    "PersentaseUbah": 0,
+    "Volume": "84600"
+  },
+  {
+    "Symbol": "FIRE",
+    "Date": "2026-10-01 09:28:24",
+    "Open": "106",
+    "High": "108",
+    "Low": "106",
+    "Close": "106",
+    "PersentaseUbah": 0,
+    "Volume": "241700"
+  },
+  {
+    "Symbol": "TOPS",
+    "Date": "2024-07-01 16:01:10",
+    "Open": "0",
+    "High": "1",
+    "Low": "1",
+    "Close": "1",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "KMTR",
+    "Date": "2026-10-01 09:27:40",
+    "Open": "258",
+    "High": "258",
+    "Low": "250",
+    "Close": "250",
+    "PersentaseUbah": 2.4590163,
+    "Volume": "500"
+  },
+  {
+    "Symbol": "MAPB",
+    "Date": "2026-10-01 09:24:28",
+    "Open": "1190",
+    "High": "1190",
+    "Low": "1055",
+    "Close": "1110",
+    "PersentaseUbah": 0.90909094,
+    "Volume": "1500"
+  },
+  {
+    "Symbol": "WOOD",
+    "Date": "2026-10-01 09:30:18",
+    "Open": "196",
+    "High": "198",
+    "Low": "193",
+    "Close": "195",
+    "PersentaseUbah": 0.5154639,
+    "Volume": "66200"
+  },
+  {
+    "Symbol": "HRTA",
+    "Date": "2026-10-01 09:28:04",
+    "Open": "2280",
+    "High": "2280",
+    "Low": "2260",
+    "Close": "2270",
+    "PersentaseUbah": -0.4385965,
+    "Volume": "517100"
+  },
+  {
+    "Symbol": "HOKI",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "41",
+    "High": "42",
+    "Low": "41",
+    "Close": "42",
+    "PersentaseUbah": 2.5,
+    "Volume": "805300"
+  },
+  {
+    "Symbol": "MPOW",
+    "Date": "2026-10-01 09:26:39",
+    "Open": "100",
+    "High": "100",
+    "Low": "97",
+    "Close": "100",
+    "PersentaseUbah": 2.0408163,
+    "Volume": "177700"
+  },
+  {
+    "Symbol": "MARK",
+    "Date": "2026-10-01 09:30:23",
+    "Open": "1175",
+    "High": "1195",
+    "Low": "1175",
+    "Close": "1180",
+    "PersentaseUbah": 0.42553192,
+    "Volume": "4319000"
+  },
+  {
+    "Symbol": "NASA",
+    "Date": "2026-10-01 09:29:55",
+    "Open": "35",
+    "High": "37",
+    "Low": "35",
+    "Close": "37",
+    "PersentaseUbah": 0,
+    "Volume": "892300"
+  },
+  {
+    "Symbol": "MDKI",
+    "Date": "2026-10-01 09:24:48",
+    "Open": "197",
+    "High": "197",
+    "Low": "196",
+    "Close": "196",
+    "PersentaseUbah": 0,
+    "Volume": "250100"
+  },
+  {
+    "Symbol": "BELL",
+    "Date": "2026-10-01 09:27:03",
+    "Open": "93",
+    "High": "93",
+    "Low": "90",
+    "Close": "92",
+    "PersentaseUbah": 1.0989012,
+    "Volume": "585100"
+  },
+  {
+    "Symbol": "KIOS",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "74",
+    "High": "77",
+    "Low": "74",
+    "Close": "76",
+    "PersentaseUbah": 1.3333334,
+    "Volume": "3013500"
+  },
+  {
+    "Symbol": "GMFI",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "52",
+    "High": "52",
+    "Low": "50",
+    "Close": "51",
+    "PersentaseUbah": -1.9230769,
+    "Volume": "29003300"
+  },
+  {
+    "Symbol": "MTWI",
+    "Date": "2026-09-30 16:00:04",
+    "Open": "268",
+    "High": "268",
+    "Low": "258",
+    "Close": "268",
+    "PersentaseUbah": 0,
+    "Volume": "2300"
+  },
+  {
+    "Symbol": "ZINC",
+    "Date": "2026-04-01 16:00:05",
+    "Open": "28",
+    "High": "30",
+    "Low": "28",
+    "Close": "30",
+    "PersentaseUbah": 0,
+    "Volume": "5269100"
+  },
+  {
+    "Symbol": "MCAS",
+    "Date": "2026-10-01 09:30:44",
+    "Open": "220",
+    "High": "234",
+    "Low": "220",
+    "Close": "226",
+    "PersentaseUbah": 2.7272727,
+    "Volume": "60300"
+  },
+  {
+    "Symbol": "PPRE",
+    "Date": "2026-10-01 09:30:33",
+    "Open": "90",
+    "High": "91",
+    "Low": "90",
+    "Close": "90",
+    "PersentaseUbah": 1.1235955,
+    "Volume": "1440900"
+  },
+  {
+    "Symbol": "WEGE",
+    "Date": "2026-10-01 09:30:22",
+    "Open": "37",
+    "High": "38",
+    "Low": "37",
+    "Close": "38",
+    "PersentaseUbah": 2.7027028,
+    "Volume": "827100"
+  },
+  {
+    "Symbol": "PSSI",
+    "Date": "2026-10-01 09:19:57",
+    "Open": "362",
+    "High": "370",
+    "Low": "362",
+    "Close": "364",
+    "PersentaseUbah": 1.1111112,
+    "Volume": "60600"
+  },
+  {
+    "Symbol": "MORA",
+    "Date": "2026-10-01 09:19:32",
+    "Open": "4660",
+    "High": "4660",
+    "Low": "4620",
+    "Close": "4640",
+    "PersentaseUbah": 0.6507592,
+    "Volume": "10100"
+  },
+  {
+    "Symbol": "DWGL",
+    "Date": "2026-10-01 09:28:49",
+    "Open": "208",
+    "High": "210",
+    "Low": "208",
+    "Close": "208",
+    "PersentaseUbah": 0,
+    "Volume": "173700"
+  },
+  {
+    "Symbol": "PBID",
+    "Date": "2026-10-01 09:30:36",
+    "Open": "520",
+    "High": "520",
+    "Low": "515",
+    "Close": "515",
+    "PersentaseUbah": -0.95238096,
+    "Volume": "50100"
+  },
+  {
+    "Symbol": "JMAS",
+    "Date": "2026-06-29 16:02:00",
+    "Open": "228",
+    "High": "236",
+    "Low": "228",
+    "Close": "228",
+    "PersentaseUbah": 0,
+    "Volume": "164700"
+  },
+  {
+    "Symbol": "CAMP",
+    "Date": "2026-10-01 09:30:33",
+    "Open": "159",
+    "High": "161",
+    "Low": "159",
+    "Close": "160",
+    "PersentaseUbah": 1.2658228,
+    "Volume": "557200"
+  },
+  {
+    "Symbol": "IPCM",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "292",
+    "High": "292",
+    "Low": "280",
+    "Close": "282",
+    "PersentaseUbah": -3.4246576,
+    "Volume": "338900"
+  },
+  {
+    "Symbol": "PCAR",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "66",
+    "High": "72",
+    "Low": "66",
+    "Close": "67",
+    "PersentaseUbah": 4.6875,
+    "Volume": "38532100"
+  },
+  {
+    "Symbol": "LCKM",
+    "Date": "2026-07-29 16:14:31",
+    "Open": "110",
+    "High": "112",
+    "Low": "106",
+    "Close": "109",
+    "PersentaseUbah": 0,
+    "Volume": "6508900"
+  },
+  {
+    "Symbol": "BOSS",
+    "Date": "2024-07-24 03:00:00",
+    "Open": "0",
+    "High": "50",
+    "Low": "50",
+    "Close": "50",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "HELI",
+    "Date": "2026-10-01 09:28:04",
+    "Open": "278",
+    "High": "278",
+    "Low": "264",
+    "Close": "270",
+    "PersentaseUbah": -2.173913,
+    "Volume": "391300"
+  },
+  {
+    "Symbol": "INPS",
+    "Date": "2026-09-17 11:55:01",
+    "Open": "1065",
+    "High": "1065",
+    "Low": "1065",
+    "Close": "1065",
+    "PersentaseUbah": 0,
+    "Volume": "951600"
+  },
+  {
+    "Symbol": "GHON",
+    "Date": "2026-10-01 09:25:59",
+    "Open": "1625",
+    "High": "1625",
+    "Low": "1625",
+    "Close": "1625",
+    "PersentaseUbah": 0,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "DFAM",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "70",
+    "High": "70",
+    "Low": "67",
+    "Close": "69",
+    "PersentaseUbah": 0,
+    "Volume": "1450400"
+  },
+  {
+    "Symbol": "NICK",
+    "Date": "2026-09-18 16:13:18",
+    "Open": "2780",
+    "High": "2870",
+    "Low": "2780",
+    "Close": "2820",
+    "PersentaseUbah": 0,
+    "Volume": "6600"
+  },
+  {
+    "Symbol": "BTPS",
+    "Date": "2026-10-01 09:30:23",
+    "Open": "940",
+    "High": "945",
+    "Low": "930",
+    "Close": "930",
+    "PersentaseUbah": -1.0582011,
+    "Volume": "174400"
+  },
+  {
+    "Symbol": "SPTO",
+    "Date": "2026-10-01 09:30:17",
+    "Open": "605",
+    "High": "605",
+    "Low": "600",
+    "Close": "605",
+    "PersentaseUbah": 0,
+    "Volume": "131500"
+  },
+  {
+    "Symbol": "PRIM",
+    "Date": "2026-10-01 09:25:01",
+    "Open": "121",
+    "High": "121",
+    "Low": "120",
+    "Close": "120",
+    "PersentaseUbah": -0.8264463,
+    "Volume": "49400"
+  },
+  {
+    "Symbol": "HEAL",
+    "Date": "2026-10-01 09:30:20",
+    "Open": "600",
+    "High": "605",
+    "Low": "580",
+    "Close": "585",
+    "PersentaseUbah": -2.5,
+    "Volume": "2384800"
+  },
+  {
+    "Symbol": "TRUK",
+    "Date": "2026-09-25 15:49:13",
+    "Open": "2580",
+    "High": "2580",
+    "Low": "2580",
+    "Close": "2580",
+    "PersentaseUbah": 0,
+    "Volume": "221900"
+  },
+  {
+    "Symbol": "PZZA",
+    "Date": "2026-10-01 09:24:29",
+    "Open": "181",
+    "High": "181",
+    "Low": "179",
+    "Close": "180",
+    "PersentaseUbah": 0,
+    "Volume": "35000"
+  },
+  {
+    "Symbol": "TUGU",
+    "Date": "2026-10-01 09:29:43",
+    "Open": "1475",
+    "High": "1475",
+    "Low": "1460",
+    "Close": "1470",
+    "PersentaseUbah": -0.33898306,
+    "Volume": "240300"
+  },
+  {
+    "Symbol": "MSIN",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "187",
+    "High": "199",
+    "Low": "187",
+    "Close": "195",
+    "PersentaseUbah": 4.83871,
+    "Volume": "19280000"
+  },
+  {
+    "Symbol": "SWAT",
+    "Date": "2025-06-26 16:06:43",
+    "Open": "16",
+    "High": "16",
+    "Low": "16",
+    "Close": "16",
+    "PersentaseUbah": 0,
+    "Volume": "204000"
+  },
+  {
+    "Symbol": "TNCA",
+    "Date": "2026-10-01 09:30:26",
+    "Open": "167",
+    "High": "175",
+    "Low": "164",
+    "Close": "172",
+    "PersentaseUbah": 3.6585367,
+    "Volume": "199400"
+  },
+  {
+    "Symbol": "MAPA",
+    "Date": "2026-10-01 09:29:47",
+    "Open": "610",
+    "High": "645",
+    "Low": "610",
+    "Close": "645",
+    "PersentaseUbah": 3.2,
+    "Volume": "4621000"
+  },
+  {
+    "Symbol": "TCPI",
+    "Date": "2026-10-01 09:30:49",
+    "Open": "1560",
+    "High": "1585",
+    "Low": "1555",
+    "Close": "1560",
+    "PersentaseUbah": 0.6451613,
+    "Volume": "263200"
+  },
+  {
+    "Symbol": "IPCC",
+    "Date": "2026-10-01 09:29:10",
+    "Open": "1065",
+    "High": "1070",
+    "Low": "1065",
+    "Close": "1065",
+    "PersentaseUbah": 0,
+    "Volume": "31700"
+  },
+  {
+    "Symbol": "RISE",
+    "Date": "2026-10-01 09:30:11",
+    "Open": "635",
+    "High": "675",
+    "Low": "625",
+    "Close": "625",
+    "PersentaseUbah": -0.7936508,
+    "Volume": "297000"
+  },
+  {
+    "Symbol": "BPTR",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "69",
+    "High": "71",
+    "Low": "69",
+    "Close": "69",
+    "PersentaseUbah": 0,
+    "Volume": "284000"
+  },
+  {
+    "Symbol": "POLL",
+    "Date": "2024-07-01 13:30:01",
+    "Open": "0",
+    "High": "112",
+    "Low": "112",
+    "Close": "112",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "NFCX",
+    "Date": "2026-10-01 09:07:02",
+    "Open": "1670",
+    "High": "1670",
+    "Low": "1670",
+    "Close": "1670",
+    "PersentaseUbah": -1.7647059,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "MGRO",
+    "Date": "2026-10-01 09:30:16",
+    "Open": "720",
+    "High": "720",
+    "Low": "710",
+    "Close": "710",
+    "PersentaseUbah": -1.3888888,
+    "Volume": "1332200"
+  },
+  {
+    "Symbol": "FILM",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "610",
+    "High": "640",
+    "Low": "605",
+    "Close": "620",
+    "PersentaseUbah": -0.7936508,
+    "Volume": "1325500"
+  },
+  {
+    "Symbol": "ANDI",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "21",
+    "High": "23",
+    "Low": "21",
+    "Close": "22",
+    "PersentaseUbah": 0,
+    "Volume": "1321800"
+  },
+  {
+    "Symbol": "LAND",
+    "Date": "2026-10-01 09:29:45",
+    "Open": "54",
+    "High": "55",
+    "Low": "53",
+    "Close": "55",
+    "PersentaseUbah": 1.8518518,
+    "Volume": "1887500"
+  },
+  {
+    "Symbol": "MOLI",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "426",
+    "High": "426",
+    "Low": "404",
+    "Close": "408",
+    "PersentaseUbah": -3.7558684,
+    "Volume": "3206900"
+  },
+  {
+    "Symbol": "PANI",
+    "Date": "2026-10-01 09:30:30",
+    "Open": "4470",
+    "High": "4540",
+    "Low": "4430",
+    "Close": "4470",
+    "PersentaseUbah": 0,
+    "Volume": "796500"
+  },
+  {
+    "Symbol": "DIGI",
+    "Date": "2026-06-30 16:08:55",
+    "Open": "29",
+    "High": "29",
+    "Low": "29",
+    "Close": "29",
+    "PersentaseUbah": 0,
+    "Volume": "67900"
+  },
+  {
+    "Symbol": "CITY",
+    "Date": "2026-10-01 09:24:49",
+    "Open": "162",
+    "High": "169",
+    "Low": "162",
+    "Close": "163",
+    "PersentaseUbah": 0.61728394,
+    "Volume": "85500"
+  },
+  {
+    "Symbol": "SAPX",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "406",
+    "High": "484",
+    "Low": "406",
+    "Close": "442",
+    "PersentaseUbah": 9.452736,
+    "Volume": "17291800"
+  },
+  {
+    "Symbol": "SURE",
+    "Date": "2026-09-30 15:45:25",
+    "Open": "3050",
+    "High": "3050",
+    "Low": "2690",
+    "Close": "3020",
+    "PersentaseUbah": 0,
+    "Volume": "400"
+  },
+  {
+    "Symbol": "MPRO",
+    "Date": "2026-09-30 15:38:02",
+    "Open": "11500",
+    "High": "12000",
+    "Low": "11375",
+    "Close": "12000",
+    "PersentaseUbah": 0,
+    "Volume": "2000"
+  },
+  {
+    "Symbol": "GOOD",
+    "Date": "2026-10-01 09:12:13",
+    "Open": "306",
+    "High": "310",
+    "Low": "306",
+    "Close": "310",
+    "PersentaseUbah": 1.9736842,
+    "Volume": "700"
+  },
+  {
+    "Symbol": "SKRN",
+    "Date": "2026-10-01 09:22:21",
+    "Open": "408",
+    "High": "420",
+    "Low": "408",
+    "Close": "418",
+    "PersentaseUbah": 1.9512196,
+    "Volume": "24000"
+  },
+  {
+    "Symbol": "YELO",
+    "Date": "2026-10-01 09:30:56",
+    "Open": "78",
+    "High": "79",
+    "Low": "73",
+    "Close": "75",
+    "PersentaseUbah": -3.8461537,
+    "Volume": "23628900"
+  },
+  {
+    "Symbol": "CAKK",
+    "Date": "2026-10-01 09:25:43",
+    "Open": "155",
+    "High": "155",
+    "Low": "155",
+    "Close": "155",
+    "PersentaseUbah": 0,
+    "Volume": "3000"
+  },
+  {
+    "Symbol": "SATU",
+    "Date": "2026-10-01 09:13:36",
+    "Open": "244",
+    "High": "244",
+    "Low": "242",
+    "Close": "242",
+    "PersentaseUbah": -0.8196721,
+    "Volume": "48300"
+  },
+  {
+    "Symbol": "SOSS",
+    "Date": "2026-10-01 09:28:24",
+    "Open": "1115",
+    "High": "1160",
+    "Low": "1005",
+    "Close": "1005",
+    "PersentaseUbah": -14.830508,
+    "Volume": "158500"
+  },
+  {
+    "Symbol": "DEAL",
+    "Date": "2024-07-24 03:00:00",
+    "Open": "0",
+    "High": "6",
+    "Low": "6",
+    "Close": "6",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "POLA",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "78",
+    "High": "85",
+    "Low": "77",
+    "Close": "81",
+    "PersentaseUbah": 3.8461537,
+    "Volume": "16171800"
+  },
+  {
+    "Symbol": "DIVA",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "129",
+    "High": "144",
+    "Low": "127",
+    "Close": "139",
+    "PersentaseUbah": 10.31746,
+    "Volume": "6648800"
+  },
+  {
+    "Symbol": "LUCK",
+    "Date": "2026-10-01 09:29:41",
+    "Open": "107",
+    "High": "109",
+    "Low": "107",
+    "Close": "108",
+    "PersentaseUbah": 0.93457943,
+    "Volume": "61600"
+  },
+  {
+    "Symbol": "URBN",
+    "Date": "2026-10-01 09:30:38",
+    "Open": "292",
+    "High": "292",
+    "Low": "280",
+    "Close": "284",
+    "PersentaseUbah": -2.739726,
+    "Volume": "83600"
+  },
+  {
+    "Symbol": "SOTS",
+    "Date": "2026-10-01 09:23:55",
+    "Open": "494",
+    "High": "498",
+    "Low": "490",
+    "Close": "498",
+    "PersentaseUbah": 0.8097166,
+    "Volume": "5800"
+  },
+  {
+    "Symbol": "ZONE",
+    "Date": "2026-10-01 09:30:23",
+    "Open": "615",
+    "High": "615",
+    "Low": "550",
+    "Close": "595",
+    "PersentaseUbah": -7.03125,
+    "Volume": "67900"
+  },
+  {
+    "Symbol": "PEHA",
+    "Date": "2026-10-01 08:58:03",
+    "Open": "286",
+    "High": "286",
+    "Low": "286",
+    "Close": "286",
+    "PersentaseUbah": 0,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "FOOD",
+    "Date": "2026-06-30 16:00:06",
+    "Open": "180",
+    "High": "180",
+    "Low": "175",
+    "Close": "176",
+    "PersentaseUbah": 0,
+    "Volume": "2900"
+  },
+  {
+    "Symbol": "BEEF",
+    "Date": "2026-10-01 09:30:00",
+    "Open": "412",
+    "High": "420",
+    "Low": "406",
+    "Close": "414",
+    "PersentaseUbah": 0,
+    "Volume": "287500"
+  },
+  {
+    "Symbol": "POLI",
+    "Date": "2026-10-01 09:29:20",
+    "Open": "845",
+    "High": "885",
+    "Low": "845",
+    "Close": "885",
+    "PersentaseUbah": -0.56179774,
+    "Volume": "3300"
+  },
+  {
+    "Symbol": "CLAY",
+    "Date": "2026-10-01 09:12:03",
+    "Open": "2760",
+    "High": "2860",
+    "Low": "2760",
+    "Close": "2860",
+    "PersentaseUbah": 3.2490976,
+    "Volume": "10200"
+  },
+  {
+    "Symbol": "NATO",
+    "Date": "2026-10-01 09:15:12",
+    "Open": "1040",
+    "High": "1045",
+    "Low": "1000",
+    "Close": "1000",
+    "PersentaseUbah": -3.8461537,
+    "Volume": "652800"
+  },
+  {
+    "Symbol": "JAYA",
+    "Date": "2026-10-01 09:28:08",
+    "Open": "156",
+    "High": "158",
+    "Low": "151",
+    "Close": "153",
+    "PersentaseUbah": 0,
+    "Volume": "202800"
+  },
+  {
+    "Symbol": "COCO",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "98",
+    "High": "101",
+    "Low": "98",
+    "Close": "100",
+    "PersentaseUbah": 2.0408163,
+    "Volume": "18828600"
+  },
+  {
+    "Symbol": "MTPS",
+    "Date": "2025-11-04 16:11:42",
+    "Open": "89",
+    "High": "89",
+    "Low": "81",
+    "Close": "81",
+    "PersentaseUbah": 0,
+    "Volume": "1710800"
+  },
+  {
+    "Symbol": "HRME",
+    "Date": "2026-10-01 09:30:44",
+    "Open": "38",
+    "High": "39",
+    "Low": "37",
+    "Close": "39",
+    "PersentaseUbah": 5.4054055,
+    "Volume": "290900"
+  },
+  {
+    "Symbol": "JAST",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "95",
+    "High": "97",
+    "Low": "86",
+    "Close": "88",
+    "PersentaseUbah": -3.2967033,
+    "Volume": "71445300"
+  },
+  {
+    "Symbol": "FITT",
+    "Date": "2026-10-01 09:26:57",
+    "Open": "416",
+    "High": "416",
+    "Low": "416",
+    "Close": "416",
+    "PersentaseUbah": 1.4634147,
+    "Volume": "5000"
+  },
+  {
+    "Symbol": "BOLA",
+    "Date": "2026-10-01 08:58:04",
+    "Open": "166",
+    "High": "166",
+    "Low": "166",
+    "Close": "166",
+    "PersentaseUbah": 1.8404908,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "CCSI",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "408",
+    "High": "452",
+    "Low": "386",
+    "Close": "434",
+    "PersentaseUbah": 15.425532,
+    "Volume": "22562500"
+  },
+  {
+    "Symbol": "SFAN",
+    "Date": "2026-09-30 15:48:17",
+    "Open": "1995",
+    "High": "1995",
+    "Low": "1990",
+    "Close": "1990",
+    "PersentaseUbah": 0,
+    "Volume": "42200"
+  },
+  {
+    "Symbol": "POLU",
+    "Date": "2026-10-01 09:19:15",
+    "Open": "15500",
+    "High": "16050",
+    "Low": "15500",
+    "Close": "15725",
+    "PersentaseUbah": 3.4539473,
+    "Volume": "2600"
+  },
+  {
+    "Symbol": "KJEN",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "154",
+    "High": "156",
+    "Low": "147",
+    "Close": "151",
+    "PersentaseUbah": 0,
+    "Volume": "5431500"
+  },
+  {
+    "Symbol": "KAYU",
+    "Date": "2024-07-24 03:00:00",
+    "Open": "0",
+    "High": "18",
+    "Low": "18",
+    "Close": "18",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "ITIC",
+    "Date": "2026-10-01 09:30:41",
+    "Open": "200",
+    "High": "204",
+    "Low": "199",
+    "Close": "204",
+    "PersentaseUbah": 3.0927835,
+    "Volume": "86000"
+  },
+  {
+    "Symbol": "PAMG",
+    "Date": "2026-10-01 09:30:25",
+    "Open": "46",
+    "High": "46",
+    "Low": "45",
+    "Close": "45",
+    "PersentaseUbah": -2.173913,
+    "Volume": "655400"
+  },
+  {
+    "Symbol": "IPTV",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "24",
+    "High": "24",
+    "Low": "22",
+    "Close": "23",
+    "PersentaseUbah": -4.1666665,
+    "Volume": "2897900"
+  },
+  {
+    "Symbol": "BLUE",
+    "Date": "2026-10-01 09:30:53",
+    "Open": "3100",
+    "High": "3350",
+    "Low": "3040",
+    "Close": "3140",
+    "PersentaseUbah": 2.5974026,
+    "Volume": "48700"
+  },
+  {
+    "Symbol": "EAST",
+    "Date": "2026-10-01 09:26:49",
+    "Open": "89",
+    "High": "89",
+    "Low": "88",
+    "Close": "89",
+    "PersentaseUbah": 0,
+    "Volume": "22600"
+  },
+  {
+    "Symbol": "LIFE",
+    "Date": "2026-10-01 09:30:15",
+    "Open": "8875",
+    "High": "10100",
+    "Low": "8500",
+    "Close": "9775",
+    "PersentaseUbah": 10.140845,
+    "Volume": "13500"
+  },
+  {
+    "Symbol": "FUJI",
+    "Date": "2026-10-01 09:30:40",
+    "Open": "302",
+    "High": "312",
+    "Low": "280",
+    "Close": "306",
+    "PersentaseUbah": 5.5172415,
+    "Volume": "579800"
+  },
+  {
+    "Symbol": "KOTA",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "168",
+    "High": "170",
+    "Low": "165",
+    "Close": "165",
+    "PersentaseUbah": -1.7857143,
+    "Volume": "26771100"
+  },
+  {
+    "Symbol": "INOV",
+    "Date": "2026-10-01 09:30:07",
+    "Open": "140",
+    "High": "140",
+    "Low": "136",
+    "Close": "137",
+    "PersentaseUbah": 0,
+    "Volume": "213800"
+  },
+  {
+    "Symbol": "ARKA",
+    "Date": "2026-06-29 16:14:38",
+    "Open": "23",
+    "High": "23",
+    "Low": "22",
+    "Close": "22",
+    "PersentaseUbah": 0,
+    "Volume": "1600300"
+  },
+  {
+    "Symbol": "SMKL",
+    "Date": "2026-10-01 08:58:03",
+    "Open": "148",
+    "High": "148",
+    "Low": "148",
+    "Close": "148",
+    "PersentaseUbah": 0,
+    "Volume": "100"
+  },
+  {
+    "Symbol": "HDIT",
+    "Date": "2026-10-01 09:28:42",
+    "Open": "38",
+    "High": "39",
+    "Low": "36",
+    "Close": "37",
+    "PersentaseUbah": -2.631579,
+    "Volume": "2374600"
+  },
+  {
+    "Symbol": "KEEN",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "850",
+    "High": "855",
+    "Low": "840",
+    "Close": "845",
+    "PersentaseUbah": -0.5882353,
+    "Volume": "1305400"
+  },
+  {
+    "Symbol": "BAPI",
+    "Date": "2026-10-01 09:27:50",
+    "Open": "21",
+    "High": "21",
+    "Low": "20",
+    "Close": "21",
+    "PersentaseUbah": 0,
+    "Volume": "1918400"
+  },
+  {
+    "Symbol": "TFAS",
+    "Date": "2026-10-01 09:30:10",
+    "Open": "179",
+    "High": "179",
+    "Low": "179",
+    "Close": "179",
+    "PersentaseUbah": -0.5555556,
+    "Volume": "10200"
+  },
+  {
+    "Symbol": "GGRP",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "376",
+    "High": "376",
+    "Low": "352",
+    "Close": "364",
+    "PersentaseUbah": -1.6216216,
+    "Volume": "2146000"
+  },
+  {
+    "Symbol": "OPMS",
+    "Date": "2026-10-01 09:29:04",
+    "Open": "90",
+    "High": "90",
+    "Low": "88",
+    "Close": "90",
+    "PersentaseUbah": 0,
+    "Volume": "273400"
+  },
+  {
+    "Symbol": "NZIA",
+    "Date": "2026-10-01 09:28:31",
+    "Open": "149",
+    "High": "149",
+    "Low": "146",
+    "Close": "149",
+    "PersentaseUbah": 2.0547945,
+    "Volume": "771000"
+  },
+  {
+    "Symbol": "SLIS",
+    "Date": "2026-10-01 09:30:39",
+    "Open": "73",
+    "High": "73",
+    "Low": "71",
+    "Close": "73",
+    "PersentaseUbah": 1.3888888,
+    "Volume": "1362100"
+  },
+  {
+    "Symbol": "IRRA",
+    "Date": "2026-10-01 09:28:54",
+    "Open": "348",
+    "High": "354",
+    "Low": "346",
+    "Close": "352",
+    "PersentaseUbah": 0.5714286,
+    "Volume": "541600"
+  },
+  {
+    "Symbol": "DMMX",
+    "Date": "2026-10-01 09:28:08",
+    "Open": "176",
+    "High": "179",
+    "Low": "175",
+    "Close": "175",
+    "PersentaseUbah": -0.56497175,
+    "Volume": "12300"
+  },
+  {
+    "Symbol": "SINI",
+    "Date": "2026-09-23 16:14:55",
+    "Open": "16050",
+    "High": "18325",
+    "Low": "15800",
+    "Close": "18300",
+    "PersentaseUbah": 0,
+    "Volume": "16621600"
+  },
+  {
+    "Symbol": "WOWS",
+    "Date": "2026-10-01 09:30:20",
+    "Open": "51",
+    "High": "52",
+    "Low": "49",
+    "Close": "50",
+    "PersentaseUbah": 0,
+    "Volume": "427700"
+  },
+  {
+    "Symbol": "ESIP",
+    "Date": "2026-10-01 09:27:43",
+    "Open": "98",
+    "High": "100",
+    "Low": "96",
+    "Close": "98",
+    "PersentaseUbah": 1.0309278,
+    "Volume": "697600"
+  },
+  {
+    "Symbol": "TEBE",
+    "Date": "2026-09-30 16:13:45",
+    "Open": "2360",
+    "High": "2820",
+    "Low": "2310",
+    "Close": "2690",
+    "PersentaseUbah": 0,
+    "Volume": "69885700"
+  },
+  {
+    "Symbol": "KEJU",
+    "Date": "2026-09-30 15:44:06",
+    "Open": "580",
+    "High": "590",
+    "Low": "580",
+    "Close": "590",
+    "PersentaseUbah": 0,
+    "Volume": "32000"
+  },
+  {
+    "Symbol": "PSGO",
+    "Date": "2026-10-01 09:21:18",
+    "Open": "192",
+    "High": "194",
+    "Low": "192",
+    "Close": "192",
+    "PersentaseUbah": 1.0526316,
+    "Volume": "18100"
+  },
+  {
+    "Symbol": "AGAR",
+    "Date": "2026-10-01 09:29:54",
+    "Open": "1830",
+    "High": "1860",
+    "Low": "1750",
+    "Close": "1785",
+    "PersentaseUbah": -0.8333333,
+    "Volume": "97400"
+  },
+  {
+    "Symbol": "IFSH",
+    "Date": "2026-10-01 09:28:13",
+    "Open": "1520",
+    "High": "1520",
+    "Low": "1325",
+    "Close": "1405",
+    "PersentaseUbah": -7.5657897,
+    "Volume": "31600"
+  },
+  {
+    "Symbol": "REAL",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "34",
+    "High": "38",
+    "Low": "34",
+    "Close": "37",
+    "PersentaseUbah": 5.882353,
+    "Volume": "28676700"
+  },
+  {
+    "Symbol": "IFII",
+    "Date": "2026-10-01 09:29:49",
+    "Open": "206",
+    "High": "208",
+    "Low": "204",
+    "Close": "206",
+    "PersentaseUbah": 0,
+    "Volume": "15100"
+  },
+  {
+    "Symbol": "PMJS",
+    "Date": "2026-10-01 09:25:35",
+    "Open": "135",
+    "High": "135",
+    "Low": "134",
+    "Close": "135",
+    "PersentaseUbah": 1.5037594,
+    "Volume": "4600"
+  },
+  {
+    "Symbol": "UCID",
+    "Date": "2026-10-01 09:15:35",
+    "Open": "488",
+    "High": "488",
+    "Low": "480",
+    "Close": "488",
+    "PersentaseUbah": 1.6666666,
+    "Volume": "8900"
+  },
+  {
+    "Symbol": "GLVA",
+    "Date": "2026-10-01 09:25:21",
+    "Open": "320",
+    "High": "340",
+    "Low": "318",
+    "Close": "334",
+    "PersentaseUbah": 4.375,
+    "Volume": "13900"
+  },
+  {
+    "Symbol": "PGJO",
+    "Date": "2026-10-01 09:26:34",
+    "Open": "830",
+    "High": "830",
+    "Low": "790",
+    "Close": "790",
+    "PersentaseUbah": -2.3952096,
+    "Volume": "12400"
+  },
+  {
+    "Symbol": "AMAR",
+    "Date": "2026-10-01 09:23:14",
+    "Open": "228",
+    "High": "228",
+    "Low": "228",
+    "Close": "228",
+    "PersentaseUbah": 1.8181819,
+    "Volume": "800"
+  },
+  {
+    "Symbol": "CSRA",
+    "Date": "2026-10-01 09:28:36",
+    "Open": "685",
+    "High": "685",
+    "Low": "665",
+    "Close": "670",
+    "PersentaseUbah": -2.2058823,
+    "Volume": "50600"
+  },
+  {
+    "Symbol": "INDO",
+    "Date": "2026-10-01 09:30:09",
+    "Open": "167",
+    "High": "167",
+    "Low": "164",
+    "Close": "164",
+    "PersentaseUbah": -1.2048193,
+    "Volume": "6342100"
+  },
+  {
+    "Symbol": "AMOR",
+    "Date": "2026-10-01 09:26:57",
+    "Open": "356",
+    "High": "358",
+    "Low": "352",
+    "Close": "356",
+    "PersentaseUbah": 0,
+    "Volume": "15100"
+  },
+  {
+    "Symbol": "TRIN",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "244",
+    "High": "252",
+    "Low": "240",
+    "Close": "248",
+    "PersentaseUbah": 3.3057852,
+    "Volume": "3374200"
+  },
+  {
+    "Symbol": "DMND",
+    "Date": "2026-10-01 09:27:30",
+    "Open": "600",
+    "High": "600",
+    "Low": "600",
+    "Close": "600",
+    "PersentaseUbah": -1.6129032,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "PURA",
+    "Date": "2026-10-01 09:30:35",
+    "Open": "35",
+    "High": "36",
+    "Low": "35",
+    "Close": "36",
+    "PersentaseUbah": 2.857143,
+    "Volume": "782700"
+  },
+  {
+    "Symbol": "PTPW",
+    "Date": "2026-10-01 09:28:44",
+    "Open": "1100",
+    "High": "1100",
+    "Low": "1100",
+    "Close": "1100",
+    "PersentaseUbah": -0.4524887,
+    "Volume": "13500"
+  },
+  {
+    "Symbol": "TAMA",
+    "Date": "2026-09-30 16:02:43",
+    "Open": "187",
+    "High": "187",
+    "Low": "186",
+    "Close": "186",
+    "PersentaseUbah": 0,
+    "Volume": "1013000"
+  },
+  {
+    "Symbol": "IKAN",
+    "Date": "2026-10-01 09:27:20",
+    "Open": "77",
+    "High": "79",
+    "Low": "77",
+    "Close": "79",
+    "PersentaseUbah": 1.2820513,
+    "Volume": "113800"
+  },
+  {
+    "Symbol": "SAMF",
+    "Date": "2026-10-01 09:27:18",
+    "Open": "298",
+    "High": "298",
+    "Low": "298",
+    "Close": "298",
+    "PersentaseUbah": 0,
+    "Volume": "5700"
+  },
+  {
+    "Symbol": "SBAT",
+    "Date": "2024-07-01 16:00:03",
+    "Open": "0",
+    "High": "1",
+    "Low": "1",
+    "Close": "1",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "KBAG",
+    "Date": "2026-10-01 09:29:03",
+    "Open": "38",
+    "High": "40",
+    "Low": "38",
+    "Close": "40",
+    "PersentaseUbah": 5.263158,
+    "Volume": "777300"
+  },
+  {
+    "Symbol": "RONY",
+    "Date": "2026-10-01 09:14:29",
+    "Open": "1460",
+    "High": "1460",
+    "Low": "1320",
+    "Close": "1335",
+    "PersentaseUbah": -4.3010755,
+    "Volume": "2900"
+  },
+  {
+    "Symbol": "CSMI",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "236",
+    "High": "270",
+    "Low": "236",
+    "Close": "266",
+    "PersentaseUbah": 13.793103,
+    "Volume": "33805900"
+  },
+  {
+    "Symbol": "BBSS",
+    "Date": "2026-10-01 09:30:17",
+    "Open": "92",
+    "High": "95",
+    "Low": "91",
+    "Close": "91",
+    "PersentaseUbah": -1.0869565,
+    "Volume": "4567800"
+  },
+  {
+    "Symbol": "BHAT",
+    "Date": "2026-06-29 16:14:37",
+    "Open": "2080",
+    "High": "2560",
+    "Low": "1770",
+    "Close": "1770",
+    "PersentaseUbah": 0,
+    "Volume": "97800"
+  },
+  {
+    "Symbol": "CASH",
+    "Date": "2026-09-30 16:11:33",
+    "Open": "230",
+    "High": "238",
+    "Low": "230",
+    "Close": "238",
+    "PersentaseUbah": 0,
+    "Volume": "516700"
+  },
+  {
+    "Symbol": "EPAC",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "41",
+    "High": "50",
+    "Low": "41",
+    "Close": "49",
+    "PersentaseUbah": 20,
+    "Volume": "100534700"
+  },
+  {
+    "Symbol": "UANG",
+    "Date": "2026-10-01 09:21:00",
+    "Open": "3710",
+    "High": "3750",
+    "Low": "3650",
+    "Close": "3710",
+    "PersentaseUbah": 0,
+    "Volume": "14900"
+  },
+  {
+    "Symbol": "PGUN",
+    "Date": "2026-10-01 09:27:28",
+    "Open": "9850",
+    "High": "10225",
+    "Low": "9850",
+    "Close": "9975",
+    "PersentaseUbah": 2.3076923,
+    "Volume": "16300"
+  },
+  {
+    "Symbol": "SOFA",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "318",
+    "High": "318",
+    "Low": "292",
+    "Close": "292",
+    "PersentaseUbah": -3.3112583,
+    "Volume": "622200"
+  },
+  {
+    "Symbol": "PPGL",
+    "Date": "2026-09-04 16:10:46",
+    "Open": "430",
+    "High": "468",
+    "Low": "430",
+    "Close": "468",
+    "PersentaseUbah": 0,
+    "Volume": "8186600"
+  },
+  {
+    "Symbol": "TOYS",
+    "Date": "2024-07-01 16:00:03",
+    "Open": "0",
+    "High": "8",
+    "Low": "8",
+    "Close": "8",
+    "PersentaseUbah": 0,
+    "Volume": "0"
+  },
+  {
+    "Symbol": "SGER",
+    "Date": "2026-10-01 09:31:02",
+    "Open": "735",
+    "High": "750",
+    "Low": "735",
+    "Close": "745",
+    "PersentaseUbah": 2.0689654,
+    "Volume": "7295900"
+  },
+  {
+    "Symbol": "TRJA",
+    "Date": "2026-10-01 09:29:56",
+    "Open": "123",
+    "High": "128",
+    "Low": "121",
+    "Close": "124",
+    "PersentaseUbah": 0.8130081,
+    "Volume": "269800"
+  },
+  {
+    "Symbol": "PNGO",
+    "Date": "2026-10-01 08:58:03",
+    "Open": "3650",
+    "High": "3650",
+    "Low": "3650",
+    "Close": "3650",
+    "PersentaseUbah": 0,
+    "Volume": "600"
+  },
+  {
+    "Symbol": "SCNP",
+    "Date": "2026-10-01 09:11:05",
+    "Open": "161",
+    "High": "162",
+    "Low": "159",
+    "Close": "162",
+    "PersentaseUbah": 0.621118,
+    "Volume": "66500"
+  },
+  {
+    "Symbol": "BBSI",
+    "Date": "2026-10-01 09:26:40",
+    "Open": "4270",
+    "High": "4270",
+    "Low": "4270",
+    "Close": "4270",
+    "PersentaseUbah": 0,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "KMDS",
+    "Date": "2026-10-01 09:24:46",
+    "Open": "510",
+    "High": "510",
+    "Low": "510",
+    "Close": "510",
+    "PersentaseUbah": 0,
+    "Volume": "13800"
+  },
+  {
+    "Symbol": "PURI",
+    "Date": "2026-10-01 09:26:36",
+    "Open": "142",
+    "High": "145",
+    "Low": "140",
+    "Close": "143",
+    "PersentaseUbah": 0,
+    "Volume": "38100"
+  },
+  {
+    "Symbol": "SOHO",
+    "Date": "2026-10-01 09:29:00",
+    "Open": "1295",
+    "High": "1295",
+    "Low": "1250",
+    "Close": "1270",
+    "PersentaseUbah": -1.9305019,
+    "Volume": "3000"
+  },
+  {
+    "Symbol": "HOMI",
+    "Date": "2026-10-01 09:29:08",
+    "Open": "244",
+    "High": "250",
+    "Low": "242",
+    "Close": "244",
+    "PersentaseUbah": 0,
+    "Volume": "765100"
+  },
+  {
+    "Symbol": "ROCK",
+    "Date": "2026-10-01 09:30:28",
+    "Open": "1960",
+    "High": "2080",
+    "Low": "1925",
+    "Close": "2070",
+    "PersentaseUbah": 8.947369,
+    "Volume": "31000"
+  },
+  {
+    "Symbol": "ENZO",
+    "Date": "2026-10-01 09:29:13",
+    "Open": "60",
+    "High": "61",
+    "Low": "58",
+    "Close": "60",
+    "PersentaseUbah": 0,
+    "Volume": "475000"
+  },
+  {
+    "Symbol": "PLAN",
+    "Date": "2026-10-01 09:24:47",
+    "Open": "64",
+    "High": "64",
+    "Low": "62",
+    "Close": "63",
+    "PersentaseUbah": 0,
+    "Volume": "186600"
+  },
+  {
+    "Symbol": "PTDU",
+    "Date": "2026-02-13 16:04:59",
+    "Open": "69",
+    "High": "70",
+    "Low": "69",
+    "Close": "70",
+    "PersentaseUbah": 0,
+    "Volume": "856300"
+  },
+  {
+    "Symbol": "ATAP",
+    "Date": "2026-10-01 09:29:52",
+    "Open": "550",
+    "High": "555",
+    "Low": "540",
+    "Close": "540",
+    "PersentaseUbah": -0.9174312,
+    "Volume": "192500"
+  },
+  {
+    "Symbol": "VICI",
+    "Date": "2026-10-01 09:27:16",
+    "Open": "890",
+    "High": "925",
+    "Low": "890",
+    "Close": "910",
+    "PersentaseUbah": 0.5524862,
+    "Volume": "331300"
+  },
+  {
+    "Symbol": "PMMP",
+    "Date": "2025-06-26 16:05:13",
+    "Open": "50",
+    "High": "50",
+    "Low": "50",
+    "Close": "50",
+    "PersentaseUbah": 0,
+    "Volume": "1092000"
+  },
+  {
+    "Symbol": "BANK",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "238",
+    "High": "248",
+    "Low": "234",
+    "Close": "242",
+    "PersentaseUbah": 2.5641026,
+    "Volume": "587600"
+  },
+  {
+    "Symbol": "WMUU",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "32",
+    "High": "36",
+    "Low": "31",
+    "Close": "35",
+    "PersentaseUbah": 6.25,
+    "Volume": "51481100"
+  },
+  {
+    "Symbol": "EDGE",
+    "Date": "2026-02-09 16:07:56",
+    "Open": "5250",
+    "High": "5250",
+    "Low": "4460",
+    "Close": "4790",
+    "PersentaseUbah": 0,
+    "Volume": "111100"
+  },
+  {
+    "Symbol": "UNIQ",
+    "Date": "2026-10-01 09:30:27",
+    "Open": "115",
+    "High": "115",
+    "Low": "112",
+    "Close": "115",
+    "PersentaseUbah": 1.8181819,
+    "Volume": "33400"
+  },
+  {
+    "Symbol": "BEBS",
+    "Date": "2025-02-14 16:07:37",
+    "Open": "5",
+    "High": "6",
+    "Low": "5",
+    "Close": "5",
+    "PersentaseUbah": 0,
+    "Volume": "24293900"
+  },
+  {
+    "Symbol": "SNLK",
+    "Date": "2026-10-01 09:25:59",
+    "Open": "238",
+    "High": "238",
+    "Low": "234",
+    "Close": "234",
+    "PersentaseUbah": -1.6806723,
+    "Volume": "2502200"
+  },
+  {
+    "Symbol": "ZYRX",
+    "Date": "2026-10-01 09:30:38",
+    "Open": "124",
+    "High": "126",
+    "Low": "124",
+    "Close": "126",
+    "PersentaseUbah": 0.8,
+    "Volume": "10700"
+  },
+  {
+    "Symbol": "LFLO",
+    "Date": "2026-10-01 09:05:57",
+    "Open": "575",
+    "High": "575",
+    "Low": "550",
+    "Close": "550",
+    "PersentaseUbah": -6.779661,
+    "Volume": "1500"
+  },
+  {
+    "Symbol": "FIMP",
+    "Date": "2025-08-12 14:55:01",
+    "Open": "69",
+    "High": "69",
+    "Low": "69",
+    "Close": "69",
+    "PersentaseUbah": 0,
+    "Volume": "35800"
+  },
+  {
+    "Symbol": "TAPG",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "1950",
+    "High": "1950",
+    "Low": "1930",
+    "Close": "1940",
+    "PersentaseUbah": 0.25839794,
+    "Volume": "610800"
+  },
+  {
+    "Symbol": "NPGF",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "47",
+    "High": "50",
+    "Low": "45",
+    "Close": "47",
+    "PersentaseUbah": 2.2222223,
+    "Volume": "14282300"
+  },
+  {
+    "Symbol": "LUCY",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "284",
+    "High": "286",
+    "Low": "254",
+    "Close": "270",
+    "PersentaseUbah": -2.877698,
+    "Volume": "10342700"
+  },
+  {
+    "Symbol": "ADCP",
+    "Date": "2026-06-08 16:09:45",
+    "Open": "50",
+    "High": "50",
+    "Low": "50",
+    "Close": "50",
+    "PersentaseUbah": 0,
+    "Volume": "25400"
+  },
+  {
+    "Symbol": "HOPE",
+    "Date": "2026-10-01 09:29:04",
+    "Open": "260",
+    "High": "270",
+    "Low": "260",
+    "Close": "268",
+    "PersentaseUbah": 0,
+    "Volume": "1266200"
+  },
+  {
+    "Symbol": "MGLV",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "14525",
+    "High": "14650",
+    "Low": "13875",
+    "Close": "14050",
+    "PersentaseUbah": -4.1025643,
+    "Volume": "128600"
+  },
+  {
+    "Symbol": "TRUE",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "46",
+    "High": "47",
+    "Low": "44",
+    "Close": "45",
+    "PersentaseUbah": -2.173913,
+    "Volume": "12199200"
+  },
+  {
+    "Symbol": "LABA",
+    "Date": "2026-10-01 09:30:27",
+    "Open": "103",
+    "High": "104",
+    "Low": "101",
+    "Close": "102",
+    "PersentaseUbah": -0.9708738,
+    "Volume": "404700"
+  },
+  {
+    "Symbol": "ARCI",
+    "Date": "2026-10-01 09:30:17",
+    "Open": "1225",
+    "High": "1230",
+    "Low": "1205",
+    "Close": "1215",
+    "PersentaseUbah": -1.2195122,
+    "Volume": "1701700"
+  },
+  {
+    "Symbol": "IPAC",
+    "Date": "2026-09-10 16:12:27",
+    "Open": "188",
+    "High": "204",
+    "Low": "178",
+    "Close": "189",
+    "PersentaseUbah": 0,
+    "Volume": "437600"
+  },
+  {
+    "Symbol": "MASB",
+    "Date": "2026-09-30 15:40:52",
+    "Open": "3280",
+    "High": "3280",
+    "Low": "3280",
+    "Close": "3280",
+    "PersentaseUbah": 0,
+    "Volume": "8500"
+  },
+  {
+    "Symbol": "BMHS",
+    "Date": "2026-10-01 09:28:39",
+    "Open": "199",
+    "High": "200",
+    "Low": "199",
+    "Close": "200",
+    "PersentaseUbah": 1.010101,
+    "Volume": "96100"
+  },
+  {
+    "Symbol": "FLMC",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "135",
+    "High": "135",
+    "Low": "124",
+    "Close": "130",
+    "PersentaseUbah": 4,
+    "Volume": "1376200"
+  },
+  {
+    "Symbol": "NICL",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "366",
+    "High": "372",
+    "Low": "358",
+    "Close": "364",
+    "PersentaseUbah": -0.5464481,
+    "Volume": "8379400"
+  },
+  {
+    "Symbol": "UVCR",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "252",
+    "High": "262",
+    "Low": "248",
+    "Close": "254",
+    "PersentaseUbah": 0.78740156,
+    "Volume": "16011100"
+  },
+  {
+    "Symbol": "BUKA",
+    "Date": "2026-10-01 09:30:52",
+    "Open": "106",
+    "High": "108",
+    "Low": "105",
+    "Close": "105",
+    "PersentaseUbah": 0,
+    "Volume": "16514200"
+  },
+  {
+    "Symbol": "HAIS",
+    "Date": "2026-10-01 09:19:34",
+    "Open": "177",
+    "High": "177",
+    "Low": "177",
+    "Close": "177",
+    "PersentaseUbah": 0,
+    "Volume": "3000"
+  },
+  {
+    "Symbol": "OILS",
+    "Date": "2026-10-01 09:29:46",
+    "Open": "298",
+    "High": "300",
+    "Low": "292",
+    "Close": "296",
+    "PersentaseUbah": -1.3245033,
+    "Volume": "479400"
+  },
+  {
+    "Symbol": "GPSO",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "232",
+    "High": "232",
+    "Low": "226",
+    "Close": "228",
+    "PersentaseUbah": -2.5641026,
+    "Volume": "5322200"
+  },
+  {
+    "Symbol": "MCOL",
+    "Date": "2026-10-01 09:21:01",
+    "Open": "3600",
+    "High": "3600",
+    "Low": "3600",
+    "Close": "3600",
+    "PersentaseUbah": 1.4084507,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "RSGK",
+    "Date": "2026-09-30 16:00:04",
+    "Open": "1030",
+    "High": "1150",
+    "Low": "1005",
+    "Close": "1050",
+    "PersentaseUbah": 0,
+    "Volume": "20200"
+  },
+  {
+    "Symbol": "RUNS",
+    "Date": "2026-10-01 09:25:19",
+    "Open": "64",
+    "High": "64",
+    "Low": "64",
+    "Close": "64",
+    "PersentaseUbah": 0,
+    "Volume": "95900"
+  },
+  {
+    "Symbol": "SBMA",
+    "Date": "2026-10-01 09:27:09",
+    "Open": "109",
+    "High": "111",
+    "Low": "109",
+    "Close": "111",
+    "PersentaseUbah": 1.8348624,
+    "Volume": "2300"
+  },
+  {
+    "Symbol": "CMNT",
+    "Date": "2026-10-01 09:27:30",
+    "Open": "740",
+    "High": "750",
+    "Low": "740",
+    "Close": "750",
+    "PersentaseUbah": 1.3513514,
+    "Volume": "4814800"
+  },
+  {
+    "Symbol": "GTSI",
+    "Date": "2026-10-01 09:29:35",
+    "Open": "134",
+    "High": "135",
+    "Low": "128",
+    "Close": "132",
+    "PersentaseUbah": -1.4925373,
+    "Volume": "3647300"
+  },
+  {
+    "Symbol": "IDEA",
+    "Date": "2026-09-23 16:03:44",
+    "Open": "143",
+    "High": "148",
+    "Low": "140",
+    "Close": "148",
+    "PersentaseUbah": 0,
+    "Volume": "13079000"
+  },
+  {
+    "Symbol": "KUAS",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "90",
+    "High": "91",
+    "Low": "88",
+    "Close": "90",
+    "PersentaseUbah": 0,
+    "Volume": "1357000"
+  },
+  {
+    "Symbol": "BOBA",
+    "Date": "2026-10-01 09:23:31",
+    "Open": "190",
+    "High": "202",
+    "Low": "190",
+    "Close": "196",
+    "PersentaseUbah": 3.1578948,
+    "Volume": "53100"
+  },
+  {
+    "Symbol": "MTEL",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "450",
+    "High": "450",
+    "Low": "442",
+    "Close": "444",
+    "PersentaseUbah": -1.3333334,
+    "Volume": "2622200"
+  },
+  {
+    "Symbol": "DEPO",
+    "Date": "2026-10-01 09:16:53",
+    "Open": "228",
+    "High": "230",
+    "Low": "224",
+    "Close": "230",
+    "PersentaseUbah": 0.877193,
+    "Volume": "1600"
+  },
+  {
+    "Symbol": "BINO",
+    "Date": "2026-10-01 09:23:00",
+    "Open": "107",
+    "High": "108",
+    "Low": "107",
+    "Close": "108",
+    "PersentaseUbah": 0.93457943,
+    "Volume": "56400"
+  },
+  {
+    "Symbol": "CMRY",
+    "Date": "2026-10-01 09:30:23",
+    "Open": "4350",
+    "High": "4370",
+    "Low": "4330",
+    "Close": "4360",
+    "PersentaseUbah": 0.22988506,
+    "Volume": "42400"
+  },
+  {
+    "Symbol": "WGSH",
+    "Date": "2026-10-01 09:30:35",
+    "Open": "108",
+    "High": "108",
+    "Low": "102",
+    "Close": "105",
+    "PersentaseUbah": -0.9433962,
+    "Volume": "309400"
+  },
+  {
+    "Symbol": "TAYS",
+    "Date": "2026-06-29 15:03:29",
+    "Open": "50",
+    "High": "50",
+    "Low": "50",
+    "Close": "50",
+    "PersentaseUbah": 0,
+    "Volume": "9600"
+  },
+  {
+    "Symbol": "ADMR",
+    "Date": "2026-10-01 09:30:00",
+    "Open": "1470",
+    "High": "1470",
+    "Low": "1455",
+    "Close": "1460",
+    "PersentaseUbah": 0,
+    "Volume": "2367700"
+  },
+  {
+    "Symbol": "SEMA",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "474",
+    "High": "474",
+    "Low": "408",
+    "Close": "444",
+    "PersentaseUbah": -7.112971,
+    "Volume": "27215000"
+  },
+  {
+    "Symbol": "ASLC",
+    "Date": "2026-10-01 09:23:35",
+    "Open": "58",
+    "High": "60",
+    "Low": "58",
+    "Close": "58",
+    "PersentaseUbah": 0,
+    "Volume": "788400"
+  },
+  {
+    "Symbol": "NETV",
+    "Date": "2026-10-01 09:30:13",
+    "Open": "35",
+    "High": "36",
+    "Low": "33",
+    "Close": "35",
+    "PersentaseUbah": 0,
+    "Volume": "5935600"
+  },
+  {
+    "Symbol": "BAUT",
+    "Date": "2026-10-01 09:30:24",
+    "Open": "34",
+    "High": "35",
+    "Low": "32",
+    "Close": "33",
+    "PersentaseUbah": -5.5555553,
+    "Volume": "2524400"
+  },
+  {
+    "Symbol": "ENAK",
+    "Date": "2026-10-01 09:30:47",
+    "Open": "194",
+    "High": "197",
+    "Low": "186",
+    "Close": "193",
+    "PersentaseUbah": 3.7634408,
+    "Volume": "251300"
+  },
+  {
+    "Symbol": "NTBK",
+    "Date": "2026-10-01 09:30:35",
+    "Open": "66",
+    "High": "66",
+    "Low": "63",
+    "Close": "63",
+    "PersentaseUbah": -3.0769231,
+    "Volume": "1436300"
+  },
+  {
+    "Symbol": "SMKM",
+    "Date": "2026-10-01 09:27:41",
+    "Open": "84",
+    "High": "84",
+    "Low": "84",
+    "Close": "84",
+    "PersentaseUbah": 0,
+    "Volume": "111300"
+  },
+  {
+    "Symbol": "STAA",
+    "Date": "2026-10-01 09:30:23",
+    "Open": "1195",
+    "High": "1195",
+    "Low": "1175",
+    "Close": "1190",
+    "PersentaseUbah": 0,
+    "Volume": "1351000"
+  },
+  {
+    "Symbol": "NANO",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "24",
+    "High": "27",
+    "Low": "24",
+    "Close": "25",
+    "PersentaseUbah": -3.8461537,
+    "Volume": "34197300"
+  },
+  {
+    "Symbol": "BIKE",
+    "Date": "2026-09-28 16:12:28",
+    "Open": "1300",
+    "High": "1510",
+    "Low": "1275",
+    "Close": "1505",
+    "PersentaseUbah": 0,
+    "Volume": "2956800"
+  },
+  {
+    "Symbol": "WIRG",
+    "Date": "2026-10-01 09:30:37",
+    "Open": "59",
+    "High": "59",
+    "Low": "57",
+    "Close": "58",
+    "PersentaseUbah": 1.754386,
+    "Volume": "5648500"
+  },
+  {
+    "Symbol": "SICO",
+    "Date": "2026-10-01 09:29:13",
+    "Open": "113",
+    "High": "116",
+    "Low": "113",
+    "Close": "114",
+    "PersentaseUbah": 1.7857143,
+    "Volume": "1930900"
+  },
+  {
+    "Symbol": "GOTO",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "28",
+    "High": "28",
+    "Low": "28",
+    "Close": "28",
+    "PersentaseUbah": -12.5,
+    "Volume": "1283132804"
+  },
+  {
+    "Symbol": "TLDN",
+    "Date": "2026-10-01 09:29:47",
+    "Open": "590",
+    "High": "590",
+    "Low": "590",
+    "Close": "590",
+    "PersentaseUbah": 0,
+    "Volume": "13900"
+  },
+  {
+    "Symbol": "MTMH",
+    "Date": "2026-09-30 15:43:09",
+    "Open": "960",
+    "High": "960",
+    "Low": "915",
+    "Close": "920",
+    "PersentaseUbah": 0,
+    "Volume": "6100"
+  },
+  {
+    "Symbol": "WINR",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "26",
+    "High": "26",
+    "Low": "25",
+    "Close": "25",
+    "PersentaseUbah": 0,
+    "Volume": "4756700"
+  },
+  {
+    "Symbol": "IBOS",
+    "Date": "2026-10-01 09:30:26",
+    "Open": "86",
+    "High": "86",
+    "Low": "83",
+    "Close": "85",
+    "PersentaseUbah": 2.4096386,
+    "Volume": "74400"
+  },
+  {
+    "Symbol": "OLIV",
+    "Date": "2026-10-01 09:30:27",
+    "Open": "48",
+    "High": "48",
+    "Low": "47",
+    "Close": "48",
+    "PersentaseUbah": 0,
+    "Volume": "178200"
+  },
+  {
+    "Symbol": "ASHA",
+    "Date": "2026-10-01 09:30:45",
+    "Open": "42",
+    "High": "42",
+    "Low": "40",
+    "Close": "41",
+    "PersentaseUbah": -2.3809524,
+    "Volume": "2468400"
+  },
+  {
+    "Symbol": "SWID",
+    "Date": "2026-10-01 09:30:12",
+    "Open": "94",
+    "High": "96",
+    "Low": "94",
+    "Close": "96",
+    "PersentaseUbah": 1.0526316,
+    "Volume": "161200"
+  },
+  {
+    "Symbol": "TRGU",
+    "Date": "2026-09-30 16:00:04",
+    "Open": "163",
+    "High": "164",
+    "Low": "162",
+    "Close": "162",
+    "PersentaseUbah": 0,
+    "Volume": "12100"
+  },
+  {
+    "Symbol": "ARKO",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "3320",
+    "High": "3330",
+    "Low": "3180",
+    "Close": "3200",
+    "PersentaseUbah": -3.6144578,
+    "Volume": "1493000"
+  },
+  {
+    "Symbol": "CHEM",
+    "Date": "2026-10-01 09:29:38",
+    "Open": "54",
+    "High": "55",
+    "Low": "52",
+    "Close": "55",
+    "PersentaseUbah": 0,
+    "Volume": "868800"
+  },
+  {
+    "Symbol": "DEWI",
+    "Date": "2026-10-01 09:30:39",
+    "Open": "232",
+    "High": "238",
+    "Low": "230",
+    "Close": "232",
+    "PersentaseUbah": 0,
+    "Volume": "6313900"
+  },
+  {
+    "Symbol": "AXIO",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "113",
+    "High": "114",
+    "Low": "111",
+    "Close": "111",
+    "PersentaseUbah": -1.7699115,
+    "Volume": "163300"
+  },
+  {
+    "Symbol": "KRYA",
+    "Date": "2026-10-01 09:30:33",
+    "Open": "46",
+    "High": "47",
+    "Low": "45",
+    "Close": "45",
+    "PersentaseUbah": 0,
+    "Volume": "2568500"
+  },
+  {
+    "Symbol": "HATM",
+    "Date": "2026-10-01 09:24:04",
+    "Open": "535",
+    "High": "535",
+    "Low": "535",
+    "Close": "535",
+    "PersentaseUbah": -2.7272727,
+    "Volume": "74800"
+  },
+  {
+    "Symbol": "RCCC",
+    "Date": "2026-10-01 09:19:53",
+    "Open": "107",
+    "High": "107",
+    "Low": "104",
+    "Close": "105",
+    "PersentaseUbah": -1.8691589,
+    "Volume": "104600"
+  },
+  {
+    "Symbol": "GULA",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "780",
+    "High": "785",
+    "Low": "750",
+    "Close": "750",
+    "PersentaseUbah": -4.4585986,
+    "Volume": "5353700"
+  },
+  {
+    "Symbol": "JARR",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "3590",
+    "High": "3690",
+    "Low": "3590",
+    "Close": "3650",
+    "PersentaseUbah": 1.9553072,
+    "Volume": "4581800"
+  },
+  {
+    "Symbol": "AMMS",
+    "Date": "2026-10-01 09:23:23",
+    "Open": "212",
+    "High": "216",
+    "Low": "210",
+    "Close": "210",
+    "PersentaseUbah": -0.9433962,
+    "Volume": "110000"
+  },
+  {
+    "Symbol": "RAFI",
+    "Date": "2026-02-13 16:06:56",
+    "Open": "36",
+    "High": "36",
+    "Low": "35",
+    "Close": "36",
+    "PersentaseUbah": 0,
+    "Volume": "1825900"
+  },
+  {
+    "Symbol": "KKES",
+    "Date": "2026-10-01 09:30:47",
+    "Open": "61",
+    "High": "62",
+    "Low": "59",
+    "Close": "60",
+    "PersentaseUbah": 1.6949153,
+    "Volume": "2268600"
+  },
+  {
+    "Symbol": "ELPI",
+    "Date": "2026-10-01 09:30:40",
+    "Open": "580",
+    "High": "650",
+    "Low": "580",
+    "Close": "585",
+    "PersentaseUbah": 1.7241379,
+    "Volume": "446800"
+  },
+  {
+    "Symbol": "EURO",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "1470",
+    "High": "1470",
+    "Low": "1430",
+    "Close": "1435",
+    "PersentaseUbah": -2.3809524,
+    "Volume": "32000"
+  },
+  {
+    "Symbol": "KLIN",
+    "Date": "2026-10-01 09:30:40",
+    "Open": "114",
+    "High": "116",
+    "Low": "114",
+    "Close": "116",
+    "PersentaseUbah": 1.7699115,
+    "Volume": "28100"
+  },
+  {
+    "Symbol": "TOOL",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "55",
+    "High": "56",
+    "Low": "54",
+    "Close": "54",
+    "PersentaseUbah": 0,
+    "Volume": "1965400"
+  },
+  {
+    "Symbol": "BUAH",
+    "Date": "2026-10-01 09:16:35",
+    "Open": "484",
+    "High": "486",
+    "Low": "474",
+    "Close": "484",
+    "PersentaseUbah": 0,
+    "Volume": "270600"
+  },
+  {
+    "Symbol": "CRAB",
+    "Date": "2026-10-01 09:25:09",
+    "Open": "216",
+    "High": "216",
+    "Low": "216",
+    "Close": "216",
+    "PersentaseUbah": 0,
+    "Volume": "13900"
+  },
+  {
+    "Symbol": "MEDS",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "73",
+    "High": "73",
+    "Low": "71",
+    "Close": "72",
+    "PersentaseUbah": -1.369863,
+    "Volume": "1158600"
+  },
+  {
+    "Symbol": "COAL",
+    "Date": "2026-08-12 11:55:01",
+    "Open": "31",
+    "High": "31",
+    "Low": "31",
+    "Close": "31",
+    "PersentaseUbah": 0,
+    "Volume": "64616900"
+  },
+  {
+    "Symbol": "PRAY",
+    "Date": "2026-10-01 09:22:22",
+    "Open": "740",
+    "High": "740",
+    "Low": "715",
+    "Close": "740",
+    "PersentaseUbah": 0,
+    "Volume": "3300"
+  },
+  {
+    "Symbol": "CBUT",
+    "Date": "2026-10-01 09:29:22",
+    "Open": "980",
+    "High": "980",
+    "Low": "915",
+    "Close": "915",
+    "PersentaseUbah": -6.1538463,
+    "Volume": "14700"
+  },
+  {
+    "Symbol": "BELI",
+    "Date": "2026-10-01 09:30:06",
+    "Open": "274",
+    "High": "292",
+    "Low": "260",
+    "Close": "274",
+    "PersentaseUbah": 1.5384616,
+    "Volume": "255600"
+  },
+  {
+    "Symbol": "MKTR",
+    "Date": "2026-10-01 09:18:13",
+    "Open": "122",
+    "High": "123",
+    "Low": "122",
+    "Close": "123",
+    "PersentaseUbah": 0.8196721,
+    "Volume": "42100"
+  },
+  {
+    "Symbol": "OMED",
+    "Date": "2026-10-01 09:28:44",
+    "Open": "216",
+    "High": "218",
+    "Low": "212",
+    "Close": "216",
+    "PersentaseUbah": 0,
+    "Volume": "186900"
+  },
+  {
+    "Symbol": "BSBK",
+    "Date": "2026-10-01 09:30:44",
+    "Open": "41",
+    "High": "41",
+    "Low": "40",
+    "Close": "40",
+    "PersentaseUbah": 0,
+    "Volume": "1423200"
+  },
+  {
+    "Symbol": "PDPP",
+    "Date": "2026-10-01 09:00:07",
+    "Open": "322",
+    "High": "340",
+    "Low": "318",
+    "Close": "320",
+    "PersentaseUbah": 0,
+    "Volume": "41900"
+  },
+  {
+    "Symbol": "KDTN",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "410",
+    "High": "444",
+    "Low": "410",
+    "Close": "440",
+    "PersentaseUbah": 8.955224,
+    "Volume": "10828900"
+  },
+  {
+    "Symbol": "ZATA",
+    "Date": "2026-10-01 09:29:33",
+    "Open": "50",
+    "High": "51",
+    "Low": "50",
+    "Close": "50",
+    "PersentaseUbah": 0,
+    "Volume": "2554900"
+  },
+  {
+    "Symbol": "NINE",
+    "Date": "2026-10-01 09:30:50",
+    "Open": "82",
+    "High": "83",
+    "Low": "79",
+    "Close": "81",
+    "PersentaseUbah": 0,
+    "Volume": "1196400"
+  },
+  {
+    "Symbol": "MMIX",
+    "Date": "2026-10-01 09:28:42",
+    "Open": "910",
+    "High": "910",
+    "Low": "905",
+    "Close": "910",
+    "PersentaseUbah": 0,
+    "Volume": "6664500"
+  },
+  {
+    "Symbol": "PADA",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "161",
+    "High": "163",
+    "Low": "156",
+    "Close": "159",
+    "PersentaseUbah": 1.2738854,
+    "Volume": "2531600"
+  },
+  {
+    "Symbol": "ISAP",
+    "Date": "2026-10-01 09:30:36",
+    "Open": "23",
+    "High": "23",
+    "Low": "22",
+    "Close": "22",
+    "PersentaseUbah": -4.347826,
+    "Volume": "1390200"
+  },
+  {
+    "Symbol": "VTNY",
+    "Date": "2026-10-01 09:30:40",
+    "Open": "58",
+    "High": "60",
+    "Low": "56",
+    "Close": "60",
+    "PersentaseUbah": 3.4482758,
+    "Volume": "14466500"
+  },
+  {
+    "Symbol": "SOUL",
+    "Date": "2026-06-30 15:16:30",
+    "Open": "39",
+    "High": "39",
+    "Low": "37",
+    "Close": "37",
+    "PersentaseUbah": 0,
+    "Volume": "383900"
+  },
+  {
+    "Symbol": "ELIT",
+    "Date": "2026-10-01 09:30:56",
+    "Open": "254",
+    "High": "256",
+    "Low": "250",
+    "Close": "254",
+    "PersentaseUbah": 1.6,
+    "Volume": "795700"
+  },
+  {
+    "Symbol": "BEER",
+    "Date": "2026-10-01 09:29:01",
+    "Open": "62",
+    "High": "62",
+    "Low": "59",
+    "Close": "61",
+    "PersentaseUbah": 0,
+    "Volume": "545300"
+  },
+  {
+    "Symbol": "CBPE",
+    "Date": "2026-10-01 09:18:34",
+    "Open": "510",
+    "High": "510",
+    "Low": "490",
+    "Close": "505",
+    "PersentaseUbah": -0.98039216,
+    "Volume": "8200"
+  },
+  {
+    "Symbol": "SUNI",
+    "Date": "2026-10-01 09:21:57",
+    "Open": "655",
+    "High": "655",
+    "Low": "640",
+    "Close": "645",
+    "PersentaseUbah": -1.5267175,
+    "Volume": "145800"
+  },
+  {
+    "Symbol": "CBRE",
+    "Date": "2026-10-01 09:30:51",
+    "Open": "735",
+    "High": "745",
+    "Low": "720",
+    "Close": "725",
+    "PersentaseUbah": -1.3605442,
+    "Volume": "3808400"
+  },
+  {
+    "Symbol": "WINE",
+    "Date": "2026-10-01 09:29:51",
+    "Open": "128",
+    "High": "128",
+    "Low": "125",
+    "Close": "127",
+    "PersentaseUbah": -0.78125,
+    "Volume": "17400"
+  },
+  {
+    "Symbol": "BMBL",
+    "Date": "2026-10-01 09:30:26",
+    "Open": "32",
+    "High": "33",
+    "Low": "31",
+    "Close": "32",
+    "PersentaseUbah": 0,
+    "Volume": "902600"
+  },
+  {
+    "Symbol": "PEVE",
+    "Date": "2026-10-01 09:29:36",
+    "Open": "324",
+    "High": "326",
+    "Low": "320",
+    "Close": "320",
+    "PersentaseUbah": -1.2345679,
+    "Volume": "52600"
+  },
+  {
+    "Symbol": "LAJU",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "56",
+    "High": "58",
+    "Low": "55",
+    "Close": "57",
+    "PersentaseUbah": 1.7857143,
+    "Volume": "1423200"
+  },
+  {
+    "Symbol": "FWCT",
+    "Date": "2026-10-01 09:30:36",
+    "Open": "77",
+    "High": "79",
+    "Low": "77",
+    "Close": "78",
+    "PersentaseUbah": 1.2987013,
+    "Volume": "504000"
+  },
+  {
+    "Symbol": "NAYZ",
+    "Date": "2026-10-01 09:28:09",
+    "Open": "71",
+    "High": "72",
+    "Low": "70",
+    "Close": "70",
+    "PersentaseUbah": -1.4084507,
+    "Volume": "2488900"
+  },
+  {
+    "Symbol": "IRSX",
+    "Date": "2026-10-01 09:30:39",
+    "Open": "342",
+    "High": "348",
+    "Low": "338",
+    "Close": "342",
+    "PersentaseUbah": 0.5847953,
+    "Volume": "3366900"
+  },
+  {
+    "Symbol": "PACK",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "505",
+    "High": "530",
+    "Low": "478",
+    "Close": "494",
+    "PersentaseUbah": -5.904762,
+    "Volume": "110425000"
+  },
+  {
+    "Symbol": "VAST",
+    "Date": "2026-10-01 09:26:03",
+    "Open": "101",
+    "High": "101",
+    "Low": "98",
+    "Close": "101",
+    "PersentaseUbah": 0,
+    "Volume": "738900"
+  },
+  {
+    "Symbol": "CHIP",
+    "Date": "2026-10-01 09:30:13",
+    "Open": "685",
+    "High": "690",
+    "Low": "665",
+    "Close": "670",
+    "PersentaseUbah": -2.189781,
+    "Volume": "18900"
+  },
+  {
+    "Symbol": "HALO",
+    "Date": "2026-10-01 09:28:15",
+    "Open": "62",
+    "High": "62",
+    "Low": "61",
+    "Close": "62",
+    "PersentaseUbah": 0,
+    "Volume": "116000"
+  },
+  {
+    "Symbol": "KING",
+    "Date": "2026-10-01 09:29:47",
+    "Open": "322",
+    "High": "336",
+    "Low": "314",
+    "Close": "320",
+    "PersentaseUbah": -0.621118,
+    "Volume": "368600"
+  },
+  {
+    "Symbol": "PGEO",
+    "Date": "2026-10-01 09:30:43",
+    "Open": "975",
+    "High": "985",
+    "Low": "970",
+    "Close": "975",
+    "PersentaseUbah": 0,
+    "Volume": "1294100"
+  },
+  {
+    "Symbol": "FUTR",
+    "Date": "2026-10-01 09:30:41",
+    "Open": "250",
+    "High": "258",
+    "Low": "250",
+    "Close": "256",
+    "PersentaseUbah": 2.4,
+    "Volume": "2134700"
+  },
+  {
+    "Symbol": "HILL",
+    "Date": "2026-06-29 16:11:00",
+    "Open": "16",
+    "High": "17",
+    "Low": "16",
+    "Close": "16",
+    "PersentaseUbah": 0,
+    "Volume": "9003600"
+  },
+  {
+    "Symbol": "BDKR",
+    "Date": "2026-10-01 09:30:11",
+    "Open": "171",
+    "High": "171",
+    "Low": "165",
+    "Close": "167",
+    "PersentaseUbah": -2.3391812,
+    "Volume": "3239500"
+  },
+  {
+    "Symbol": "PTMP",
+    "Date": "2026-10-01 09:29:48",
+    "Open": "47",
+    "High": "47",
+    "Low": "46",
+    "Close": "47",
+    "PersentaseUbah": 2.173913,
+    "Volume": "433600"
+  },
+  {
+    "Symbol": "SAGE",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "30",
+    "High": "32",
+    "Low": "29",
+    "Close": "31",
+    "PersentaseUbah": 3.3333333,
+    "Volume": "4821000"
+  },
+  {
+    "Symbol": "TRON",
+    "Date": "2026-10-01 09:30:45",
+    "Open": "78",
+    "High": "79",
+    "Low": "77",
+    "Close": "78",
+    "PersentaseUbah": 1.2987013,
+    "Volume": "584700"
+  },
+  {
+    "Symbol": "CUAN",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "840",
+    "High": "870",
+    "Low": "830",
+    "Close": "855",
+    "PersentaseUbah": 1.1764706,
+    "Volume": "110888700"
+  },
+  {
+    "Symbol": "NSSS",
+    "Date": "2026-10-01 09:28:38",
+    "Open": "700",
+    "High": "700",
+    "Low": "680",
+    "Close": "690",
+    "PersentaseUbah": 0,
+    "Volume": "593300"
+  },
+  {
+    "Symbol": "GTRA",
+    "Date": "2026-10-01 09:29:10",
+    "Open": "268",
+    "High": "270",
+    "Low": "266",
+    "Close": "270",
+    "PersentaseUbah": 1.5037594,
+    "Volume": "251000"
+  },
+  {
+    "Symbol": "HAJJ",
+    "Date": "2026-10-01 09:27:41",
+    "Open": "105",
+    "High": "105",
+    "Low": "105",
+    "Close": "105",
+    "PersentaseUbah": 0,
+    "Volume": "618300"
+  },
+  {
+    "Symbol": "JATI",
+    "Date": "2026-10-01 09:29:53",
+    "Open": "107",
+    "High": "108",
+    "Low": "106",
+    "Close": "108",
+    "PersentaseUbah": 0.93457943,
+    "Volume": "5306500"
+  },
+  {
+    "Symbol": "TYRE",
+    "Date": "2026-10-01 09:14:31",
+    "Open": "110",
+    "High": "110",
+    "Low": "109",
+    "Close": "109",
+    "PersentaseUbah": 0.9259259,
+    "Volume": "600"
+  },
+  {
+    "Symbol": "MPXL",
+    "Date": "2026-10-01 09:30:26",
+    "Open": "240",
+    "High": "252",
+    "Low": "240",
+    "Close": "244",
+    "PersentaseUbah": -0.8130081,
+    "Volume": "793600"
+  },
+  {
+    "Symbol": "SMIL",
+    "Date": "2026-10-01 09:29:58",
+    "Open": "450",
+    "High": "456",
+    "Low": "446",
+    "Close": "448",
+    "PersentaseUbah": -0.44247788,
+    "Volume": "13203900"
+  },
+  {
+    "Symbol": "KLAS",
+    "Date": "2026-10-01 09:29:44",
+    "Open": "71",
+    "High": "73",
+    "Low": "71",
+    "Close": "73",
+    "PersentaseUbah": 4.285714,
+    "Volume": "202700"
+  },
+  {
+    "Symbol": "MAXI",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "31",
+    "High": "32",
+    "Low": "30",
+    "Close": "30",
+    "PersentaseUbah": -6.060606,
+    "Volume": "28673100"
+  },
+  {
+    "Symbol": "VKTR",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "800",
+    "High": "825",
+    "Low": "795",
+    "Close": "805",
+    "PersentaseUbah": 1.8987342,
+    "Volume": "25569900"
+  },
+  {
+    "Symbol": "RELF",
+    "Date": "2026-10-01 09:30:40",
+    "Open": "36",
+    "High": "37",
+    "Low": "34",
+    "Close": "35",
+    "PersentaseUbah": -2.7777777,
+    "Volume": "3811600"
+  },
+  {
+    "Symbol": "AMMN",
+    "Date": "2026-10-01 09:30:46",
+    "Open": "4510",
+    "High": "4540",
+    "Low": "4410",
+    "Close": "4480",
+    "PersentaseUbah": -0.6651885,
+    "Volume": "6670900"
+  },
+  {
+    "Symbol": "CRSN",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "128",
+    "High": "129",
+    "Low": "128",
+    "Close": "129",
+    "PersentaseUbah": 0.78125,
+    "Volume": "162000"
+  },
+  {
+    "Symbol": "GRPM",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "140",
+    "High": "140",
+    "Low": "121",
+    "Close": "133",
+    "PersentaseUbah": 1.5384616,
+    "Volume": "1150500"
+  },
+  {
+    "Symbol": "WIDI",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "27",
+    "High": "29",
+    "Low": "27",
+    "Close": "28",
+    "PersentaseUbah": 0,
+    "Volume": "2858800"
+  },
+  {
+    "Symbol": "TGUK",
+    "Date": "2026-09-30 16:11:10",
+    "Open": "95",
+    "High": "97",
+    "Low": "95",
+    "Close": "97",
+    "PersentaseUbah": 0,
+    "Volume": "5142800"
+  },
+  {
+    "Symbol": "INET",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "268",
+    "High": "280",
+    "Low": "264",
+    "Close": "274",
+    "PersentaseUbah": 2.255639,
+    "Volume": "94983400"
+  },
+  {
+    "Symbol": "MAHA",
+    "Date": "2026-10-01 09:30:17",
+    "Open": "136",
+    "High": "137",
+    "Low": "135",
+    "Close": "136",
+    "PersentaseUbah": 0.7407407,
+    "Volume": "749400"
+  },
+  {
+    "Symbol": "RMKO",
+    "Date": "2026-10-01 09:30:21",
+    "Open": "276",
+    "High": "278",
+    "Low": "272",
+    "Close": "276",
+    "PersentaseUbah": -0.7194245,
+    "Volume": "283300"
+  },
+  {
+    "Symbol": "CNMA",
+    "Date": "2026-10-01 09:29:46",
+    "Open": "89",
+    "High": "90",
+    "Low": "89",
+    "Close": "90",
+    "PersentaseUbah": 1.1363636,
+    "Volume": "883800"
+  },
+  {
+    "Symbol": "FOLK",
+    "Date": "2026-10-01 09:30:51",
+    "Open": "185",
+    "High": "190",
+    "Low": "182",
+    "Close": "187",
+    "PersentaseUbah": 1.6304348,
+    "Volume": "1501100"
+  },
+  {
+    "Symbol": "HBAT",
+    "Date": "2026-10-01 09:29:18",
+    "Open": "390",
+    "High": "400",
+    "Low": "382",
+    "Close": "386",
+    "PersentaseUbah": -3.5,
+    "Volume": "211300"
+  },
+  {
+    "Symbol": "GRIA",
+    "Date": "2026-10-01 09:25:38",
+    "Open": "163",
+    "High": "165",
+    "Low": "159",
+    "Close": "159",
+    "PersentaseUbah": 1.2738854,
+    "Volume": "414700"
+  },
+  {
+    "Symbol": "PPRI",
+    "Date": "2026-10-01 09:30:00",
+    "Open": "133",
+    "High": "136",
+    "Low": "131",
+    "Close": "136",
+    "PersentaseUbah": 2.255639,
+    "Volume": "154600"
+  },
+  {
+    "Symbol": "ERAL",
+    "Date": "2026-10-01 09:30:53",
+    "Open": "302",
+    "High": "304",
+    "Low": "298",
+    "Close": "302",
+    "PersentaseUbah": 0.6666667,
+    "Volume": "361000"
+  },
+  {
+    "Symbol": "CYBR",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "492",
+    "High": "494",
+    "Low": "488",
+    "Close": "490",
+    "PersentaseUbah": -0.40650406,
+    "Volume": "10003400"
+  },
+  {
+    "Symbol": "MUTU",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "120",
+    "High": "122",
+    "Low": "119",
+    "Close": "120",
+    "PersentaseUbah": 0,
+    "Volume": "2664700"
+  },
+  {
+    "Symbol": "LMAX",
+    "Date": "2026-10-01 09:30:09",
+    "Open": "104",
+    "High": "110",
+    "Low": "104",
+    "Close": "109",
+    "PersentaseUbah": 4.8076925,
+    "Volume": "357400"
+  },
+  {
+    "Symbol": "HUMI",
+    "Date": "2026-10-01 09:30:33",
+    "Open": "117",
+    "High": "118",
+    "Low": "114",
+    "Close": "116",
+    "PersentaseUbah": -0.85470086,
+    "Volume": "2230800"
+  },
+  {
+    "Symbol": "MSIE",
+    "Date": "2026-10-01 09:30:53",
+    "Open": "132",
+    "High": "136",
+    "Low": "129",
+    "Close": "131",
+    "PersentaseUbah": 2.34375,
+    "Volume": "3353000"
+  },
+  {
+    "Symbol": "RSCH",
+    "Date": "2026-10-01 09:30:35",
+    "Open": "525",
+    "High": "525",
+    "Low": "498",
+    "Close": "500",
+    "PersentaseUbah": -4.7619047,
+    "Volume": "5409300"
+  },
+  {
+    "Symbol": "BABY",
+    "Date": "2026-10-01 09:29:26",
+    "Open": "187",
+    "High": "191",
+    "Low": "187",
+    "Close": "191",
+    "PersentaseUbah": 2.1505377,
+    "Volume": "66600"
+  },
+  {
+    "Symbol": "AEGS",
+    "Date": "2026-10-01 09:27:10",
+    "Open": "47",
+    "High": "48",
+    "Low": "46",
+    "Close": "46",
+    "PersentaseUbah": -4.1666665,
+    "Volume": "93400"
+  },
+  {
+    "Symbol": "IOTF",
+    "Date": "2026-10-01 09:30:39",
+    "Open": "48",
+    "High": "48",
+    "Low": "47",
+    "Close": "47",
+    "PersentaseUbah": -2.0833333,
+    "Volume": "1728200"
+  },
+  {
+    "Symbol": "KOCI",
+    "Date": "2026-10-01 09:30:24",
+    "Open": "99",
+    "High": "100",
+    "Low": "98",
+    "Close": "100",
+    "PersentaseUbah": 1.010101,
+    "Volume": "922000"
+  },
+  {
+    "Symbol": "PTPS",
+    "Date": "2026-10-01 09:29:39",
+    "Open": "152",
+    "High": "152",
+    "Low": "151",
+    "Close": "152",
+    "PersentaseUbah": 0,
+    "Volume": "25900"
+  },
+  {
+    "Symbol": "BREN",
+    "Date": "2026-10-01 09:30:56",
+    "Open": "2860",
+    "High": "2900",
+    "Low": "2860",
+    "Close": "2870",
+    "PersentaseUbah": -1.0344827,
+    "Volume": "1148000"
+  },
+  {
+    "Symbol": "STRK",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "47",
+    "High": "52",
+    "Low": "46",
+    "Close": "51",
+    "PersentaseUbah": 8.510638,
+    "Volume": "3706300"
+  },
+  {
+    "Symbol": "KOKA",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "144",
+    "High": "167",
+    "Low": "144",
+    "Close": "155",
+    "PersentaseUbah": 9.154929,
+    "Volume": "12899800"
+  },
+  {
+    "Symbol": "LOPI",
+    "Date": "2026-10-01 09:26:01",
+    "Open": "61",
+    "High": "61",
+    "Low": "58",
+    "Close": "59",
+    "PersentaseUbah": -3.2786884,
+    "Volume": "835400"
+  },
+  {
+    "Symbol": "UDNG",
+    "Date": "2026-10-01 09:30:47",
+    "Open": "436",
+    "High": "442",
+    "Low": "400",
+    "Close": "418",
+    "PersentaseUbah": -4.1284404,
+    "Volume": "2138500"
+  },
+  {
+    "Symbol": "RGAS",
+    "Date": "2026-10-01 09:30:30",
+    "Open": "92",
+    "High": "93",
+    "Low": "91",
+    "Close": "92",
+    "PersentaseUbah": 0,
+    "Volume": "562900"
+  },
+  {
+    "Symbol": "MSTI",
+    "Date": "2026-10-01 09:20:59",
+    "Open": "1355",
+    "High": "1355",
+    "Low": "1340",
+    "Close": "1350",
+    "PersentaseUbah": -0.36900368,
+    "Volume": "122700"
+  },
+  {
+    "Symbol": "IKPM",
+    "Date": "2026-10-01 09:29:31",
+    "Open": "172",
+    "High": "175",
+    "Low": "172",
+    "Close": "173",
+    "PersentaseUbah": -2.259887,
+    "Volume": "5500"
+  },
+  {
+    "Symbol": "AYAM",
+    "Date": "2026-10-01 09:30:30",
+    "Open": "498",
+    "High": "505",
+    "Low": "492",
+    "Close": "505",
+    "PersentaseUbah": 1.4056225,
+    "Volume": "7750700"
+  },
+  {
+    "Symbol": "SURI",
+    "Date": "2026-10-01 09:28:48",
+    "Open": "79",
+    "High": "79",
+    "Low": "78",
+    "Close": "79",
+    "PersentaseUbah": 0,
+    "Volume": "1023300"
+  },
+  {
+    "Symbol": "ASLI",
+    "Date": "2026-09-24 16:14:51",
+    "Open": "414",
+    "High": "505",
+    "Low": "408",
+    "Close": "486",
+    "PersentaseUbah": 0,
+    "Volume": "684639500"
+  },
+  {
+    "Symbol": "GRPH",
+    "Date": "2026-10-01 09:30:30",
+    "Open": "110",
+    "High": "115",
+    "Low": "109",
+    "Close": "111",
+    "PersentaseUbah": 0,
+    "Volume": "1138100"
+  },
+  {
+    "Symbol": "SMGA",
+    "Date": "2026-10-01 09:30:26",
+    "Open": "86",
+    "High": "87",
+    "Low": "85",
+    "Close": "86",
+    "PersentaseUbah": 0,
+    "Volume": "1190700"
+  },
+  {
+    "Symbol": "UNTD",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "75",
+    "High": "75",
+    "Low": "73",
+    "Close": "74",
+    "PersentaseUbah": 0,
+    "Volume": "3939500"
+  },
+  {
+    "Symbol": "TOSK",
+    "Date": "2026-10-01 09:28:36",
+    "Open": "76",
+    "High": "79",
+    "Low": "76",
+    "Close": "78",
+    "PersentaseUbah": 0,
+    "Volume": "5826700"
+  },
+  {
+    "Symbol": "MPIX",
+    "Date": "2026-10-01 09:30:28",
+    "Open": "190",
+    "High": "197",
+    "Low": "186",
+    "Close": "194",
+    "PersentaseUbah": 2.6455026,
+    "Volume": "5136100"
+  },
+  {
+    "Symbol": "ALII",
+    "Date": "2026-10-01 09:19:33",
+    "Open": "685",
+    "High": "685",
+    "Low": "680",
+    "Close": "680",
+    "PersentaseUbah": 0,
+    "Volume": "2900"
+  },
+  {
+    "Symbol": "MKAP",
+    "Date": "2026-10-01 09:20:33",
+    "Open": "1140",
+    "High": "1140",
+    "Low": "1125",
+    "Close": "1125",
+    "PersentaseUbah": -1.3157895,
+    "Volume": "1697700"
+  },
+  {
+    "Symbol": "MEJA",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "156",
+    "High": "160",
+    "Low": "141",
+    "Close": "144",
+    "PersentaseUbah": -7.7419353,
+    "Volume": "70308500"
+  },
+  {
+    "Symbol": "LIVE",
+    "Date": "2026-10-01 09:30:47",
+    "Open": "158",
+    "High": "158",
+    "Low": "151",
+    "Close": "158",
+    "PersentaseUbah": 0.6369427,
+    "Volume": "50200"
+  },
+  {
+    "Symbol": "HYGN",
+    "Date": "2026-10-01 09:27:12",
+    "Open": "187",
+    "High": "187",
+    "Low": "184",
+    "Close": "186",
+    "PersentaseUbah": -0.53475934,
+    "Volume": "621400"
+  },
+  {
+    "Symbol": "BAIK",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "232",
+    "High": "240",
+    "Low": "230",
+    "Close": "230",
+    "PersentaseUbah": -0.86206895,
+    "Volume": "880300"
+  },
+  {
+    "Symbol": "VISI",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "1040",
+    "High": "1120",
+    "Low": "1040",
+    "Close": "1075",
+    "PersentaseUbah": 3.3653846,
+    "Volume": "431600"
+  },
+  {
+    "Symbol": "AREA",
+    "Date": "2026-10-01 09:21:44",
+    "Open": "306",
+    "High": "312",
+    "Low": "306",
+    "Close": "310",
+    "PersentaseUbah": 1.3071896,
+    "Volume": "15900"
+  },
+  {
+    "Symbol": "MHKI",
+    "Date": "2026-10-01 09:27:18",
+    "Open": "120",
+    "High": "120",
+    "Low": "118",
+    "Close": "119",
+    "PersentaseUbah": -0.8333333,
+    "Volume": "67800"
+  },
+  {
+    "Symbol": "ATLA",
+    "Date": "2026-10-01 09:30:04",
+    "Open": "34",
+    "High": "35",
+    "Low": "32",
+    "Close": "34",
+    "PersentaseUbah": 0,
+    "Volume": "12047400"
+  },
+  {
+    "Symbol": "DATA",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "1600",
+    "High": "1600",
+    "Low": "1550",
+    "Close": "1590",
+    "PersentaseUbah": -0.6309148,
+    "Volume": "175400"
+  },
+  {
+    "Symbol": "SOLA",
+    "Date": "2026-10-01 09:28:12",
+    "Open": "73",
+    "High": "74",
+    "Low": "72",
+    "Close": "73",
+    "PersentaseUbah": 1.3888888,
+    "Volume": "89900"
+  },
+  {
+    "Symbol": "BATR",
+    "Date": "2026-10-01 09:29:26",
+    "Open": "92",
+    "High": "92",
+    "Low": "87",
+    "Close": "90",
+    "PersentaseUbah": -1.0989012,
+    "Volume": "2654500"
+  },
+  {
+    "Symbol": "SPRE",
+    "Date": "2026-10-01 09:30:37",
+    "Open": "80",
+    "High": "95",
+    "Low": "80",
+    "Close": "90",
+    "PersentaseUbah": 2.2727273,
+    "Volume": "617500"
+  },
+  {
+    "Symbol": "PART",
+    "Date": "2026-10-01 09:29:56",
+    "Open": "116",
+    "High": "119",
+    "Low": "115",
+    "Close": "117",
+    "PersentaseUbah": 0,
+    "Volume": "3451600"
+  },
+  {
+    "Symbol": "GOLF",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "166",
+    "High": "167",
+    "Low": "161",
+    "Close": "163",
+    "PersentaseUbah": -2.3952096,
+    "Volume": "95500"
+  },
+  {
+    "Symbol": "ISEA",
+    "Date": "2026-10-01 09:30:02",
+    "Open": "78",
+    "High": "78",
+    "Low": "76",
+    "Close": "77",
+    "PersentaseUbah": 0,
+    "Volume": "41600"
+  },
+  {
+    "Symbol": "BLES",
+    "Date": "2026-10-01 09:27:11",
+    "Open": "191",
+    "High": "191",
+    "Low": "189",
+    "Close": "190",
+    "PersentaseUbah": -0.5235602,
+    "Volume": "1831200"
+  },
+  {
+    "Symbol": "GUNA",
+    "Date": "2026-10-01 09:22:58",
+    "Open": "220",
+    "High": "224",
+    "Low": "218",
+    "Close": "218",
+    "PersentaseUbah": -0.90909094,
+    "Volume": "60200"
+  },
+  {
+    "Symbol": "LABS",
+    "Date": "2026-10-01 09:25:43",
+    "Open": "148",
+    "High": "149",
+    "Low": "147",
+    "Close": "149",
+    "PersentaseUbah": 0.6756757,
+    "Volume": "71800"
+  },
+  {
+    "Symbol": "DOSS",
+    "Date": "2026-10-01 09:30:39",
+    "Open": "164",
+    "High": "165",
+    "Low": "163",
+    "Close": "163",
+    "PersentaseUbah": 0,
+    "Volume": "10500"
+  },
+  {
+    "Symbol": "NEST",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "765",
+    "High": "770",
+    "Low": "760",
+    "Close": "765",
+    "PersentaseUbah": 0,
+    "Volume": "228100"
+  },
+  {
+    "Symbol": "PTMR",
+    "Date": "2025-06-25 16:07:56",
+    "Open": "374",
+    "High": "374",
+    "Low": "344",
+    "Close": "374",
+    "PersentaseUbah": 0,
+    "Volume": "18583100"
+  },
+  {
+    "Symbol": "VERN",
+    "Date": "2026-10-01 09:29:06",
+    "Open": "216",
+    "High": "218",
+    "Low": "210",
+    "Close": "214",
+    "PersentaseUbah": -0.9259259,
+    "Volume": "2972800"
+  },
+  {
+    "Symbol": "DAAZ",
+    "Date": "2026-10-01 09:30:08",
+    "Open": "1875",
+    "High": "1910",
+    "Low": "1860",
+    "Close": "1860",
+    "PersentaseUbah": -0.53475934,
+    "Volume": "64800"
+  },
+  {
+    "Symbol": "BOAT",
+    "Date": "2026-10-01 09:24:31",
+    "Open": "122",
+    "High": "122",
+    "Low": "116",
+    "Close": "121",
+    "PersentaseUbah": 0.8333333,
+    "Volume": "32700"
+  },
+  {
+    "Symbol": "NAIK",
+    "Date": "2026-10-01 09:30:26",
+    "Open": "82",
+    "High": "84",
+    "Low": "82",
+    "Close": "83",
+    "PersentaseUbah": 1.2195122,
+    "Volume": "40600"
+  },
+  {
+    "Symbol": "AADI",
+    "Date": "2026-10-01 09:30:54",
+    "Open": "11000",
+    "High": "11300",
+    "Low": "11000",
+    "Close": "11225",
+    "PersentaseUbah": 2.5171626,
+    "Volume": "2484800"
+  },
+  {
+    "Symbol": "MDIY",
+    "Date": "2026-10-01 09:30:25",
+    "Open": "945",
+    "High": "950",
+    "Low": "940",
+    "Close": "940",
+    "PersentaseUbah": -0.5263158,
+    "Volume": "11500"
+  },
+  {
+    "Symbol": "KSIX",
+    "Date": "2026-10-01 09:29:37",
+    "Open": "396",
+    "High": "410",
+    "Low": "394",
+    "Close": "408",
+    "PersentaseUbah": 3.030303,
+    "Volume": "468000"
+  },
+  {
+    "Symbol": "RATU",
+    "Date": "2026-10-01 09:30:48",
+    "Open": "4100",
+    "High": "4180",
+    "Low": "4080",
+    "Close": "4120",
+    "PersentaseUbah": 0.98280096,
+    "Volume": "964800"
+  },
+  {
+    "Symbol": "YOII",
+    "Date": "2026-10-01 09:23:26",
+    "Open": "75",
+    "High": "75",
+    "Low": "75",
+    "Close": "75",
+    "PersentaseUbah": 1.3513514,
+    "Volume": "2900"
+  },
+  {
+    "Symbol": "HGII",
+    "Date": "2026-10-01 09:30:45",
+    "Open": "138",
+    "High": "139",
+    "Low": "136",
+    "Close": "137",
+    "PersentaseUbah": -1.438849,
+    "Volume": "272300"
+  },
+  {
+    "Symbol": "BRRC",
+    "Date": "2026-10-01 09:30:13",
+    "Open": "52",
+    "High": "53",
+    "Low": "50",
+    "Close": "50",
+    "PersentaseUbah": -1.9607843,
+    "Volume": "1360900"
+  },
+  {
+    "Symbol": "DGWG",
+    "Date": "2026-10-01 09:23:39",
+    "Open": "320",
+    "High": "320",
+    "Low": "316",
+    "Close": "318",
+    "PersentaseUbah": -0.625,
+    "Volume": "1535300"
+  },
+  {
+    "Symbol": "CBDK",
+    "Date": "2026-10-01 09:30:23",
+    "Open": "3250",
+    "High": "3350",
+    "Low": "3250",
+    "Close": "3310",
+    "PersentaseUbah": -0.6006006,
+    "Volume": "303000"
+  },
+  {
+    "Symbol": "OBAT",
+    "Date": "2026-10-01 09:29:51",
+    "Open": "218",
+    "High": "220",
+    "Low": "216",
+    "Close": "216",
+    "PersentaseUbah": -0.9174312,
+    "Volume": "2100"
+  },
+  {
+    "Symbol": "MINE",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "282",
+    "High": "282",
+    "Low": "276",
+    "Close": "276",
+    "PersentaseUbah": 0,
+    "Volume": "71800"
+  },
+  {
+    "Symbol": "ASPR",
+    "Date": "2026-10-01 09:30:51",
+    "Open": "138",
+    "High": "140",
+    "Low": "133",
+    "Close": "137",
+    "PersentaseUbah": 1.4814814,
+    "Volume": "5225700"
+  },
+  {
+    "Symbol": "PSAT",
+    "Date": "2026-10-01 09:25:58",
+    "Open": "830",
+    "High": "830",
+    "Low": "830",
+    "Close": "830",
+    "PersentaseUbah": 0.6060606,
+    "Volume": "20000"
+  },
+  {
+    "Symbol": "COIN",
+    "Date": "2026-10-01 09:30:56",
+    "Open": "715",
+    "High": "735",
+    "Low": "715",
+    "Close": "725",
+    "PersentaseUbah": -0.6802721,
+    "Volume": "2652000"
+  },
+  {
+    "Symbol": "CDIA",
+    "Date": "2026-10-01 09:30:42",
+    "Open": "565",
+    "High": "565",
+    "Low": "550",
+    "Close": "560",
+    "PersentaseUbah": -0.6405231,
+    "Volume": "4487100"
+  },
+  {
+    "Symbol": "BLOG",
+    "Date": "2026-10-01 09:30:25",
+    "Open": "332",
+    "High": "350",
+    "Low": "332",
+    "Close": "346",
+    "PersentaseUbah": -2.8089888,
+    "Volume": "897900"
+  },
+  {
+    "Symbol": "MERI",
+    "Date": "2026-10-01 09:24:40",
+    "Open": "108",
+    "High": "109",
+    "Low": "106",
+    "Close": "108",
+    "PersentaseUbah": 1.8867924,
+    "Volume": "1400"
+  },
+  {
+    "Symbol": "KAQI",
+    "Date": "2026-10-01 09:28:51",
+    "Open": "80",
+    "High": "83",
+    "Low": "80",
+    "Close": "82",
+    "PersentaseUbah": 1.2345679,
+    "Volume": "2122500"
+  },
+  {
+    "Symbol": "YUPI",
+    "Date": "2026-10-01 09:13:03",
+    "Open": "1235",
+    "High": "1235",
+    "Low": "1235",
+    "Close": "1235",
+    "PersentaseUbah": -0.4032258,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "FORE",
+    "Date": "2026-10-01 09:29:53",
+    "Open": "805",
+    "High": "810",
+    "Low": "790",
+    "Close": "795",
+    "PersentaseUbah": -1.242236,
+    "Volume": "336600"
+  },
+  {
+    "Symbol": "MDLA",
+    "Date": "2026-10-01 09:26:19",
+    "Open": "206",
+    "High": "206",
+    "Low": "204",
+    "Close": "206",
+    "PersentaseUbah": -0.96153843,
+    "Volume": "54300"
+  },
+  {
+    "Symbol": "DKHH",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "74",
+    "High": "74",
+    "Low": "71",
+    "Close": "72",
+    "PersentaseUbah": 1.4084507,
+    "Volume": "7135300"
+  },
+  {
+    "Symbol": "AYLS",
+    "Date": "2026-10-01 09:30:52",
+    "Open": "200",
+    "High": "208",
+    "Low": "200",
+    "Close": "202",
+    "PersentaseUbah": 1.5075377,
+    "Volume": "1816100"
+  },
+  {
+    "Symbol": "DADA",
+    "Date": "2026-10-01 09:30:55",
+    "Open": "30",
+    "High": "31",
+    "Low": "28",
+    "Close": "28",
+    "PersentaseUbah": -12.5,
+    "Volume": "377826500"
+  },
+  {
+    "Symbol": "ASPI",
+    "Date": "2026-09-30 16:13:20",
+    "Open": "840",
+    "High": "1035",
+    "Low": "840",
+    "Close": "980",
+    "PersentaseUbah": 0,
+    "Volume": "18163700"
+  },
+  {
+    "Symbol": "ESTA",
+    "Date": "2026-10-01 09:30:47",
+    "Open": "156",
+    "High": "157",
+    "Low": "146",
+    "Close": "152",
+    "PersentaseUbah": -1.9607843,
+    "Volume": "991600"
+  },
+  {
+    "Symbol": "BESS",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "840",
+    "High": "945",
+    "Low": "825",
+    "Close": "890",
+    "PersentaseUbah": 16.339869,
+    "Volume": "806800"
+  },
+  {
+    "Symbol": "AMAN",
+    "Date": "2026-10-01 09:26:53",
+    "Open": "197",
+    "High": "197",
+    "Low": "191",
+    "Close": "191",
+    "PersentaseUbah": -3.0456853,
+    "Volume": "31200"
+  },
+  {
+    "Symbol": "CARE",
+    "Date": "2026-10-01 09:28:37",
+    "Open": "374",
+    "High": "374",
+    "Low": "372",
+    "Close": "372",
+    "PersentaseUbah": 0,
+    "Volume": "47000"
+  },
+  {
+    "Symbol": "PIPA",
+    "Date": "2026-10-01 09:30:12",
+    "Open": "139",
+    "High": "143",
+    "Low": "137",
+    "Close": "139",
+    "PersentaseUbah": 0,
+    "Volume": "4860500"
+  },
+  {
+    "Symbol": "NCKL",
+    "Date": "2026-10-01 09:30:42",
+    "Open": "870",
+    "High": "875",
+    "Low": "860",
+    "Close": "865",
+    "PersentaseUbah": -0.57471263,
+    "Volume": "3319900"
+  },
+  {
+    "Symbol": "MENN",
+    "Date": "2025-10-28 16:12:03",
+    "Open": "53",
+    "High": "54",
+    "Low": "52",
+    "Close": "53",
+    "PersentaseUbah": 0,
+    "Volume": "5178500"
+  },
+  {
+    "Symbol": "AWAN",
+    "Date": "2026-10-01 09:28:50",
+    "Open": "157",
+    "High": "160",
+    "Low": "157",
+    "Close": "158",
+    "PersentaseUbah": 0.6369427,
+    "Volume": "143300"
+  },
+  {
+    "Symbol": "MBMA",
+    "Date": "2026-10-01 09:30:53",
+    "Open": "486",
+    "High": "492",
+    "Low": "484",
+    "Close": "488",
+    "PersentaseUbah": 0.41152263,
+    "Volume": "11301900"
+  },
+  {
+    "Symbol": "RAAM",
+    "Date": "2026-10-01 09:30:24",
+    "Open": "163",
+    "High": "163",
+    "Low": "159",
+    "Close": "163",
+    "PersentaseUbah": 1.25,
+    "Volume": "147600"
+  },
+  {
+    "Symbol": "DOOH",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "346",
+    "High": "366",
+    "Low": "346",
+    "Close": "358",
+    "PersentaseUbah": 4.6783624,
+    "Volume": "42175600"
+  },
+  {
+    "Symbol": "CGAS",
+    "Date": "2026-10-01 09:28:14",
+    "Open": "147",
+    "High": "149",
+    "Low": "147",
+    "Close": "149",
+    "PersentaseUbah": 1.3605442,
+    "Volume": "197500"
+  },
+  {
+    "Symbol": "NICE",
+    "Date": "2026-10-01 09:22:45",
+    "Open": "334",
+    "High": "334",
+    "Low": "334",
+    "Close": "334",
+    "PersentaseUbah": 0,
+    "Volume": "7500"
+  },
+  {
+    "Symbol": "MSJA",
+    "Date": "2026-10-01 09:27:20",
+    "Open": "870",
+    "High": "870",
+    "Low": "710",
+    "Close": "805",
+    "PersentaseUbah": -3.0120482,
+    "Volume": "865600"
+  },
+  {
+    "Symbol": "SMLE",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "296",
+    "High": "310",
+    "Low": "266",
+    "Close": "270",
+    "PersentaseUbah": -8.843537,
+    "Volume": "38929000"
+  },
+  {
+    "Symbol": "ACRO",
+    "Date": "2026-10-01 09:30:40",
+    "Open": "52",
+    "High": "54",
+    "Low": "52",
+    "Close": "52",
+    "PersentaseUbah": 0,
+    "Volume": "1174100"
+  },
+  {
+    "Symbol": "MANG",
+    "Date": "2026-10-01 09:28:59",
+    "Open": "35",
+    "High": "36",
+    "Low": "35",
+    "Close": "36",
+    "PersentaseUbah": 0,
+    "Volume": "626600"
+  },
+  {
+    "Symbol": "WIFI",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "1650",
+    "High": "1690",
+    "Low": "1640",
+    "Close": "1670",
+    "PersentaseUbah": 0,
+    "Volume": "2806800"
+  },
+  {
+    "Symbol": "FAPA",
+    "Date": "2026-09-30 14:14:29",
+    "Open": "7400",
+    "High": "7400",
+    "Low": "7400",
+    "Close": "7400",
+    "PersentaseUbah": 0,
+    "Volume": "300"
+  },
+  {
+    "Symbol": "DCII",
+    "Date": "2026-09-30 11:43:48",
+    "Open": "198000",
+    "High": "198000",
+    "Low": "198000",
+    "Close": "198000",
+    "PersentaseUbah": 0,
+    "Volume": "200"
+  },
+  {
+    "Symbol": "KETR",
+    "Date": "2026-10-01 09:30:42",
+    "Open": "955",
+    "High": "995",
+    "Low": "950",
+    "Close": "980",
+    "PersentaseUbah": 1.5544041,
+    "Volume": "5800500"
+  },
+  {
+    "Symbol": "DGNS",
+    "Date": "2026-10-01 09:30:01",
+    "Open": "300",
+    "High": "302",
+    "Low": "280",
+    "Close": "288",
+    "PersentaseUbah": -3.3333333,
+    "Volume": "749600"
+  },
+  {
+    "Symbol": "UFOE",
+    "Date": "2026-10-01 09:25:35",
+    "Open": "140",
+    "High": "143",
+    "Low": "138",
+    "Close": "143",
+    "PersentaseUbah": 1.4184397,
+    "Volume": "22500"
+  },
+  {
+    "Symbol": "CHEK",
+    "Date": "2026-10-01 09:30:52",
+    "Open": "125",
+    "High": "125",
+    "Low": "124",
+    "Close": "124",
+    "PersentaseUbah": 0,
+    "Volume": "33100"
+  },
+  {
+    "Symbol": "PMUI",
+    "Date": "2026-10-01 09:28:38",
+    "Open": "96",
+    "High": "101",
+    "Low": "96",
+    "Close": "96",
+    "PersentaseUbah": 0,
+    "Volume": "434600"
+  },
+  {
+    "Symbol": "EMAS",
+    "Date": "2026-10-01 09:30:57",
+    "Open": "7775",
+    "High": "7775",
+    "Low": "7625",
+    "Close": "7650",
+    "PersentaseUbah": -0.9708738,
+    "Volume": "678900"
+  },
+  {
+    "Symbol": "PJHB",
+    "Date": "2026-10-01 09:30:13",
+    "Open": "151",
+    "High": "157",
+    "Low": "151",
+    "Close": "156",
+    "PersentaseUbah": 4,
+    "Volume": "190800"
+  },
+  {
+    "Symbol": "RLCO",
+    "Date": "2026-10-01 09:28:33",
+    "Open": "4110",
+    "High": "4230",
+    "Low": "4110",
+    "Close": "4150",
+    "PersentaseUbah": 0.973236,
+    "Volume": "75300"
+  },
+  {
+    "Symbol": "SUPA",
+    "Date": "2026-10-01 09:29:43",
+    "Open": "498",
+    "High": "498",
+    "Low": "490",
+    "Close": "490",
+    "PersentaseUbah": -1.2096775,
+    "Volume": "612300"
+  },
+  {
+    "Symbol": "WBSA",
+    "Date": "2026-10-01 09:30:24",
+    "Open": "615",
+    "High": "615",
+    "Low": "605",
+    "Close": "610",
+    "PersentaseUbah": -0.8130081,
+    "Volume": "1619200"
+  },
+  {
+    "Symbol": "JECX",
+    "Date": "2026-10-01 09:29:41",
+    "Open": "1330",
+    "High": "1335",
+    "Low": "1310",
+    "Close": "1315",
+    "PersentaseUbah": -0.37878788,
+    "Volume": "275600"
+  },
+  {
+    "Symbol": "JELI",
+    "Date": "2026-10-01 09:29:46",
+    "Open": "414",
+    "High": "418",
+    "Low": "412",
+    "Close": "414",
+    "PersentaseUbah": 0,
+    "Volume": "435700"
+  },
+  {
+    "Symbol": "EMMI",
+    "Date": "2026-10-01 09:30:29",
+    "Open": "440",
+    "High": "442",
+    "Low": "432",
+    "Close": "432",
+    "PersentaseUbah": -1.8181819,
+    "Volume": "326800"
+  },
+  {
+    "Symbol": "BACH",
+    "Date": "2026-10-01 09:30:51",
+    "Open": "360",
+    "High": "360",
+    "Low": "350",
+    "Close": "354",
+    "PersentaseUbah": -1.6759777,
+    "Volume": "1789700"
+  },
+  {
+    "Symbol": "PRDL",
+    "Date": "2026-10-01 09:29:59",
+    "Open": "178",
+    "High": "179",
+    "Low": "175",
+    "Close": "177",
+    "PersentaseUbah": -0.56179774,
+    "Volume": "651900"
+  },
+  {
+    "Symbol": "RANS",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "183",
+    "High": "187",
+    "Low": "183",
+    "Close": "185",
+    "PersentaseUbah": -2.1164021,
+    "Volume": "11497600"
+  },
+  {
+    "Symbol": "WMPP",
+    "Date": "2026-10-01 09:30:56",
+    "Open": "27",
+    "High": "28",
+    "Low": "26",
+    "Close": "27",
+    "PersentaseUbah": -3.5714285,
+    "Volume": "23131700"
+  },
+  {
+    "Symbol": "RMKE",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "344",
+    "High": "350",
+    "Low": "340",
+    "Close": "346",
+    "PersentaseUbah": 0.5813953,
+    "Volume": "11186000"
+  },
+  {
+    "Symbol": "OBMD",
+    "Date": "2026-10-01 09:29:53",
+    "Open": "192",
+    "High": "192",
+    "Low": "188",
+    "Close": "188",
+    "PersentaseUbah": -0.52910054,
+    "Volume": "43100"
+  },
+  {
+    "Symbol": "AVIA",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "328",
+    "High": "332",
+    "Low": "326",
+    "Close": "328",
+    "PersentaseUbah": 0.61349696,
+    "Volume": "662200"
+  },
+  {
+    "Symbol": "IPPE",
+    "Date": "2024-09-05 16:14:59",
+    "Open": "13",
+    "High": "14",
+    "Low": "13",
+    "Close": "14",
+    "PersentaseUbah": 0,
+    "Volume": "2621200"
+  },
+  {
+    "Symbol": "NASI",
+    "Date": "2026-10-01 09:31:00",
+    "Open": "200",
+    "High": "204",
+    "Low": "187",
+    "Close": "196",
+    "PersentaseUbah": 1.5544041,
+    "Volume": "7810800"
+  },
+  {
+    "Symbol": "BSML",
+    "Date": "2026-10-01 09:15:04",
+    "Open": "545",
+    "High": "545",
+    "Low": "535",
+    "Close": "540",
+    "PersentaseUbah": 0,
+    "Volume": "167600"
+  },
+  {
+    "Symbol": "DRMA",
+    "Date": "2026-10-01 09:23:37",
+    "Open": "935",
+    "High": "935",
+    "Low": "925",
+    "Close": "925",
+    "PersentaseUbah": -1.0695187,
+    "Volume": "20100"
+  },
+  {
+    "Symbol": "ADMF",
+    "Date": "2026-10-01 09:18:20",
+    "Open": "8175",
+    "High": "8275",
+    "Low": "8175",
+    "Close": "8225",
+    "PersentaseUbah": 0.6116208,
+    "Volume": "16500"
+  },
+  {
+    "Symbol": "ADMG",
+    "Date": "2026-10-01 09:25:31",
+    "Open": "228",
+    "High": "232",
+    "Low": "228",
+    "Close": "230",
+    "PersentaseUbah": 1.7699115,
+    "Volume": "18000"
+  },
+  {
+    "Symbol": "ADRO",
+    "Date": "2026-10-01 09:31:01",
+    "Open": "2430",
+    "High": "2480",
+    "Low": "2430",
+    "Close": "2450",
+    "PersentaseUbah": 0.82304525,
+    "Volume": "4056500"
+  },
+  {
+    "Symbol": "AGII",
+    "Date": "2026-10-01 09:30:59",
+    "Open": "3450",
+    "High": "3450",
+    "Low": "3420",
+    "Close": "3440",
+    "PersentaseUbah": 0,
+    "Volume": "28900"
+  },
+  {
+    "Symbol": "AGRO",
+    "Date": "2026-10-01 09:30:22",
+    "Open": "135",
+    "High": "136",
+    "Low": "134",
+    "Close": "134",
+    "PersentaseUbah": 0,
+    "Volume": "145300"
+  },
+  {
+    "Symbol": "AGRS",
+    "Date": "2026-10-01 09:29:13",
+    "Open": "59",
+    "High": "59",
+    "Low": "57",
+    "Close": "59",
+    "PersentaseUbah": 0,
+    "Volume": "825000"
+  },
+  {
+    "Symbol": "AHAP",
+    "Date": "2026-10-01 09:30:51",
+    "Open": "91",
+    "High": "92",
+    "Low": "90",
+    "Close": "91",
+    "PersentaseUbah": 1.1111112,
+    "Volume": "1429200"
+  },
+  {
+    "Symbol": "AIMS",
+    "Date": "2026-10-01 09:30:58",
+    "Open": "700",
+    "High": "750",
+    "Low": "645",
+    "Close": "700",
+    "PersentaseUbah": 15.833333,
+    "Volume": "3343500"
+  },
+  {
+    "Symbol": "PNSE",
+    "Date": "2026-10-01 09:16:37",
+    "Open": "454",
+    "High": "478",
+    "Low": "450",
+    "Close": "478",
+    "PersentaseUbah": 5.7522125,
+    "Volume": "4100"
+  },
+  {
+    "Symbol": "POLY",
+    "Date": "2026-04-06 11:55:01",
+    "Open": "32",
+    "High": "32",
+    "Low": "32",
+    "Close": "32",
+    "PersentaseUbah": 0,
+    "Volume": "450900"
+  },
+  {
+    "Symbol": "PPRO",
+    "Date": "2026-10-01 09:30:17",
+    "Open": "22",
+    "High": "23",
+    "Low": "21",
+    "Close": "21",
+    "PersentaseUbah": 0,
+    "Volume": "24527700"
+  }
+]

@@ -20,8 +20,8 @@ class Program
             {
                 // 1. Baca semua baris file menjadi array, lalu masukkan ke List<string>
                 barisBaris = new List<string>((await File.ReadAllLinesAsync(fullPath)).Where(baris => !string.IsNullOrWhiteSpace(baris)) // Lewati jika ada baris kosong
-                .Select(baris => $"{baris.Trim()}.JK").ToList()            // Tambahkan akhiran .JK
-                
+                .Select(baris => $"{baris.Trim()}.JK").ToList() // Tambahkan akhiran .JK   
+                                         
                  );
 
                 Console.WriteLine($"Berhasil membaca {barisBaris.Count} baris.\n");
@@ -59,9 +59,19 @@ class Program
                 Directory.CreateDirectory(folder);
             }
 
+            // 1. Buat path sementara dengan ekstensi .tmp (Web API tidak akan membacanya karena memfilter *.json)
+            string tempPath = Path.ChangeExtension(fullPath, ".tmp");
+
+            // 2. Tulis seluruh isi JSON ke file .tmp secara asinkron
+            await File.WriteAllTextAsync(tempPath, isiData);
+
+            // 3. Rename/pindahkan file .tmp menjadi .json secara atomik (instan)
+            File.Move(tempPath, fullPath, overwrite: true);
+
+
             // Menulis/menimpa isi file secara asinkron (Non-blocking)
             // Jika file sudah ada, isinya akan diganti dengan yang baru
-            await File.WriteAllTextAsync(fullPath, isiData);
+            //await File.WriteAllTextAsync(fullPath, isiData);
 
             Console.WriteLine($"[Sukses] Data berhasil disimpan ke: {fullPath}");
         }
@@ -155,7 +165,7 @@ class Program
                     
                     double harga = dataSaham.RegularMarketPrice;
 
-                    //double persentasePelemahan = dataSaham.RegularMarketChangePercent;
+                    double persentasePelemahan = dataSaham.RegularMarketChangePercent;
 
                     long volume = 0;
                      if (dataSaham.Fields.TryGetValue("RegularMarketVolume", out var volValue))
@@ -190,7 +200,7 @@ class Program
                         High = high.ToString(),
                         Low = low.ToString(),
                         Close = harga.ToString(),
-                        //PersentaseUbah = persentasePelemahan,
+                        PersentaseUbah = persentasePelemahan,
                         Volume = volume.ToString(),
                         //ExchangeDataDelayedBy = dataSaham.Fields["ExchangeDataDelayedBy"].ToString(),
                         

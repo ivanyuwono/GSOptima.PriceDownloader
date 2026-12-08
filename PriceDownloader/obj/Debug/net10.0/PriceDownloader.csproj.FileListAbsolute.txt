@@ -40,3 +40,4 @@ C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\obj\D
 C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\obj\Debug\net10.0\PriceDownloader.pdb
 C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\obj\Debug\net10.0\PriceDownloader.genruntimeconfig.cache
 C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\obj\Debug\net10.0\ref\PriceDownloader.dll
+C:\Users\Ivan Yuwono\Source\repos\GSOptima.PriceDownloader\PriceDownloader\obj\Debug\net10.0\PriceDownloader.sourcelink.json

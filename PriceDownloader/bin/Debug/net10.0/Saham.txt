@@ -1,3 +1,4 @@
+CL=F
 AALI
 ABBA
 ABDA

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PriceDownloader")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+422b25d3d3df2443003fa3d601a08d6ccba689a6")]
 [assembly: System.Reflection.AssemblyProductAttribute("PriceDownloader")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PriceDownloader")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

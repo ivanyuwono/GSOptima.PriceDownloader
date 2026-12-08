@@ -1,2 +1,1 @@
-AADI
-BTEL
+CL=F
